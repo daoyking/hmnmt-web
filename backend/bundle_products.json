@@ -1,0 +1,1175 @@
+{
+  "HM128": {
+    "name": "HM128",
+    "description_zh": "HM128也常被称为 E-128 或 E-51 树脂（对应环氧值约 0.51）。",
+    "description_en": "HM128 is also commonly referred to as E-128 or E-51 resin (the corresponding epoxy value is approximately 0.51)."
+  },
+  "HM127": {
+    "name": "HM127",
+    "description_zh": "HM127是双酚 A 型低分子量液态环氧树脂，对应 E - 54 等级，核心优势为低粘度、高环氧值、高纯度，适配对工艺流动性与电气性能要求高的场景，与 128 树脂同属通用型但性能更优。",
+    "description_en": "HM127 is a bisphenol A type low molecular weight liquid epoxy resin, corresponding to the E-54 grade. Its core advantages are low viscosity, high epoxy value and high purity, making it suitable for scenarios with high requirements for process fluidity and electrical performance. It is classified as a general-purpose epoxy resin like 128 resin but with superior performance."
+  },
+  "HM170": {
+    "name": "HM170",
+    "description_zh": "HM170是双酚F型环氧树脂，核心优势是低粘度、高流动性、固化物韧性与粘接性好，适配无溶剂涂料、电子灌封、胶粘剂等场景，比双酚A型环氧树脂更易施工且不易开裂。",
+    "description_en": "HM170 is a bisphenol F epoxy resin with core advantages of low viscosity, high fluidity, and excellent toughness and adhesion of its cured product. It is suitable for solvent-free coatings, electronic potting, adhesives and other applications, and is easier to construct and less prone to cracking than bisphenol A epoxy resin.",
+    "application_zh": "双酚 F 型环氧树脂是低黏度、高致密、环保型环氧树脂的首选，特别适合无溶剂重防腐、精密电子封装和高性能复合材料领域。",
+    "application_en": "Bisphenol F epoxy resin is the first choice for low-viscosity, high-density and environment-friendly epoxy resins, and is particularly suitable for solvent-free heavy-duty anti-corrosion, precision electronic encapsulation and high-performance composite material fields."
+  },
+  "HM126": {
+    "name": "HM126",
+    "description_zh": "HM126又称作E44 树脂（Epoxy Resin E44），化学名称为双酚 A 型环氧树脂，是目前应用最广泛、通用性最强的中等黏度液态环氧树脂。",
+    "description_en": "HM126, also known as E44 Resin (Epoxy Resin E44), has the chemical name of Bisphenol A Epoxy Resin. It is currently the most widely used and versatile medium-viscosity liquid epoxy resin.",
+    "packaging_zh": "240kg/铁桶 或者900kg/吨桶或30000kg槽车",
+    "packaging_en": "240 kg/steel drum, 900 kg/IBC tank or 30,000 kg/tanker truck",
+    "application_zh": "E44 是名副其实的 “万能胶” 原料和基础树脂，主要用于:",
+    "application_en": "E44 is a well-deserved raw material for 'universal adhesives' and a basic resin, mainly used in the following areas:"
+  },
+  "HM901": {
+    "name": "HM901",
+    "description_zh": "HM901又称作E20 树脂（Epoxy Resin E20），是一种固态的双酚 A 型环氧树脂。它是环氧树脂家族中分子量较大、软化点较高的一个品种。液态树脂（如 E44、E51、双酚 F）不同，E20 在常温下为淡黄色至黄色固体，软化点较低的固体。",
+    "description_en": "HM901, also known as E20 Resin (Epoxy Resin E20), is a solid bisphenol A epoxy resin. It is a type of epoxy resin with a relatively high molecular weight and softening point in the epoxy resin family. Unlike liquid epoxy resins (e.g., E44, E51 and bisphenol F epoxy resin), E20 is a pale yellow to yellow solid at room temperature with a low softening point.",
+    "application_zh": "E20树脂主要用于对低 VOC 排放、厚涂和表面质量要求高等场合。",
+    "application_en": "E20 resin is mainly used in scenarios requiring low VOC emissions, thick coating and high surface quality.",
+    "specs_zh": [
+      {
+        "label": "75",
+        "value": "HM901-75 树脂（又称901X75）是将固态E20 环氧树脂用二甲苯稀释成75% 固含量的溶剂型双酚 A 型环氧树脂溶液，常温下为淡黄色透明液体，核心用于防腐涂料，兼顾施工便捷性与性能稳定性。",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "75",
+        "value": "HM901-75 Resin (also known as 901X75) is a solvent-based bisphenol A epoxy resin solution prepared by diluting solid E20 epoxy resin with xylene to a solid content of 75%. It appears as a pale yellow transparent liquid at room temperature and is mainly used in anti-corrosion coatings, striking a balance between construction convenience and performance stability.",
+        "unit": ""
+      }
+    ]
+  },
+  "HM901-75": {
+    "name": "HM901-75",
+    "description_zh": "HM901-75 树脂（又称901X75）是将固态E20 环氧树脂用二甲苯稀释成75% 固含量的溶剂型双酚 A 型环氧树脂溶液，常温下为淡黄色透明液体，核心用于防腐涂料，兼顾施工便捷性与性能稳定性。",
+    "description_en": "HM901-75 Resin (also known as 901X75) is a solvent-based bisphenol A epoxy resin solution prepared by diluting solid E20 epoxy resin with xylene to a solid content of 75%. It appears as a pale yellow transparent liquid at room temperature and is mainly used in anti-corrosion coatings, striking a balance between construction convenience and performance stability."
+  },
+  "HM8150S": {
+    "name": "HM8150S",
+    "features_zh": "颜料润湿分散性佳、相容性好",
+    "features_en": "Excellent pigment wetting and dispersibility, good compatibility",
+    "specs_zh": [
+      {
+        "label": "Main Applications",
+        "value": "色桨用树脂、耐候性PU塑胶",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Main Applications",
+        "value": "Color Paste Resin, Weather-resistant PU Plastic Paint",
+        "unit": ""
+      }
+    ]
+  },
+  "HM8160": {
+    "name": "HM8160",
+    "features_zh": "高光泽、高丰满度、流平性好",
+    "features_en": "High gloss, high build, excellent levelling property",
+    "specs_zh": [
+      {
+        "label": "Main Applications",
+        "value": "PU面漆、底漆",
+        "unit": ""
+      },
+      {
+        "label": "E Main Applications",
+        "value": "船舶漆、工业漆",
+        "unit": ""
+      },
+      {
+        "label": "S Main Applications",
+        "value": "PU塑胶、金属漆、实色漆",
+        "unit": ""
+      },
+      {
+        "label": "K Main Applications",
+        "value": "工业防腐漆、金属、塑胶、木器漆",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Main Applications",
+        "value": "PU Topcoat, Primer",
+        "unit": ""
+      },
+      {
+        "label": "E Main Applications",
+        "value": "Marine Paint, Industrial Paint",
+        "unit": ""
+      },
+      {
+        "label": "S Main Applications",
+        "value": "PU Plastic Paint, Metal Paint, Solid Color Paint",
+        "unit": ""
+      },
+      {
+        "label": "K Main Applications",
+        "value": "Industrial Anti-corrosive Paint, Metal Paint, Plastic Paint, Wood Paint",
+        "unit": ""
+      }
+    ]
+  },
+  "HM8160E": {
+    "name": "HM8160E",
+    "features_zh": "高光泽、高丰满度、耐化学好",
+    "features_en": "High gloss, high build, outstanding chemical resistance",
+    "specs_zh": [
+      {
+        "label": "Main Applications",
+        "value": "船舶漆、工业漆",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Main Applications",
+        "value": "Marine Paint, Industrial Paint",
+        "unit": ""
+      }
+    ]
+  },
+  "HM8160K": {
+    "name": "HM8160K",
+    "features_zh": "硬度高、干燥快、相容性好",
+    "features_en": "High hardness, fast drying, good compatibility",
+    "specs_zh": [
+      {
+        "label": "ey Features",
+        "value": "高光泽、高丰满度、流平性好",
+        "unit": ""
+      },
+      {
+        "label": "Main Applications",
+        "value": "工业防腐漆、金属、塑胶、木器漆",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "ey Features",
+        "value": "High gloss, high build, excellent levelling property",
+        "unit": ""
+      },
+      {
+        "label": "Main Applications",
+        "value": "Industrial Anti-corrosive Paint, Metal Paint, Plastic Paint, Wood Paint",
+        "unit": ""
+      }
+    ]
+  },
+  "HM8170": {
+    "name": "HM8170",
+    "features_zh": "高固含、丰满度好、流平性佳",
+    "features_en": "High solid content, good build, excellent levelling property",
+    "specs_zh": [
+      {
+        "label": "Main Applications",
+        "value": "双组份PU塑胶漆",
+        "unit": ""
+      },
+      {
+        "label": "S Main Applications",
+        "value": "工业漆、集装箱漆",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Main Applications",
+        "value": " Two-component PU Plastic Paint",
+        "unit": ""
+      },
+      {
+        "label": "S Main Applications",
+        "value": "Industrial Paint, Container Paint",
+        "unit": ""
+      }
+    ]
+  },
+  "HM8180": {
+    "name": "HM8180",
+    "features_zh": "高光泽、丰满度、润湿分散佳",
+    "features_en": "High gloss, good build, excellent wetting and dispersibility",
+    "specs_zh": [
+      {
+        "label": "Main Applications",
+        "value": "双组份聚氨酯涂料",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Main Applications",
+        "value": "Two-component Polyurethane Coating",
+        "unit": ""
+      }
+    ]
+  },
+  "HM8180E": {
+    "name": "HM8180E",
+    "features_zh": "耐候性、耐黄变性好、相容性优",
+    "features_en": "Outstanding weather resistance, good yellowing resistance, superior compatibility"
+  },
+  "HM6260S": {
+    "name": "HM6260S",
+    "features_zh": "干燥快、高硬度、颜料润湿性好",
+    "features_en": "Fast drying, high hardness, excellent pigment wetting property"
+  },
+  "HM2140": {
+    "name": "HM2140",
+    "features_zh": "分散性好、干燥快、附着力好",
+    "features_en": "Excellent dispersibility, fast drying, good adhesion"
+  },
+  "HM2150D": {
+    "name": "HM2150D",
+    "features_zh": "光泽高、硬度好，与NC相容性好",
+    "features_en": "High gloss, good hardness, excellent compatibility with NC"
+  },
+  "HMWT40": {
+    "name": "HMWT40",
+    "features_zh": "稳定性好 漆膜硬度高、附着力优异、良好的柔韧性",
+    "features_en": "Good stability, high film hardness, excellent adhesion, good flexibility"
+  },
+  "HMWT52": {
+    "name": "HMWT52",
+    "features_zh": "快干、硬度高、耐盐雾性能好",
+    "features_en": "Fast drying, high hardness, excellent salt spray resistance"
+  },
+  "HMWT54": {
+    "name": "HMWT54",
+    "features_zh": "无VOC 稳定性好、快干、硬度高",
+    "features_en": "VOC-free, good stability, fast drying, high hardness"
+  },
+  "HMWT75": {
+    "name": "HMWT75",
+    "features_zh": "高稳定性、漆膜硬度高、附着力优异、光泽度高",
+    "features_en": "High stability, high film hardness, excellent adhesion, high gloss"
+  },
+  "HMWA43": {
+    "name": "HMWA43",
+    "features_zh": "高光泽和丰满度，附着力强，耐水好，防锈性优异",
+    "features_en": "High gloss and build, strong adhesion, excellent water resistance, outstanding rust resistance"
+  },
+  "HMWA43E": {
+    "name": "HMWA43E",
+    "features_zh": "水性能好、耐候性好、耐盐雾、适合底面合一漆",
+    "features_en": "Good water resistance, excellent weather resistance, salt spray resistance, suitable for one-coat paint"
+  },
+  "HMWA72": {
+    "name": "HMWA72",
+    "features_zh": "干燥快、硬度强、高光泽、初期耐水好",
+    "features_en": "Fast drying, high hardness, high gloss, good early water resistance"
+  },
+  "HMWA74E": {
+    "name": "HMWA74E",
+    "features_zh": "高光泽、初期耐水好、降粘快",
+    "features_en": "High gloss, good early water resistance, rapid viscosity reduction"
+  },
+  "HMWA75E": {
+    "name": "HMWA75E",
+    "features_zh": "高光泽、丰满度高、防锈性优异",
+    "features_en": "High gloss, high build, outstanding rust resistance"
+  },
+  "HMWA75S": {
+    "name": "HMWA75S",
+    "features_zh": "高光泽、丰满度高 耐候性强",
+    "features_en": "High gloss, high build, excellent weather resistance"
+  },
+  "HMWA77": {
+    "name": "HMWA77",
+    "features_zh": "高颜基比 高光泽 附着力强 耐水好",
+    "features_en": "High pigment-binder ratio, high gloss, strong adhesion, excellent water resistance"
+  },
+  "HM-207": {
+    "name": "HM-207",
+    "description_zh": "HM-207 聚丙二醇二缩水甘油醚",
+    "description_en": "HM-207 Polypropylene Glycol Diglycidyl Ether",
+    "packaging_zh": "200公斤/铁桶 或 1000公斤/吨桶",
+    "packaging_en": "200 kg/steel drum or 1000 kg/IBC drum",
+    "application_zh": "HM-207（Polypropylene Glycol Diglycidyl Ether，简称 PPGDGE）是一种长链双官能团脂肪族环氧活性稀释剂。它与聚乙二醇二缩水甘油醚（PEGDGE）结构非常相似，唯一的区别在于中间的柔性链是 “聚丙二醇”（PPG）而非 “聚乙二醇”（PEG）。这一微小的结构差异（多了侧甲基），赋予了它截然不同的性能特点 ——更强的疏水性。",
+    "application_en": "HM-207 (Polypropylene Glycol Diglycidyl Ether, abbreviated as PPGDGE) is a long-chain difunctional aliphatic epoxy reactive diluent.It has a very similar structure to Polyethylene Glycol Diglycidyl Ether (PEGDGE). The only difference is that the flexible chain in the middle is polypropylene glycol (PPG) rather than polyethylene glycol (PEG).This slight structural difference (with an additional methyl side group) gives it distinctly different properties — stronger hydrophobicity."
+  },
+  "HM-215": {
+    "name": "HM-215",
+    "description_zh": "HM-215 聚乙二醇二缩水甘油醚",
+    "description_en": "HM-215 Polyethylene Glycol Diglycidyl Ether",
+    "packaging_zh": "200公斤/铁桶 或 1000公斤/吨桶",
+    "packaging_en": "200 kg/steel drum or 1000 kg/IBC drum",
+    "application_zh": "反应性:\n作为双官能团稀释剂，它参与交联反应，不会像单官能稀释剂那样降低太多的交联密度，但会显著降低固化物的玻璃化转变温度（Tg）。",
+    "features_zh": "反应活性：反应性",
+    "features_en": "Reactivity: Reactivity"
+  },
+  "HM-216": {
+    "name": "HM-216",
+    "description_zh": "HM-216 三乙二醇二缩水甘油醚",
+    "description_en": "HM-216 Triethylene Glycol Diglycidyl Ether",
+    "application_zh": "HM-216（简称 TEGDE）是双官能脂肪族环氧活性稀释剂，因分子含长聚醚链，兼具低粘度、高柔韧性与优异亲水性，适配水性环氧及高韧性需求场景。",
+    "application_en": "HM-216 (abbreviated as TEGDE) is a difunctional aliphatic epoxy reactive diluent. With long polyether chains in its molecule, it features low viscosity, high flexibility and excellent hydrophilicity, making it suitable for waterborne epoxy systems and applications requiring high toughness.",
+    "specs_zh": [
+      {
+        "label": "Properties Content",
+        "value": "HM-216 是性能均衡的双官能环氧稀释剂，以高柔韧性、优异亲水性、较低毒性为核心优势，特别适合水性环氧与高韧性配方，在环保与高性能要求的涂料、胶粘剂、电子灌封等领域应用广泛。",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Properties Content",
+        "value": "HM-216 is a well-balanced difunctional epoxy reactive diluent with core advantages of high flexibility, excellent hydrophilicity and low toxicity. It is especially suitable for waterborne epoxy and high-toughness formulations, and is widely used in environmentally friendly and high-performance coatings, adhesives, electronic potting and other fields.",
+        "unit": ""
+      }
+    ]
+  },
+  "HM-669": {
+    "name": "HM-669",
+    "description_zh": "HM-669 乙二醇二缩水甘油醚",
+    "description_en": "HM-669 Ethylene Glycol Diglycidyl Ether",
+    "application_zh": "水性环氧体系：:\n由于其具有一定的亲水性，常被用于水性环氧树脂的改性或作为水性体系的活性稀释剂，帮助分散。\n\n2.电子电气灌封：:\n低粘度利于深层灌注，固化物韧性与绝缘性好，适合精密电子元件灌封。\n\n3.纺织整理剂：:\n作为交联剂用于纺织品的抗皱、防缩整理（耐久压烫整理）。\n\n4.化学中间体：:\n用于合成各种改性环氧树脂、离子交换树脂或用于有机合成。\n\n5.造纸助剂：:\n用于纸张的增强剂和湿强剂。",
+    "application_en": "Waterborne Epoxy Systems：:\nDue to its certain hydrophilicity, it is often used for the modification of waterborne epoxy resins or as a reactive diluent in waterborne systems to aid dispersion.\n\n2.Electronic and Electrical Potting：:\n2.Used for potting small electronic components. Low viscosity facilitates deep pouring, and difunctionality ensures excellent electrical properties after curing.\n\n3.Textile Finishing Agent：:\nUsed as a crosslinking agent for anti-wrinkle and anti-shrinking finishing of textiles (durable press finishing).\n\n4.Chemical Intermediate：:\nUsed in the synthesis of various modified epoxy resins, ion exchange resins, or for organic synthesis.\n\n5.Paper Auxiliary：:\nUsed as a strengthening agent and wet strength agent for paper."
+  },
+  "HM-692": {
+    "name": "HM-692",
+    "description_zh": "HM-692 苄基缩水甘油醚",
+    "description_en": "HM-692 Benzyl Glycidyl Ether",
+    "application_zh": "HM-692（简称 BGE）是一种单官能团芳香族环氧活性稀释剂。它结合了脂肪族稀释剂的低粘度和芳香族结构的良好相溶性，主要用于降低环氧树脂粘度并改善其工艺性能。",
+    "application_en": "HM-692 (abbreviated as BGE) is a monofunctional aromatic epoxy reactive diluent. It combines the low viscosity of aliphatic diluents with good compatibility of the aromatic structure. It is mainly used to reduce the viscosity of epoxy resins and improve their processability.",
+    "features_zh": "毒性：毒性",
+    "features_en": "Toxicity: Toxicity",
+    "specs_zh": [
+      {
+        "label": "Epoxyresinreactivediluent Content",
+        "value": "主要用于无溶剂环氧涂料、地坪涂料、防腐涂料。",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Epoxyresinreactivediluent Content",
+        "value": "1.Mainly used in solvent-free epoxy coatings, floor coatings and anti-corrosion coatings.",
+        "unit": ""
+      }
+    ]
+  },
+  "HM-622": {
+    "name": "HM-622",
+    "description_zh": "HM-622 1.4-丁二醇二缩水甘油醚",
+    "description_en": "HM-622 1,4-Butanediol Diglycidyl Ether",
+    "application_zh": "HM-622（简称 BDDE）是双官能团脂肪族缩水甘油醚，以极低粘度、强稀释增韧与优异交联性著称，双环氧端基 + 柔性丁基链，水溶性好，兼顾稀释与增韧，是环氧体系核心活性稀释剂与交联剂。",
+    "application_en": "HM-622 (abbreviated as BDDE) is a difunctional aliphatic glycidyl ether, famous for its ultra-low viscosity, strong dilution and toughening effect, as well as excellent crosslinking performance. With two epoxy end groups and a flexible butyl chain, it has good water solubility, balancing both dilution and toughening. It is a key reactive diluent and crosslinking agent for epoxy systems."
+  },
+  "HM-632": {
+    "name": "HM-632",
+    "description_zh": "HM-632 1.6-己二醇二缩水甘油醚",
+    "description_en": "HM-632 1,6-Hexanediol Diglycidyl Ether",
+    "application_zh": "HM-632是一种低毒性的环氧分子，其长链末端带有两个环氧侧基。它主要用作环氧树脂的反应性稀释剂，可赋予树脂高强度和抗冲击性。HM-632可用于合成环氧聚合物，以开发形状记忆聚合物。它也可用于阳离子聚合物的光聚合。",
+    "application_en": "HM-632 is a low-toxicity epoxy compound with two epoxy groups at the ends of its long molecular chain. It is mainly used as a reactive diluent for epoxy resins, providing high strength and impact resistance to the resin. HM-632 can be used in the synthesis of epoxy polymers for the development of shape-memory polymers. It can also be applied in the photopolymerization of cationic polymers."
+  },
+  "HM-678": {
+    "name": "HM-678",
+    "description_zh": "HM-678 新戊二醇二缩水甘油醚",
+    "description_en": "HM-678 Neopentyl Glycol Diglycidyl Ether",
+    "application_zh": "HM-678是一种双官能团环氧树脂活性稀释剂，其长链末端带有两个环氧侧基。低粘度、低毒、色浅，兼具降粘、增韧与交联功能，在涂料、胶粘剂、电子电气、复合材料等领域应用广泛。",
+    "application_en": "HM-678 is a difunctional epoxy reactive diluent with two epoxy groups at the ends of its long molecular chain. It features low viscosity, low toxicity and light color, combining the functions of viscosity reduction, toughening and crosslinking. It is widely used in coatings, adhesives, electrical and electronic industries, composite materials and other fields.",
+    "specs_zh": [
+      {
+        "label": "Specialty Coatings Content",
+        "value": "适配风电叶片、桥梁等重防腐涂料，以及电机、变压器用绝缘涂料，平衡工艺性与性能。",
+        "unit": ""
+      },
+      {
+        "label": "Recommended Dosage Content",
+        "value": "环氧质量的 5%-15%，过量可能降低 Tg 与耐热性。",
+        "unit": ""
+      },
+      {
+        "label": "Curing Compatibility Content",
+        "value": "与胺类、酸酐类固化剂相容性好，需根据体系调整用量与固化参数。",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Specialty Coatings Content",
+        "value": "Suitable for heavy-duty anti-corrosion coatings such as wind turbine blades and bridges, as well as insulating coatings for motors and transformers, balancing processability and performance.",
+        "unit": ""
+      },
+      {
+        "label": "Recommended Dosage Content",
+        "value": "5%–15% based on the mass of epoxy resin. Excessive addition may reduce Tg and heat resistance.",
+        "unit": ""
+      },
+      {
+        "label": "Curing Compatibility Content",
+        "value": "Good compatibility with amine and anhydride curing agents. The dosage and curing parameters should be adjusted according to the specific system.",
+        "unit": ""
+      }
+    ]
+  },
+  "HM-691": {
+    "name": "HM-691",
+    "description_zh": "HM-691 邻甲苯基缩水甘油醚",
+    "description_en": "HM-691 o-Cresyl Glycidyl Ether",
+    "application_zh": "防腐涂料：:\n用于重防腐涂料（如船舶、化工设备、桥梁等），提升涂层的耐盐雾、耐化学品与耐候性，同时改善涂料施工时的流平性。\n\n结构胶粘剂：:\n在环氧结构胶中降低粘度，提升对基材的浸润性，增强粘接强度与耐老化性，适用于金属、复合材料、陶瓷等的高强度粘接。\n\n电子密封剂：:\n用于电子元器件的灌封与密封，在降低体系粘度的同时，保证密封后的耐湿热、耐化学性与电绝缘保护。\n\n4.SMC/BMC 模塑料:\n用于片状模塑料（SMC）、团状模塑料（BMC），优化成型工艺性，提升制品的力学性能与耐腐蚀性。",
+    "application_en": "Anti-corrosion Coatings：:\nUsed in heavy-duty anti-corrosion coatings (e.g., ships, chemical equipment, bridges, etc.) to enhance salt spray resistance, chemical resistance, and weathering resistance, while improving leveling during coating application.\n\nStructural Adhesives：:\nReduces viscosity in epoxy structural adhesives, improves wettability to substrates, and enhances bonding strength and aging resistance. Suitable for high-strength bonding of metals, composites, ceramics, etc.\n\nElectronic Sealants：:\nUsed for potting and sealing of electronic components, reducing system viscosity while ensuring resistance to humidity and heat, chemical resistance, and electrical insulation after sealing.\n\n4.SMC/BMC Molding Compounds:\nUsed in Sheet Molding Compounds (SMC) and Bulk Molding Compounds (BMC) to optimize molding processability and improve mechanical properties and corrosion resistance of finished products.",
+    "specs_zh": [
+      {
+        "label": "Composite Materials",
+        "value": "3.复合材料",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Composite Materials",
+        "value": "3.Composite Materials",
+        "unit": ""
+      }
+    ]
+  },
+  "HM-AGE": {
+    "name": "HM-AGE",
+    "description_zh": "HM-AGE 碳十二十四烷基缩水甘油醚",
+    "description_en": "HM-AGE C10–C14 Alkyl Glycidyl Ether",
+    "application_zh": "HM-AGE主要用途之一是在有机合成领域。由于其分子结构中含有缩水甘油基团，这使得它能够参与多种有机反应，如环氧化、开环聚合等，从而合成出具有特定功能和性质的有机化合物。此外，由于其并非危险化学品，在操作和使用过程中相对安全，减少了潜在的风险和危害。",
+    "application_en": "One of the main uses of HM‑AGE is in the field of organic synthesis. Since its molecular structure contains glycidyl groups, it can participate in various organic reactions such as epoxidation and ring‑opening polymerization, thereby synthesizing organic compounds with specific functions and properties. In addition, as it is not a hazardous chemical, it is relatively safe during handling and use, reducing potential risks and hazards.",
+    "specs_zh": [
+      {
+        "label": "Adhesivesandsealants",
+        "value": "2.胶粘剂与密封剂",
+        "unit": ""
+      },
+      {
+        "label": "Electricalandelectronicindustry",
+        "value": "3.电子电气领域",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Adhesivesandsealants",
+        "value": "2.Adhesives and sealants",
+        "unit": ""
+      },
+      {
+        "label": "Electricalandelectronicindustry",
+        "value": "3.Electrical and electronic industry",
+        "unit": ""
+      }
+    ]
+  },
+  "HM501": {
+    "name": "HM501",
+    "features_zh": "用于绝缘材料、浸渍料、无溶剂型涂料、胶粘剂、电子灌封、电工浇注等领域。",
+    "features_en": "Used in fields such as insulation materials, impregnating materials, solvent-free coatings, adhesives, electronic potting, and electrical casting."
+  },
+  "HM620": {
+    "name": "HM620"
+  },
+  "HM621": {
+    "name": "HM621"
+  },
+  "HM710": {
+    "name": "HM710"
+  },
+  "HM712": {
+    "name": "HM712"
+  },
+  "HMWA715": {
+    "name": "HMWA715"
+  },
+  "HMWA716": {
+    "name": "HMWA716"
+  },
+  "HM201": {
+    "name": "HM201"
+  },
+  "HM202": {
+    "name": "HM202"
+  },
+  "HM635": {
+    "name": "HM635"
+  },
+  "HM661": {
+    "name": "HM661",
+    "specsEn": [
+      {
+        "label": "0 Application",
+        "value": "Epoxy topcoat for flooring  Electronic potting adhesive",
+        "unit": ""
+      },
+      {
+        "label": "1 Application",
+        "value": "Self-leveling epoxy floor topcoat  Epoxy casting material",
+        "unit": ""
+      },
+      {
+        "label": "3 Application",
+        "value": "Composite materials; Pipe winding; Tank winding; ",
+        "unit": ""
+      },
+      {
+        "label": "6 Application",
+        "value": "Jewelry adhesive  Flexible LED strip",
+        "unit": ""
+      },
+      {
+        "label": "7 Application",
+        "value": "Jewelry adhesive; Electronic potting compound; (FRP) products",
+        "unit": ""
+      }
+    ]
+  },
+  "HM810": {
+    "name": "HM810"
+  },
+  "HM819": {
+    "name": "HM819"
+  },
+  "HM820": {
+    "name": "HM820"
+  },
+  "DMP-30": {
+    "name": "DMP-30",
+    "description_zh": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚）",
+    "description_en": "DMP-30 (2,4,6-tris(dimethylaminomethyl)phenol)",
+    "application_zh": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚），2,4,6-TRIS(DIMETHYLAMINOMETHYL)PHENOL 是一种重要的化工助剂，其结构为苯酚环上的三个位置（2,4,6位）被二甲氨基甲基（—CH₂N(CH₃)₂）取代，兼具酚的活性和叔胺的碱性，可以替代K54，广泛应用于环氧树脂固化剂、催化剂和改性剂。",
+    "application_en": "DMP-30 (2,4,6-tris(dimethylaminomethyl)phenol) is an important chemical additive. Its structure features three dimethylaminomethyl groups (–CH₂N(CH₃)₂) substituted at the 2-, 4-, and 6-positions of the phenol ring. It combines the reactivity of phenols and the basicity of tertiary amines, can replace K54, and is widely used as an epoxy resin curing agent, catalyst, and modifier.",
+    "features_zh": "毒性：对人体有刺激性，可能引起过敏或灼伤。",
+    "features_en": "Toxicity: Irritating to humans, may cause allergic reactions or burns.",
+    "specs_zh": [
+      {
+        "label": "Chemical Name",
+        "value": "2,4,6-三(二甲氨基甲基)苯酚",
+        "unit": ""
+      },
+      {
+        "label": "Boiling Point",
+        "value": "约250°C（分解）",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Chemical Name",
+        "value": "2,4,6-Tris(dimethylaminomethyl)phenol",
+        "unit": ""
+      },
+      {
+        "label": "Boiling Point",
+        "value": "Approx. 250 °C (decomposes)",
+        "unit": ""
+      },
+      {
+        "label": "Viscosity",
+        "value": "160~260 mPa·s (at 25 °C)",
+        "unit": ""
+      }
+    ]
+  },
+  "聚醚胺HM230": {
+    "name": "聚醚胺HM230",
+    "description_zh": "聚醚胺 HM230",
+    "description_en": "Polyetheramine HM230",
+    "packaging_zh": "195公斤/铁桶 或 950公斤/吨桶",
+    "packaging_en": "195 kg/steel drum or 950 kg/IBC (intermediate bulk container)",
+    "application_zh": "聚醚胺HM230（Polyetheramine HM230）是一种主要由伯氨基封端的聚环氧丙烷化合物，以聚丙二醇（PPG）为主链，两端为氨基（-NH₂）封端的线性分子。其特点具有低粘度、低色度、低蒸汽压等特点。",
+    "application_en": "Polyetheramine HM230 is a polypropylene oxide compound mainly terminated with primary amino groups. It is a linear molecule with polypropylene glycol (PPG) as the main chain and amino groups (-NH₂) at both ends. It is characterized by low viscosity, low chromaticity, and low vapor pressure.",
+    "features_zh": "反应活性：伯氨基（-NH₂）活性高，可与环氧基、异氰酸酯基等发生反应。\n柔性链段：聚醚结构赋予制品柔韧性和抗冲击性。\n耐水解性：聚醚链段化学稳定性较好。\n低毒性：相对其他胺类固化剂毒性较低。",
+    "features_en": "Reactivity: Primary amino groups (-NH₂) have high reactivity and can react with epoxy groups, isocyanate groups, etc.\nFlexible Chain Segment: The polyether structure endows the products with flexibility and impact resistance.\nHydrolysis Resistance: The polyether segments have good chemical stability.\nLow Toxicity: Lower toxicity compared to other amine curing agents.",
+    "specs_zh": [
+      {
+        "label": "Molecular Weight",
+        "value": "约 230",
+        "unit": ""
+      },
+      {
+        "label": "外观",
+        "value": "无色至淡黄色透明液体",
+        "unit": ""
+      },
+      {
+        "label": "Active Hydrogen Equivalent",
+        "value": "约115 g/eq（每个分子含2个活泼氢）。",
+        "unit": ""
+      },
+      {
+        "label": "粘度",
+        "value": "约12 mPa·s（25°C）。",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Molecular Weight",
+        "value": "Approximately 230",
+        "unit": ""
+      },
+      {
+        "label": "Appearance",
+        "value": "Colorless to pale yellow transparent liquid",
+        "unit": ""
+      },
+      {
+        "label": "Active Hydrogen Equivalent",
+        "value": "Approximately 115 g/eq (each molecule contains 2 active hydrogen atoms)",
+        "unit": ""
+      },
+      {
+        "label": "Viscosity",
+        "value": "Approximately 12 mPa·s (25°C)",
+        "unit": ""
+      }
+    ]
+  },
+  "聚醚胺HM400": {
+    "name": "聚醚胺HM400",
+    "description_zh": "聚醚胺 HM400",
+    "description_en": "Polyetheramine HM400",
+    "application_zh": "聚醚胺HM400主要用于环氧树脂固化剂、阴极电泳漆固化剂、聚脲固化剂、饰品胶 (软胶) 固化剂；热塑性聚酰胺胶粘剂；电子封口胶固化剂、电子灌封料固化剂；RIM 聚氨酯、聚脲、喷涂聚脲；聚醚胺类改性固化剂等。",
+    "application_en": "Polyetheramine HM400 is mainly used as epoxy resin curing agent, cathodic electrophoretic paint curing agent, polyurea curing agent, jewelry adhesive (soft adhesive) curing agent; thermoplastic polyamide adhesive; electronic potting adhesive curing agent, electronic encapsulant curing agent; RIM polyurethane, polyurea, spray polyurea; polyetheramine modified curing agent, etc.",
+    "features_zh": "毒性：对皮肤、眼睛有刺激性。",
+    "features_en": "Toxicity: Irritating to skin and eyes.",
+    "specs_zh": [
+      {
+        "label": "Molecular Weight",
+        "value": "约 430",
+        "unit": ""
+      },
+      {
+        "label": "外观",
+        "value": "无色至淡黄色透明液体",
+        "unit": ""
+      },
+      {
+        "label": "Active Hydrogen Equivalent",
+        "value": "约115 g/eq（每个分子含2个活泼氢）。",
+        "unit": ""
+      },
+      {
+        "label": "粘度",
+        "value": "约12 mPa·s（25°C）",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Molecular Weight",
+        "value": "Approximately 430",
+        "unit": ""
+      },
+      {
+        "label": "Appearance",
+        "value": "Colorless to pale yellow transparent liquid",
+        "unit": ""
+      },
+      {
+        "label": "Active Hydrogen Equivalent",
+        "value": "Approximately 115 g/eq (each molecule contains 2 active hydrogen atoms)",
+        "unit": ""
+      },
+      {
+        "label": "Viscosity",
+        "value": "Approximately 12 mPa·s (25°C)",
+        "unit": ""
+      }
+    ]
+  },
+  "聚醚胺HM403": {
+    "name": "聚醚胺HM403",
+    "description_zh": "聚醚胺 HM403",
+    "description_en": "Polyetheramine HM403",
+    "application_zh": "聚醚胺HM403（Polyetheramine HM403）主要用于喷涂聚脲和RIM的关键组份、阴极电泳漆固化剂；环氧树脂固化剂、饰品胶 (软胶) 固化剂；聚醚胺类改性固化剂等。",
+    "application_en": "Polyetheramine HM403 is mainly used as a key component for spray polyurea and RIM, cathodic electrophoretic paint curing agent; epoxy resin curing agent, jewelry adhesive (soft adhesive) curing agent; polyetheramine modified curing agent, etc.",
+    "specs_zh": [
+      {
+        "label": "Molecular Weight",
+        "value": "约 440",
+        "unit": ""
+      },
+      {
+        "label": "外观",
+        "value": "无色至淡黄色透明液体",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Molecular Weight",
+        "value": "Approximately 440",
+        "unit": ""
+      },
+      {
+        "label": "Appearance",
+        "value": "Colorless to pale yellow transparent liquid",
+        "unit": ""
+      }
+    ]
+  },
+  "聚醚胺HM2000": {
+    "name": "聚醚胺HM2000",
+    "description_zh": "聚醚胺 HM2000",
+    "description_en": "Polyetheramine HM2000",
+    "application_zh": "聚醚胺HM2000 主要用于喷涂聚脲和RIM的关键组份、阴极电泳漆固化剂；环氧树脂固化剂、饰品胶 (软胶) 固化剂；聚醚胺类改性固化剂等。",
+    "application_en": "Polyetheramine HM2000 is mainly used as a key component for spray polyurea and RIM, cathodic electrophoretic paint curing agent; epoxy resin curing agent, jewelry adhesive (soft adhesive) curing agent; polyetheramine modified curing agent, etc.",
+    "specs_zh": [
+      {
+        "label": "Molecular Weight",
+        "value": "约 2000",
+        "unit": ""
+      },
+      {
+        "label": "外观",
+        "value": "无色至淡黄色透明液体",
+        "unit": ""
+      },
+      {
+        "label": "Active Hydrogen Equivalent",
+        "value": "约115 g/eq（每个分子含2个活泼氢）。",
+        "unit": ""
+      },
+      {
+        "label": "粘度",
+        "value": "约12 mPa·s（25°C）",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Molecular Weight",
+        "value": "Approximately 2000",
+        "unit": ""
+      },
+      {
+        "label": "Appearance",
+        "value": "Colorless to pale yellow transparent liquid",
+        "unit": ""
+      },
+      {
+        "label": "Active Hydrogen Equivalent",
+        "value": "Approximately 115 g/eq (each molecule contains 2 active hydrogen atoms)",
+        "unit": ""
+      },
+      {
+        "label": "Viscosity",
+        "value": "Approximately 12 mPa·s (25°C)",
+        "unit": ""
+      }
+    ]
+  },
+  "聚醚胺HM5000": {
+    "name": "聚醚胺HM5000",
+    "description_zh": "聚醚胺 HM5000",
+    "description_en": "Polyetheramine HM5000",
+    "application_zh": "聚醚胺HM5000 主要用于喷涂聚脲交联，环氧树脂固化剂、聚醚胺类改性固化剂、表面活性剂、腐蚀抑制剂，胺类管固化剂；鱼竿 高尔夫球杆。",
+    "application_en": "Polyetheramine HM5000 is mainly used for spray polyurea crosslinking, epoxy resin curing agent, polyetheramine modified curing agent, surfactant, corrosion inhibitor, amine pipe curing agent; fishing rods, golf clubs.",
+    "specs_zh": [
+      {
+        "label": "Molecular Weight",
+        "value": "约 5000",
+        "unit": ""
+      },
+      {
+        "label": "外观",
+        "value": "无色至淡黄色透明液体",
+        "unit": ""
+      },
+      {
+        "label": "Active Hydrogen Equivalent",
+        "value": "约115 g/eq（每个分子含2个活泼氢）",
+        "unit": ""
+      },
+      {
+        "label": "粘度",
+        "value": "约12 mPa·s（25°C）",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Molecular Weight",
+        "value": "Approximately 5000",
+        "unit": ""
+      },
+      {
+        "label": "Appearance",
+        "value": "Colorless to pale yellow transparent liquid",
+        "unit": ""
+      },
+      {
+        "label": "Active Hydrogen Equivalent",
+        "value": "Approximately 115 g/eq (each molecule contains 2 active hydrogen atoms)",
+        "unit": ""
+      },
+      {
+        "label": "Viscosity",
+        "value": "Approximately 12 mPa·s (25°C)",
+        "unit": ""
+      }
+    ]
+  },
+  "聚醚胺HM600": {
+    "name": "聚醚胺HM600",
+    "description_zh": "聚醚胺 HM600",
+    "description_en": "Polyetheramine HM600",
+    "application_zh": "聚醚胺HM600主要用于聚酰胺改性，增强亲水性；制备无生物排斥性的物品或涂料；与异氰酸酯反应制备 水凝胶等。",
+    "application_en": "Polyetheramine HM600 is mainly used for polyamide modification to enhance hydrophilicity; preparation of non-biofouling articles or coatings; reaction with isocyanates to prepare hydrogels, etc.",
+    "specs_zh": [
+      {
+        "label": "Molecular Weight",
+        "value": "约 600",
+        "unit": ""
+      },
+      {
+        "label": "外观",
+        "value": "无色至淡黄色透明液体",
+        "unit": ""
+      },
+      {
+        "label": "Active Hydrogen Equivalent",
+        "value": "约115 g/eq（每个分子含2个活泼氢）",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Molecular Weight",
+        "value": "Approximately 600",
+        "unit": ""
+      },
+      {
+        "label": "Appearance",
+        "value": "Colorless to pale yellow transparent liquid",
+        "unit": ""
+      },
+      {
+        "label": "Active Hydrogen Equivalent",
+        "value": "Approximately 115 g/eq (each molecule contains 2 active hydrogen atoms)",
+        "unit": ""
+      }
+    ]
+  },
+  "4,4'-二氨基二环己基甲烷(HMDA)": {
+    "name": "4,4'-二氨基二环己基甲烷(HMDA)",
+    "description_zh": "4,4'-二氨基二环己基甲烷(HMDA)",
+    "description_en": "4,4'-Diaminodicyclohexylmethane(HMDA)",
+    "packaging_zh": "180公斤/铁桶 180 kg/steel drum; sealed and protected from light; stored in a cool and dry place; keep away from oxidants and acids.",
+    "application_zh": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+    "application_en": "HMDA (4,4'-Diaminodicyclohexylmethane) is an important alicyclic diamine compound. Two cyclohexyl groups are connected by a methylene group (—CH₂—), and each cyclohexyl group has an amino group (—NH₂) at the 4-position. It may exist in different stereoisomers (such as cis/trans configurations), which affect its crystallinity and reactivity. It features low volatility, high thermal stability, and the cured material has excellent yellowing resistance (superior to aromatic diamines).",
+    "features_zh": "与传统的芳香族二胺化合物相比，HMDA拥有脂环结构，因此具有优异的特殊性能，如耐氧化性好介电常数低、溶解性好、折光指数小、光损耗小、柔韧性较好等。",
+    "features_en": "Compared with traditional aromatic diamine compounds, HMDA has an alicyclic structure, thus possessing excellent special properties such as good oxidation resistance, low dielectric constant, good solubility, low refractive index, low optical loss, and good flexibility.",
+    "specs_zh": [
+      {
+        "label": "外观",
+        "value": "白色至淡黄色结晶或粉末",
+        "unit": ""
+      },
+      {
+        "label": "Boiling Point",
+        "value": "约120°C（0.1 mmHg下）",
+        "unit": ""
+      },
+      {
+        "label": "Melting Point",
+        "value": "35~50°C （取决于异构体比例）",
+        "unit": ""
+      },
+      {
+        "label": "Alkalinity",
+        "value": "氨基具有碱性，可与酸反应生成盐。",
+        "unit": ""
+      },
+      {
+        "label": "Characteristics",
+        "value": "与传统的芳香族二胺化合物相比，HMDA拥有脂环结构，因此具有优异的特殊性能，如耐氧化性好介电常数低、溶解性好、折光指数小、光损耗小、柔韧性较好等。",
+        "unit": ""
+      },
+      {
+        "label": "Curing Agent Content",
+        "value": "HMDI、环氧固化剂、聚酰胺材料、电子封装材料、高性能涂料；",
+        "unit": ""
+      },
+      {
+        "label": "Application Fields3",
+        "value": "(3)光学材料、液晶显示材料、光纤通讯材料、复合材料（如航空航天部件）；",
+        "unit": ""
+      },
+      {
+        "label": "Application Fields4",
+        "value": "(4)透明装甲防弹玻璃、高速列车前挡玻璃、光学镜片、高档氨纶的关键单体。",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Appearance",
+        "value": "White to pale yellow crystal or powder",
+        "unit": ""
+      },
+      {
+        "label": "Boiling Point",
+        "value": "Approximately 120°C (at 0.1 mmHg)",
+        "unit": ""
+      },
+      {
+        "label": "Melting Point",
+        "value": "35~50°C (depending on isomer ratio)",
+        "unit": ""
+      },
+      {
+        "label": "Alkalinity",
+        "value": "Amino groups are basic and can react with acids to form salts",
+        "unit": ""
+      },
+      {
+        "label": "Characteristics",
+        "value": "Compared with traditional aromatic diamine compounds, HMDA has an alicyclic structure, thus possessing excellent special properties such as good oxidation resistance, low dielectric constant, good solubility, low refractive index, low optical loss, and good flexibility.",
+        "unit": ""
+      },
+      {
+        "label": "Curing Agent Content",
+        "value": "HMDI, epoxy curing agent, polyamide material, electronic packaging material, high-performance coating;",
+        "unit": ""
+      },
+      {
+        "label": "Application Fields3",
+        "value": "(3)Optical materials, liquid crystal display materials, optical fiber communication materials, composite materials (such as aerospace components);",
+        "unit": ""
+      },
+      {
+        "label": "Application Fields4",
+        "value": "(4)Key monomer for transparent armor bulletproof glass, high-speed train windshield, optical lenses, and high-grade spandex.",
+        "unit": ""
+      }
+    ]
+  },
+  "异佛尔酮二胺(IPDA)": {
+    "name": "异佛尔酮二胺(IPDA)",
+    "description_zh": "异佛尔酮二胺(IPDA)",
+    "description_en": "Isophorone Diamine (IPDA)",
+    "packaging_zh": "180公斤/铁桶 密封避光，保持阴凉干燥。",
+    "packaging_en": "180 kg/steel drum; sealed and protected from light; stored in a cool and dry place.",
+    "application_zh": "异佛尔酮二胺（IPDA）是一种脂环族二元胺，化学名称为 3-氨基甲基-3,5,5-三甲基环己基胺（Isophorone Diamine），含两个伯氨基（−NH₂），具有反应活性高、空间位阻适中的特点，与环氧基团反应形成交联网络，固化产物具有高机械强度、耐化学品性和耐候性，广泛用于环氧固化剂、聚氨酯改性剂等。",
+    "application_en": "Isophorone Diamine (IPDA) is an alicyclic diamine with the chemical name 3-Aminomethyl-3,5,5-trimethylcyclohexanamine. It contains two primary amino groups (−NH₂), featuring high reactivity and moderate steric hindrance. It reacts with epoxy groups to form a cross-linked network, and the cured product has high mechanical strength, chemical resistance and weather resistance. It is widely used as epoxy curing agent, polyurethane modifier, etc.",
+    "specs_zh": [
+      {
+        "label": "外观",
+        "value": "无色至淡黄色液体，有氨味",
+        "unit": ""
+      },
+      {
+        "label": "Boiling Point",
+        "value": "约247°C",
+        "unit": ""
+      },
+      {
+        "label": "粘度",
+        "value": "中等（约18 mPa·s，25°C）",
+        "unit": ""
+      },
+      {
+        "label": "Low Volatility",
+        "value": "微溶于水和有机溶剂（如乙醇、丙酮）",
+        "unit": ""
+      },
+      {
+        "label": "Curing Agent Content",
+        "value": "环氧固化剂、电子封装材料、高性能涂料，特别适用于高耐候性（如船舶、汽车涂料）和高耐化学性（如地坪、管道防腐）的领域。",
+        "unit": ""
+      },
+      {
+        "label": "Polyurethane Content",
+        "value": "扩链剂或交联剂，提升聚氨酯的耐热性、机械性能。",
+        "unit": ""
+      },
+      {
+        "label": "Application Fields3",
+        "value": "(3)特种聚合物、复合材料、医药或农药中间体。",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Appearance",
+        "value": "Colorless to pale yellow liquid with ammonia odor",
+        "unit": ""
+      },
+      {
+        "label": "Boiling Point",
+        "value": "Approximately 247°C",
+        "unit": ""
+      },
+      {
+        "label": "Viscosity",
+        "value": "Moderate (approximately 18 mPa·s, 25°C)",
+        "unit": ""
+      },
+      {
+        "label": "Low Volatility",
+        "value": "Slightly soluble in water and organic solvents (such as ethanol, acetone)",
+        "unit": ""
+      },
+      {
+        "label": "Curing Agent Content",
+        "value": "Epoxy curing agent, electronic packaging material, high-performance coating, especially suitable for fields requiring high weather resistance (such as marine and automotive coatings) and high chemical resistance (such as floor and pipeline anti-corrosion);",
+        "unit": ""
+      },
+      {
+        "label": "Polyurethane Content",
+        "value": "Used as a chain extender or crosslinking agent to improve the heat resistance and mechanical properties of polyurethane;",
+        "unit": ""
+      },
+      {
+        "label": "Application Fields3",
+        "value": "(3)Specialty polymers, composite materials, pharmaceutical or pesticide intermediates.",
+        "unit": ""
+      }
+    ]
+  },
+  "间苯二甲胺(MXDA)": {
+    "name": "间苯二甲胺(MXDA)",
+    "description_zh": "间苯二甲胺(MXDA)",
+    "description_en": "m-Xylylenediamine (MXDA)",
+    "application_zh": "间苯二甲胺是一种重要的芳香族二胺化合物，也称MXDA,是含苯环脂肪胺的环氧树脂固化剂，结构上由苯环的1,3位（间位）连接两个氨基甲基（-CH2NH2）构成。",
+    "application_en": "m-Xylylenediamine, also known as MXDA, is an important aromatic diamine compound. It is an epoxy resin curing agent containing benzene ring aliphatic amine, structurally composed of two aminomethyl groups (-CH₂NH₂) connected to the 1,3-positions (meta-position) of the benzene ring.",
+    "features_zh": "毒性：对人体有刺激性，可能引起过敏或灼伤。",
+    "features_en": "Toxicity: Irritating to the human body, may cause allergies or burns.",
+    "specs_zh": [
+      {
+        "label": "外观",
+        "value": "无色至淡黄色液体，胺类刺激性气味",
+        "unit": ""
+      },
+      {
+        "label": "Boiling Point",
+        "value": "约247°C",
+        "unit": ""
+      },
+      {
+        "label": "粘度",
+        "value": "6.8（约18 mPa·s，25°C）",
+        "unit": ""
+      }
+    ],
+    "specsEn": [
+      {
+        "label": "Appearance",
+        "value": "Colorless to pale yellow liquid with amine irritating odor",
+        "unit": ""
+      },
+      {
+        "label": "Boiling Point",
+        "value": "Approximately 247°C",
+        "unit": ""
+      },
+      {
+        "label": "Viscosity",
+        "value": "6.8 (approximately 18 mPa·s, 25°C)",
+        "unit": ""
+      }
+    ]
+  },
+  "HM6610": {
+    "name": "HM6610",
+    "application_en": "Epoxy topcoat for flooring  Electronic potting adhesive"
+  },
+  "HM6611": {
+    "name": "HM6611",
+    "application_en": "Self-leveling epoxy floor topcoat  Epoxy casting material"
+  },
+  "HM6613": {
+    "name": "HM6613",
+    "application_en": "Composite materials; Pipe winding; Tank winding; "
+  },
+  "HM6616": {
+    "name": "HM6616",
+    "application_en": "Jewelry adhesive  Flexible LED strip"
+  },
+  "HM6617": {
+    "name": "HM6617",
+    "application_en": "Jewelry adhesive; Electronic potting compound; (FRP) products"
+  },
+  "HM6501": {
+    "name": "HM6501",
+    "application_en": "Multiple epoxy anti-corrosion coatings",
+    "specsEn": [
+      {
+        "label": "Appearance",
+        "value": "Yellow transparent liquid",
+        "unit": ""
+      }
+    ]
+  },
+  "HM6503": {
+    "name": "HM6503",
+    "application_en": "Epoxy flooring, Adhesives",
+    "specsEn": [
+      {
+        "label": "Appearance",
+        "value": "Red transparent liquid",
+        "unit": ""
+      }
+    ]
+  },
+  "HM6506": {
+    "name": "HM6506",
+    "application_en": "Epoxy flooring, Electronic potting adhesive",
+    "specsEn": [
+      {
+        "label": "Appearance",
+        "value": "Black liquid",
+        "unit": ""
+      }
+    ]
+  },
+  "HM6507": {
+    "name": "HM6507",
+    "application_en": "Stone casting, Epoxy flooring",
+    "specsEn": [
+      {
+        "label": "Appearance",
+        "value": "Brown liquid",
+        "unit": ""
+      }
+    ]
+  },
+  "HM6701": {
+    "name": "HM6701",
+    "application_zh": "胺类促进剂、人造植物的雨露",
+    "application_en": "Amine accelerator, dewdrop for artificial plants"
+  },
+  "CAHM6611": {
+    "name": "CAHM6611",
+    "application_zh": "室内装修填缝剂、陶瓷木材粘接。",
+    "application_en": "Indoor renovation sealant, bonding for ceramics and wood"
+  },
+  "CAHM6613": {
+    "name": "CAHM6613",
+    "application_en": "Composite materials; Pipe winding; Tank winding; "
+  },
+  "CAHM6615": {
+    "name": "CAHM6615",
+    "application_en": "Epoxy topcoat for flooring  Electronic potting adhesive "
+  },
+  "CAHM6616": {
+    "name": "CAHM6616",
+    "application_en": "Jewelry adhesive  Flexible LED strip"
+  },
+  "CAHM6617": {
+    "name": "CAHM6617",
+    "application_en": "Jewelry adhesive; Electronic potting compound; (FRP) products"
+  },
+  "CAHM6619": {
+    "name": "CAHM6619",
+    "application_en": "Self-leveling epoxy floor topcoat  Epoxy casting material"
+  }
+}

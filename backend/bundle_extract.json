@@ -1,0 +1,373 @@
+{
+ "HM6502": {
+  "category": "固化剂",
+  "zh": {},
+  "en": {
+   "Appearance": "Orange transparent liquid"
+  }
+ },
+ "HM6504": {
+  "category": "固化剂",
+  "zh": {},
+  "en": {
+   "Appearance": "Dark brown liquid"
+  }
+ },
+ "HM6508": {
+  "category": "固化剂",
+  "zh": {},
+  "en": {
+   "Appearance": "Orange-red liquid"
+  }
+ },
+ "HM305": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂，还可用于水性环氧"
+  },
+  "en": {
+   "KeyFeatures": "Epoxy resin casting materials, solvent-free coatings, impregnating adhesives, drop-impregnating adhesives, and bonding adhesives, which can also be used in water-based epoxy"
+  }
+ },
+ "HM308": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "用于配制各种环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂"
+  },
+  "en": {
+   "KeyFeatures": "Used for preparing various epoxy resin casting materials, solvent-free coatings, impregnating adhesives, drop-impregnating adhesives and adhesives"
+  }
+ },
+ "HM316": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "可用于配制各种环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂"
+  },
+  "en": {
+   "KeyFeatures": "Can be used to prepare various epoxy resin casting materials, solvent-free coatings, impregnating adhesives, dropping adhesives and adhesives"
+  }
+ },
+ "HM330": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "是一种双官能团、耐候型环氧树脂活性稀释剂，与环氧树脂混合使用，降低收缩率，还可以提高环氧树脂的耐候性。"
+  },
+  "en": {
+   "KeyFeatures": "It is a bifunctional, weather-resistant epoxy resin reactive diluent. When mixed with epoxy resin, it reduces the shrinkage rate and can also improve the weather resistance of the epoxy resin."
+  }
+ },
+ "HM333": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "用作环氧树脂的反应性稀释剂、纤维防皱处理剂等。适用于电子灌封、涂料、建筑 胶 及 胶粘剂等"
+  },
+  "en": {
+   "KeyFeatures": "Used as a reactive diluent for epoxy resins, a fiber wrinkle-resistant treatment agent, etc. Suitable for electronic potting, coatings, construction adhesives, and adhesives, among others."
+  }
+ },
+ "HM336": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "适 用于电子灌封、涂料、建筑结构胶、人造大理石等"
+  },
+  "en": {
+   "KeyFeatures": "Suitable for electronic potting, coatings, construction structural adhesives, artificial marble, etc."
+  }
+ },
+ "HM370": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "用于复合材料、防腐涂料、涂料、胶粘剂等对于韧性要求高的环氧体系"
+  },
+  "en": {
+   "KeyFeatures": "Used in epoxy systems that require high toughness, such as composite materials, anti-corrosion coatings, paints, and adhesives"
+  }
+ },
+ "HM371": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "用于配制各种环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂"
+  },
+  "en": {
+   "KeyFeatures": "Used for preparing various epoxy resin casting materials, solvent-free coatings, impregnating adhesives, drop-impregnating adhesives and adhesives"
+  }
+ },
+ "HM394": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "反应活性较高，固化快，交联密度高，比用其他稀释剂具有更好的性能。"
+  },
+  "en": {
+   "KeyFeatures": "It has high reactivity, fast curing speed, high cross-linking density, and better performance than using other diluents."
+  }
+ },
+ "HM694": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "用于 涂 料、层 压、电子封装、胶粘剂等环氧体系。提高固化物的介电性能。"
+  },
+  "en": {
+   "KeyFeatures": "Used in epoxy systems such as coatings, lamination, electronic packaging, and adhesives. It improves the dielectric properties of the cured product."
+  }
+ },
+ "HM746": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "用于涂料、电子灌封和湿式浸渍积层，提高柔韧性 ; 用于浇注缠绕成型的电器产品。"
+  },
+  "en": {
+   "KeyFeatures": "Used in coatings, electronic potting, and wet impregnation lamination to improve flexibility; used in electrical products made by casting and winding molding."
+  }
+ },
+ "HM747": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "用于地坪涂料、灌封和湿式浸渍积层，提高柔韧性"
+  },
+  "en": {
+   "KeyFeatures": "Used in floor coatings, potting, and wet dipping lamination to improve flexibility"
+  }
+ },
+ "HM749": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "食品级环氧涂料的稀释，用作环氧灌封料、浇注料、胶粘剂、绝缘 浸渍、地坪涂料等"
+  },
+  "en": {
+   "KeyFeatures": "Dilution of food-grade epoxy coatings, used as epoxy potting compounds, casting materials, adhesives, insulating impregnations, floor coatings, etc."
+  }
+ },
+ "HM754": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "用作环氧灌封料、浇注料、胶粘剂、绝缘浸渍、地坪涂料等"
+  },
+  "en": {
+   "KeyFeatures": "Used as epoxy potting compounds, casting materials, adhesives, insulating impregnants, floor coatings, etc."
+  }
+ },
+ "HM755": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "用作环氧灌封料、浇注料、胶粘剂、绝缘浸渍、地坪涂料等"
+  },
+  "en": {
+   "KeyFeatures": "Used as epoxy potting compounds, casting materials, adhesives, insulating impregnants, floor coatings, etc."
+  }
+ },
+ "HM756": {
+  "category": "环氧稀释剂",
+  "zh": {
+   "KeyFeatures": "脂肪族和芳香族环氧树脂相容性好，有效改善涂料的性能，降低涂料成本 ; 适合于高固体份涂料、电子灌封材料等环氧体系。"
+  },
+  "en": {
+   "KeyFeatures": "Aliphatic and aromatic epoxy resins have good compatibility, which can effectively improve the performance of coatings and reduce the cost of coatings; they are suitable for epoxy systems such as high-solid coatings and electronic potting materials."
+  }
+ },
+ "HM190": {
+  "category": "功能性树脂",
+  "zh": {
+   "PackagingSpecifications": "25kg/袋或者500kg/袋"
+  },
+  "en": {
+   "PackagingSpecifications": "25 kg/bag or 500 kg/bag"
+  }
+ },
+ "HM2152": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "密着性佳、耐候性佳"
+  },
+  "en": {
+   "KeyFeatures": "Excellent adhesion, outstanding weather resistance"
+  }
+ },
+ "HM2155": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "耐酒精、高Tg，保光性好"
+  },
+  "en": {
+   "KeyFeatures": "Good alcohol resistance, high Tg, excellent gloss retention"
+  }
+ },
+ "HM51": {
+  "category": "功能性树脂",
+  "zh": {
+   "Content": "酚醛环氧树脂"
+  },
+  "en": {
+   "Content": "Novolac Epoxy Resin"
+  }
+ },
+ "HM6270": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "高固含、高光泽、低粘度",
+   "EKeyFeatures": "硬度高，高固含，低粘度"
+  },
+  "en": {
+   "KeyFeatures": "High solid content, high gloss, low viscosity",
+   "EKeyFeatures": "High hardness, high solid content, low viscosity"
+  }
+ },
+ "HM6275": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "低粘度、高丰满度、高光泽"
+  },
+  "en": {
+   "KeyFeatures": "Low viscosity, high build, high gloss"
+  }
+ },
+ "HM6280": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "高丰满度、颜料润湿性高"
+  },
+  "en": {
+   "KeyFeatures": "High build, excellent pigment wetting property"
+  }
+ },
+ "HM9017": {
+  "category": "功能性树脂",
+  "zh": {},
+  "en": {}
+ },
+ "HM2150": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "对PP、OPP附着力好",
+   "EKeyFeatures": "醇溶性好、与NC混溶性好",
+   "KKeyFeatures": "高光泽、金属附着力好",
+   "DKeyFeatures": "光泽高、硬度好，与NC相容性好",
+   "LKeyFeatures": "高硬度、耐磨性、耐溶剂"
+  },
+  "en": {
+   "KeyFeatures": "Good adhesion to PP and OPP",
+   "EKeyFeatures": "Excellent alcohol solubility, good miscibility with NC",
+   "KKeyFeatures": "High gloss, excellent adhesion to metals",
+   "DKeyFeatures": "High gloss, good hardness, excellent compatibility with NC",
+   "LKeyFeatures": "High hardness, excellent wear resistance, good solvent resistance"
+  }
+ },
+ "HM2150E": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "醇溶性好、与NC混溶性好"
+  },
+  "en": {
+   "KeyFeatures": "Excellent alcohol solubility, good miscibility with NC"
+  }
+ },
+ "HM2150K": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "高光泽、金属附着力好"
+  },
+  "en": {
+   "KeyFeatures": "High gloss, excellent adhesion to metals"
+  }
+ },
+ "HM2150L": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "高硬度、耐磨性、耐溶剂"
+  },
+  "en": {
+   "KeyFeatures": "High hardness, excellent wear resistance, good solvent resistance"
+  }
+ },
+ "HM6260": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "硬度高、附着力强",
+   "EKeyFeatures": "硬度高、高光泽 粘度低",
+   "SKeyFeatures": "干燥快、高硬度、颜料润湿性好"
+  },
+  "en": {
+   "KeyFeatures": "High hardness, outstanding adhesion",
+   "EKeyFeatures": "High hardness, high gloss, low viscosity",
+   "SKeyFeatures": "Fast drying, high hardness, excellent pigment wetting property"
+  }
+ },
+ "HM6260E": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "硬度高、高光泽 粘度低"
+  },
+  "en": {
+   "KeyFeatures": "High hardness, high gloss, low viscosity"
+  }
+ },
+ "HM6270E": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "硬度高，高固含，低粘度"
+  },
+  "en": {
+   "KeyFeatures": "High hardness, high solid content, low viscosity"
+  }
+ },
+ "HM8150": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "CAB相容性好、耐候性强",
+   "MainApplications": "面漆、汽车漆",
+   "EKeyFeatures": "硬度高、与CAB相容性佳",
+   "EMainApplications": "双组份塑胶漆",
+   "SKeyFeatures": "颜料润湿分散性佳、相容性好",
+   "SMainApplications": "色桨用树脂、耐候性PU塑胶"
+  },
+  "en": {
+   "KeyFeatures": "Excellent CAB compatibility, outstanding weather resistance",
+   "MainApplications": "Topcoat, Automotive Paint",
+   "EKeyFeatures": "High hardness, superior CAB compatibility",
+   "EMainApplications": "Two-component Plastic Paint",
+   "SKeyFeatures": "Excellent pigment wetting and dispersibility, good compatibility",
+   "SMainApplications": "Color Paste Resin, Weather-resistant PU Plastic Paint"
+  }
+ },
+ "HM8150E": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "硬度高、与CAB相容性佳",
+   "MainApplications": "双组份塑胶漆"
+  },
+  "en": {
+   "KeyFeatures": "High hardness, superior CAB compatibility",
+   "MainApplications": "Two-component Plastic Paint"
+  }
+ },
+ "HM8160S": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "附着力、颜色润湿性佳",
+   "MainApplications": "PU塑胶、金属漆、实色漆"
+  },
+  "en": {
+   "KeyFeatures": "Good adhesion, excellent color wetting ",
+   "MainApplications": "PU Plastic Paint, Metal Paint, Solid Color Paint"
+  }
+ },
+ "HM8170E": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "高固含、干燥快、耐化学好"
+  },
+  "en": {
+   "KeyFeatures": "High solid content, fast drying, outstanding chemical resistance"
+  }
+ },
+ "HM8170S": {
+  "category": "功能性树脂",
+  "zh": {
+   "KeyFeatures": "丰满度高、润湿分散好",
+   "MainApplications": "工业漆、集装箱漆"
+  },
+  "en": {
+   "KeyFeatures": "High build, excellent wetting and dispersibility",
+   "MainApplications": "Industrial Paint, Container Paint"
+  }
+ }
+}

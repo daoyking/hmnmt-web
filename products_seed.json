@@ -1,0 +1,1077 @@
+[
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM126",
+  "name": "HM126",
+  "name_en": null,
+  "description": "HM126又称作E44 树脂（Epoxy Resin E44），化学名称为双酚 A 型环氧树脂，是目前应用最广泛、通用性最强的中等黏度液态环氧树脂。",
+  "specs": []
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM901",
+  "name": "HM901又称作E20 树脂（Epoxy Resin E20），是一种固态的双酚 A 型环氧树脂。它是环氧树脂家族中分子量较大、软化点较高的一个品种。液态树脂（如 E44、E51、双酚 F）不同，E20 在常温下为淡黄色至黄色固体，软化点较低的固体。",
+  "name_en": null,
+  "description": "E20树脂主要用于对低 VOC 排放、厚涂和表面质量要求高等场合。",
+  "specs": []
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM8150S",
+  "name": "HM8150S",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "颜料润湿分散性佳、相容性好"
+   },
+   {
+    "label": "主要用途",
+    "value": "色桨用树脂、耐候性PU塑胶"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM8160",
+  "name": "HM8160",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "高光泽、高丰满度、流平性好"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM8160E",
+  "name": "HM8160E",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "高光泽、高丰满度、耐化学好"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM8160K",
+  "name": "HM8160K",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要用途",
+    "value": "工业防腐漆、金属、塑胶、木器漆"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM8170",
+  "name": "HM8170",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "高固含、丰满度好、流平性佳"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM8180",
+  "name": "HM8180",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "高光泽、丰满度、润湿分散佳"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM8180E",
+  "name": "HM8180E",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "耐候性、耐黄变性好、相容性优"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM6260S",
+  "name": "HM6260S",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "干燥快、高硬度、颜料润湿性好"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM2140",
+  "name": "HM2140",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "分散性好、干燥快、附着力好"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HM2150D",
+  "name": "HM2150D",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "光泽高、硬度好，与NC相容性好"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HMWT40",
+  "name": "HMWT40",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "稳定性好 漆膜硬度高、附着力优异、良好的柔韧性"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HMWT52",
+  "name": "HMWT52",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "快干、硬度高、耐盐雾性能好"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HMWT54",
+  "name": "HMWT54",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "无VOC 稳定性好、快干、硬度高"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HMWT75",
+  "name": "HMWT75",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "高稳定性、漆膜硬度高、附着力优异、光泽度高"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HMWA43",
+  "name": "HMWA43",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "高光泽和丰满度，附着力强，耐水好，防锈性优异"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HMWA43E",
+  "name": "HMWA43E",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "水性能好、耐候性好、耐盐雾、适合底面合一漆"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HMWA72",
+  "name": "HMWA72",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "干燥快、硬度强、高光泽、初期耐水好"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HMWA74E",
+  "name": "HMWA74E",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "高光泽、初期耐水好、降粘快"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HMWA75E",
+  "name": "HMWA75E",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "高光泽、丰满度高、防锈性优异"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HMWA75S",
+  "name": "HMWA75S",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "高光泽、丰满度高 耐候性强"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "HMWA77",
+  "name": "HMWA77",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "主要特性",
+    "value": "高颜基比 高光泽 附着力强 耐水好"
+   }
+  ]
+ },
+ {
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "key": "epoxyResin",
+  "name": "环氧树脂",
+  "name_en": null,
+  "description": "环氧树脂（Epoxy Resin）是一类分子中含有两个或两个以上环氧基团的高分子聚合物。由于分子中具有活泼的环氧基团，它们可与多种固化剂发生交联反应形成三维网状结构，从而展现出优异的性能。",
+  "specs": []
+ },
+ {
+  "category": "catalystsAndAdditives",
+  "category_zh": "催化剂与助剂",
+  "key": "DMP30",
+  "name": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚）",
+  "name_en": null,
+  "description": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚），2,4,6-TRIS(DIMETHYLAMINOMETHYL)PHENOL 是一种重要的化工助剂，其结构为苯酚环上的三个位置（2,4,6位）被二甲氨基甲基（—CH₂N(CH₃)₂）取代，兼具酚的活性和叔胺的碱性，可以替代K54，广泛应用于环氧树脂固化剂、催化剂和改性剂。",
+  "specs": [
+   {
+    "label": "溶解性",
+    "value": "易溶于有机溶剂（如乙醇、丙酮、苯），微溶于水。"
+   }
+  ]
+ },
+ {
+  "category": "catalystsAndAdditives",
+  "category_zh": "催化剂与助剂",
+  "key": "Benzyldimethylamine",
+  "name": "苄基二甲胺（N,N-二甲基苄胺）",
+  "name_en": null,
+  "description": "苄基二甲胺（N,N-二甲基苄胺）是一种有机化合物，又称N,N-二甲基苯甲胺。主要用作环氧树脂固化剂、有机合成中间体、脱氢催化剂等，具有强腐蚀性和刺激性。",
+  "specs": [
+   {
+    "label": "溶解性",
+    "value": "微溶于冷水但溶于热水，可混溶于醇、醚。"
+   }
+  ]
+ },
+ {
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "key": "HM230",
+  "name": "HM230",
+  "name_en": null,
+  "description": "聚醚胺HM230（Polyetheramine HM230）是一种主要由伯氨基封端的聚环氧丙烷化合物，以聚丙二醇（PPG）为主链，两端为氨基（-NH₂）封端的线性分子。其特点具有低粘度、低色度、低蒸汽压等特点。",
+  "specs": [
+   {
+    "label": "活泼氢当量",
+    "value": "约115 g/eq（每个分子含2个活泼氢）。"
+   },
+   {
+    "label": "粘度",
+    "value": "约12 mPa·s（25°C）。"
+   },
+   {
+    "label": "溶解性",
+    "value": "易溶于水、醇、酮等极性溶剂，与许多树脂相容性好。"
+   },
+   {
+    "label": "柔性链段",
+    "value": "聚醚结构赋予制品柔韧性和抗冲击性。"
+   },
+   {
+    "label": "低毒性",
+    "value": "相对其他胺类固化剂毒性较低。"
+   }
+  ]
+ },
+ {
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "key": "HM400",
+  "name": "HM400",
+  "name_en": null,
+  "description": "聚醚胺HM400（Polyetheramine HM400）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低粘度、低色度、低蒸汽压等特点。",
+  "specs": [
+   {
+    "label": "活泼氢当量",
+    "value": "约115 g/eq（每个分子含2个活泼氢）。"
+   },
+   {
+    "label": "粘度",
+    "value": "约12 mPa·s（25°C）"
+   }
+  ]
+ },
+ {
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "key": "HM403",
+  "name": "HM403",
+  "name_en": null,
+  "description": "聚醚胺HM403（Polyetheramine HM403）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低色度、低蒸汽压。",
+  "specs": []
+ },
+ {
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "key": "HM2000",
+  "name": "HM2000",
+  "name_en": null,
+  "description": "聚醚胺HM2000（Polyetheramine HM2000）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低粘度、低色度、低蒸汽压；改进柔韧性、提高剥离强度。",
+  "specs": [
+   {
+    "label": "活泼氢当量",
+    "value": "约115 g/eq（每个分子含2个活泼氢）。"
+   },
+   {
+    "label": "粘度",
+    "value": "约12 mPa·s（25°C）"
+   }
+  ]
+ },
+ {
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "key": "HM5000",
+  "name": "HM5000",
+  "name_en": null,
+  "description": "聚醚胺HM5000（Polyetheramine HM5000）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低色度、低蒸汽压。",
+  "specs": [
+   {
+    "label": "活泼氢当量",
+    "value": "约115 g/eq（每个分子含2个活泼氢）"
+   },
+   {
+    "label": "粘度",
+    "value": "约12 mPa·s（25°C）"
+   }
+  ]
+ },
+ {
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "key": "HM600",
+  "name": "HM600",
+  "name_en": null,
+  "description": "聚醚胺HM600是一个脂肪族聚醚二胺,衍生自氧化丙烯封端的聚乙烯醇,其特点具有聚醚主链赋予柔韧性、聚乙,烯醇赋予亲水性、端胺基反应活性、聚乙烯醇赋予生物相容性。",
+  "specs": [
+   {
+    "label": "活泼氢当量",
+    "value": "约115 g/eq（每个分子含2个活泼氢）"
+   }
+  ]
+ },
+ {
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "key": "HMDA",
+  "name": "4,4'-二氨基二环己基甲烷(HMDA)",
+  "name_en": null,
+  "description": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+  "specs": [
+   {
+    "label": "熔点",
+    "value": "35~50°C （取决于异构体比例）"
+   },
+   {
+    "label": "溶解性",
+    "value": "易溶于有机溶剂（如乙醇、丙酮），微溶于水。"
+   },
+   {
+    "label": "包装与储存",
+    "value": "180公斤/铁桶 密封避光，保持阴凉干燥，远离氧化剂和酸类。"
+   }
+  ]
+ },
+ {
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "key": "IPDA",
+  "name": "IPDA",
+  "name_en": null,
+  "description": "异佛尔酮二胺（IPDA）是一种脂环族二元胺，化学名称为 3-氨基甲基-3,5,5-三甲基环己基胺（Isophorone Diamine），含两个伯氨基（−NH₂），具有反应活性高、空间位阻适中的特点，与环氧基团反应形成交联网络，固化产物具有高机械强度、耐化学品性和耐候性，广泛用于环氧固化剂、聚氨酯改性剂等。",
+  "specs": [
+   {
+    "label": "粘度",
+    "value": "中等（约18 mPa·s，25°C）"
+   },
+   {
+    "label": "低挥发性",
+    "value": "微溶于水和有机溶剂（如乙醇、丙酮）"
+   },
+   {
+    "label": "包装与储存",
+    "value": "180公斤/铁桶 密封避光，保持阴凉干燥。"
+   }
+  ]
+ },
+ {
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "key": "MXDA",
+  "name": "MXDA",
+  "name_en": null,
+  "description": "间苯二甲胺是一种重要的芳香族二胺化合物，也称MXDA,是含苯环脂肪胺的环氧树脂固化剂，结构上由苯环的1,3位（间位）连接两个氨基甲基（-CH2NH2）构成。",
+  "specs": [
+   {
+    "label": "外观",
+    "value": "无色至淡黄色液体，胺类刺激性气味"
+   },
+   {
+    "label": "粘度",
+    "value": "6.8（约18 mPa·s，25°C）"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM207",
+  "name": "HM-207 聚丙二醇二缩水甘油醚",
+  "name_en": null,
+  "description": "HM-207（Polypropylene Glycol Diglycidyl Ether，简称 PPGDGE）是一种长链双官能团脂肪族环氧活性稀释剂。它与聚乙二醇二缩水甘油醚（PEGDGE）结构非常相似，唯一的区别在于中间的柔性链是 “聚丙二醇”（PPG）而非 “聚乙二醇”（PEG）。这一微小的结构差异（多了侧甲基），赋予了它截然不同的性能特点 ——更强的疏水性。",
+  "specs": []
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM215",
+  "name": "HM-215 聚乙二醇二缩水甘油醚",
+  "name_en": null,
+  "description": "`HM-215（简称PEGDGE）是一类长链双官能团脂肪族环氧活性稀释剂。\n与小分子稀释剂（如 EGDE、BDDE）不同，PEGDGE 是基于聚乙二醇（PEG）骨架合成的，其分子量可以在较大范围内调节（通常对应 PEG-200 至 PEG-600），因此粘度和柔韧性也随之变化。`",
+  "specs": []
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM216",
+  "name": "HM-216 三乙二醇二缩水甘油醚",
+  "name_en": null,
+  "description": "HM-216（简称 TEGDE）是双官能脂肪族环氧活性稀释剂，因分子含长聚醚链，兼具低粘度、高柔韧性与优异亲水性，适配水性环氧及高韧性需求场景。",
+  "specs": []
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM669",
+  "name": "HM-669 乙二醇二缩水甘油醚",
+  "name_en": null,
+  "description": "`HM-669（简称 EGDE）是一种双官能团的脂肪族环氧活性稀释剂。\n相比于单官能活性稀释剂，EGDE 因为分子两端都有环氧基团，能更好地参与交联反应，对固化物性能的破坏性更小。`",
+  "specs": []
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM692",
+  "name": "HM-692 苄基缩水甘油醚",
+  "name_en": null,
+  "description": "HM-692（简称 BGE）是一种单官能团芳香族环氧活性稀释剂。它结合了脂肪族稀释剂的低粘度和芳香族结构的良好相溶性，主要用于降低环氧树脂粘度并改善其工艺性能。",
+  "specs": []
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM622",
+  "name": "HM-622 1.4-丁二醇二缩水甘油醚",
+  "name_en": null,
+  "description": "HM-622（简称 BDDE）是双官能团脂肪族缩水甘油醚，以极低粘度、强稀释增韧与优异交联性著称，双环氧端基 + 柔性丁基链，水溶性好，兼顾稀释与增韧，是环氧体系核心活性稀释剂与交联剂。",
+  "specs": []
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM632",
+  "name": "HM-632 1.6-己二醇二缩水甘油醚",
+  "name_en": null,
+  "description": "HM-632是一种低毒性的环氧分子，其长链末端带有两个环氧侧基。它主要用作环氧树脂的反应性稀释剂，可赋予树脂高强度和抗冲击性。HM-632可用于合成环氧聚合物，以开发形状记忆聚合物。它也可用于阳离子聚合物的光聚合。",
+  "specs": []
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM678",
+  "name": "HM-678 新戊二醇二缩水甘油醚",
+  "name_en": null,
+  "description": "HM-678是一种双官能团环氧树脂活性稀释剂，其长链末端带有两个环氧侧基。低粘度、低毒、色浅，兼具降粘、增韧与交联功能，在涂料、胶粘剂、电子电气、复合材料等领域应用广泛。",
+  "specs": []
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM691",
+  "name": "HM-691 邻甲苯基缩水甘油醚",
+  "name_en": null,
+  "description": "`HM-691是一种具有特殊性质的化学物质，该物质含苯环、醚键和环氧基团，结构中具有刚性链段，化学性质稳定，与强酸、强碱及氧化剂不相容。\nHM-691兼具单环氧稀释能力和双环氧稀释特性，可改善树脂的耐溶剂性、耐水性能、耐热性及防腐性能，其低挥发性和低成本特性有助于降低操作成本及挥发物释放。`",
+  "specs": []
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HMAGE",
+  "name": "HM-AGE 碳十二十四烷基缩水甘油醚",
+  "name_en": null,
+  "description": "HM-AGE 是一种单官能团长链脂肪族环氧活性稀释剂，由十二~十四烷基与缩水甘油醚键合而成，核心优势是低粘度、高相容性、低表面张力与优异的耐水性，常用于油性环氧体系的降粘与增韧。",
+  "specs": []
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM501",
+  "name": "HM501",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "用于绝缘材料、电子灌封、电工浇注等领域。"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM620",
+  "name": "HM620",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "用于绝缘材料、电子灌封、电工浇注、汽车漆。"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM621",
+  "name": "HM621",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "无溶剂涂料、层压、胶粘剂、复合材料等环氧体系"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM710",
+  "name": "HM710",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "`分子内含有碳碳双键和环氧键 主要用于合成硅烷偶联剂，\n还可用作纤维改性剂、氯化有机物的稳定剂`"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM712",
+  "name": "HM712",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "用作环氧树脂的稀释剂，有机化合物的稳定剂，以及合成醚、酯的中间体。"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HMWA715",
+  "name": "HMWA715",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "用于涂料、电子电器、胶粘剂，还可用于制备改性胺固化剂"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HMWA716",
+  "name": "HMWA716",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "用于涂料、电子灌封和湿式浸渍积层等"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM201",
+  "name": "HM201",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "适用于电子电器等绝缘材料，也可用于电子化学品和汽车电泳漆。"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM202",
+  "name": "HM202",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "涂料、层压、电子封装、形成较硬的固化产品，提高胶粘剂等环氧体系。"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM635",
+  "name": "HM635",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "增韧性活性稀释剂，可用泛用于无溶剂涂料、胶黏剂"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM661",
+  "name": "HM661",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "航空黏胶剂 水性薄膜环 氧涂料固化剂"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM810",
+  "name": "HM810",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "用于涂料、油漆、染料等面漆和修补漆等产品。"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM819",
+  "name": "HM819",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "用于复合材料、防压、胶粘剂、透明环氧体系LED 及电工浇注成型的环氧体系。"
+   }
+  ]
+ },
+ {
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "key": "HM820",
+  "name": "HM820",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "备注",
+    "value": "高固相涂层、高性能环氧胶浆、电气及电子粘合剂、灌封剂、光刻胶以及结构胶粘剂等领域"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "HM6610",
+  "name": "HM6610",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Epoxy topcoat for flooring  Electronic potting adhesive"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "HM6611",
+  "name": "HM6611",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Self-leveling epoxy floor topcoat  Epoxy casting material"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "HM6613",
+  "name": "HM6613",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Composite materials; Pipe winding; Tank winding;"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "HM6616",
+  "name": "HM6616",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Jewelry adhesive  Flexible LED strip"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "HM6617",
+  "name": "HM6617",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Jewelry adhesive; Electronic potting compound; (FRP) products"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "HM6501",
+  "name": "HM6501",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Multiple epoxy anti-corrosion coatings"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "HM6503",
+  "name": "HM6503",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Epoxy flooring, Adhesives"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "HM6506",
+  "name": "HM6506",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Epoxy flooring, Electronic potting adhesive"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "HM6507",
+  "name": "HM6507",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Stone casting, Epoxy flooring"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "HM6701",
+  "name": "HM6701",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "特性",
+    "value": "色浅、高光泽、前期操作时间长、后期固化快。"
+   },
+   {
+    "label": "应用",
+    "value": "胺类促进剂、人造植物的雨露"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "CAHM6611",
+  "name": "CAHM6611",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "特性",
+    "value": "气味小、色泽浅、韧性好、操作时间长"
+   },
+   {
+    "label": "应用",
+    "value": "室内装修填缝剂、陶瓷木材粘接。"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "CAHM6613",
+  "name": "CAHM6613",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Composite materials; Pipe winding; Tank winding;"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "CAHM6615",
+  "name": "CAHM6615",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Epoxy topcoat for flooring  Electronic potting adhesive"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "CAHM6616",
+  "name": "CAHM6616",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Jewelry adhesive  Flexible LED strip"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "CAHM6617",
+  "name": "CAHM6617",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Jewelry adhesive; Electronic potting compound; (FRP) products"
+   }
+  ]
+ },
+ {
+  "category": "crossLinkingAgents",
+  "category_zh": "固化剂",
+  "key": "CAHM6619",
+  "name": "CAHM6619",
+  "name_en": null,
+  "description": "",
+  "specs": [
+   {
+    "label": "应用",
+    "value": "Self-leveling epoxy floor topcoat  Epoxy casting material"
+   }
+  ]
+ },
+ {
+  "key": "HM128",
+  "name": "HM128也常被称为 E-128 或 E-51 树脂（对应环氧值约 0.51）。",
+  "description": "HM128也常被称为 E-128 或 E-51 树脂（对应环氧值约 0.51）。",
+  "specs": [],
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM127",
+  "name": "HM127是双酚 A 型低分子量液态环氧树脂，对应 E - 54 等级，核心优势为低粘度、高环氧值、高纯度，适配对工艺流动性与电气性能要求高的场景，与 128 树脂同属通用型但性能更优。",
+  "description": "HM127是双酚 A 型低分子量液态环氧树脂，对应 E - 54 等级，核心优势为低粘度、高环氧值、高纯度，适配对工艺流动性与电气性能要求高的场景，与 128 树脂同属通用型但性能更优。",
+  "specs": [
+   {
+    "label": "无色至淡黄色液体",
+    "value": "1.电子电气封装与灌封"
+   }
+  ],
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM170",
+  "name": "HM170是双酚F型环氧树脂，核心优势是低粘度、高流动性、固化物韧性与粘接性好，适配无溶剂涂料、电子灌封、胶粘剂等场景，比双酚A型环氧树脂更易施工且不易开裂。",
+  "description": "HM170是双酚F型环氧树脂，核心优势是低粘度、高流动性、固化物韧性与粘接性好，适配无溶剂涂料、电子灌封、胶粘剂等场景，比双酚A型环氧树脂更易施工且不易开裂。",
+  "specs": [],
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "name_en": null,
+  "description_en": null
+ }
+]

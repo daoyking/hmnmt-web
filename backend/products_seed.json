@@ -1,0 +1,1152 @@
+[
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM126",
+    "name": "HM126",
+    "name_en": "Bisphenol A Epoxy Resin E44 (HM126)",
+    "description": "HM126又称作E44 树脂（Epoxy Resin E44），化学名称为双酚 A 型环氧树脂，是目前应用最广泛、通用性最强的中等黏度液态环氧树脂。",
+    "specs": [],
+    "description_en": "HM126, also known as Epoxy Resin E44, is a medium-viscosity liquid bisphenol A epoxy resin. It is the most widely used general-purpose epoxy, offering excellent adhesion, mechanical strength and chemical resistance, suitable for coatings, adhesives, civil engineering and electrical encapsulation."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM901",
+    "name": "HM901又称作E20 树脂（Epoxy Resin E20），是一种固态的双酚 A 型环氧树脂。它是环氧树脂家族中分子量较大、软化点较高的一个品种。液态树脂（如 E44、E51、双酚 F）不同，E20 在常温下为淡黄色至黄色固体，软化点较低的固体。",
+    "name_en": "Bisphenol A Epoxy Resin E20 (HM901)",
+    "description": "HM901又称作E20 树脂（Epoxy Resin E20），是一种固态的双酚 A 型环氧树脂。它是环氧树脂家族中分子量较大、软化点较高的一个品种。液态树脂（如 E44、E51、双酚 F）不同，E20 在常温下为淡黄色至黄色固体，软化点较低的固体。",
+    "specs": [],
+    "description_en": "HM901, also known as E20 Resin (Epoxy Resin E20), is a solid bisphenol A epoxy resin. It is a type of epoxy resin with a relatively high molecular weight and softening point in the epoxy resin family. Unlike liquid epoxy resins (e.g., E44, E51 and bisphenol F epoxy resin), E20 is a pale yellow to yellow solid at room temperature with a low softening point."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM8150S",
+    "name": "HM8150S",
+    "name_en": "Epoxy Resin HM8150S",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "颜料润湿分散性佳、相容性好"
+      },
+      {
+        "label": "主要用途",
+        "value": "色桨用树脂、耐候性PU塑胶"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HM8150S) in the HM series, developed for low-VOC and environmentally friendly coatings, adhesives and civil engineering, with good adhesion, chemical resistance and compatibility with waterborne amine curatives."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM8160",
+    "name": "HM8160",
+    "name_en": "Epoxy Resin HM8160",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "高光泽、高丰满度、流平性好"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HM8160) in the HM series, developed for low-VOC and environmentally friendly coatings, adhesives and civil engineering, with good adhesion, chemical resistance and compatibility with waterborne amine curatives."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM8160E",
+    "name": "HM8160E",
+    "name_en": "Epoxy Resin HM8160E",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "高光泽、高丰满度、耐化学好"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HM8160E) in the HM series, developed for low-VOC and environmentally friendly coatings, adhesives and civil engineering, with good adhesion, chemical resistance and compatibility with waterborne amine curatives."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM8160K",
+    "name": "HM8160K",
+    "name_en": "Epoxy Resin HM8160K",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要用途",
+        "value": "工业防腐漆、金属、塑胶、木器漆"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HM8160K) in the HM series, developed for low-VOC and environmentally friendly coatings, adhesives and civil engineering, with good adhesion, chemical resistance and compatibility with waterborne amine curatives."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM8170",
+    "name": "HM8170",
+    "name_en": "Epoxy Resin HM8170",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "高固含、丰满度好、流平性佳"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HM8170) in the HM series, developed for low-VOC and environmentally friendly coatings, adhesives and civil engineering, with good adhesion, chemical resistance and compatibility with waterborne amine curatives."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM8180",
+    "name": "HM8180",
+    "name_en": "Epoxy Resin HM8180",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "高光泽、丰满度、润湿分散佳"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HM8180) in the HM series, developed for low-VOC and environmentally friendly coatings, adhesives and civil engineering, with good adhesion, chemical resistance and compatibility with waterborne amine curatives."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM8180E",
+    "name": "HM8180E",
+    "name_en": "Epoxy Resin HM8180E",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "耐候性、耐黄变性好、相容性优"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HM8180E) in the HM series, developed for low-VOC and environmentally friendly coatings, adhesives and civil engineering, with good adhesion, chemical resistance and compatibility with waterborne amine curatives."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM6260S",
+    "name": "HM6260S",
+    "name_en": "Epoxy Resin HM6260S",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "干燥快、高硬度、颜料润湿性好"
+      }
+    ],
+    "description_en": "A solid/waterborne epoxy resin grade (HM6260S) in the HM series, suitable for powder coatings, solvent-free systems and high-solid formulations requiring elevated thermal and mechanical performance."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM2140",
+    "name": "HM2140",
+    "name_en": "Epoxy Resin HM2140",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "分散性好、干燥快、附着力好"
+      }
+    ],
+    "description_en": "An epoxy resin grade (HM2140) in the HM series, formulated for applications requiring tailored flexibility, adhesion and processability in coatings, composites and adhesives."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HM2150D",
+    "name": "HM2150D",
+    "name_en": "Epoxy Resin HM2150D",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "光泽高、硬度好，与NC相容性好"
+      }
+    ],
+    "description_en": "An epoxy resin grade (HM2150D) in the HM series, formulated for applications requiring tailored flexibility, adhesion and processability in coatings, composites and adhesives."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HMWT40",
+    "name": "HMWT40",
+    "name_en": "Epoxy Resin HMWT40",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "稳定性好 漆膜硬度高、附着力优异、良好的柔韧性"
+      }
+    ],
+    "description_en": "A waterborne epoxy emulsion grade (HMWT40) in the HM series, offering low odor, low VOC and easy emulsification for water-based primers, topcoats and mortars."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HMWT52",
+    "name": "HMWT52",
+    "name_en": "Epoxy Resin HMWT52",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "快干、硬度高、耐盐雾性能好"
+      }
+    ],
+    "description_en": "A waterborne epoxy emulsion grade (HMWT52) in the HM series, offering low odor, low VOC and easy emulsification for water-based primers, topcoats and mortars."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HMWT54",
+    "name": "HMWT54",
+    "name_en": "Epoxy Resin HMWT54",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "无VOC 稳定性好、快干、硬度高"
+      }
+    ],
+    "description_en": "A waterborne epoxy emulsion grade (HMWT54) in the HM series, offering low odor, low VOC and easy emulsification for water-based primers, topcoats and mortars."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HMWT75",
+    "name": "HMWT75",
+    "name_en": "Epoxy Resin HMWT75",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "高稳定性、漆膜硬度高、附着力优异、光泽度高"
+      }
+    ],
+    "description_en": "A waterborne epoxy emulsion grade (HMWT75) in the HM series, offering low odor, low VOC and easy emulsification for water-based primers, topcoats and mortars."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HMWA43",
+    "name": "HMWA43",
+    "name_en": "Epoxy Resin HMWA43",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "高光泽和丰满度，附着力强，耐水好，防锈性优异"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HMWA43) in the HM series, engineered for water-based industrial and anti-corrosion coatings with good stability, hardness and chemical resistance."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HMWA43E",
+    "name": "HMWA43E",
+    "name_en": "Epoxy Resin HMWA43E",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "水性能好、耐候性好、耐盐雾、适合底面合一漆"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HMWA43E) in the HM series, engineered for water-based industrial and anti-corrosion coatings with good stability, hardness and chemical resistance."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HMWA72",
+    "name": "HMWA72",
+    "name_en": "Epoxy Resin HMWA72",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "干燥快、硬度强、高光泽、初期耐水好"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HMWA72) in the HM series, engineered for water-based industrial and anti-corrosion coatings with good stability, hardness and chemical resistance."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HMWA74E",
+    "name": "HMWA74E",
+    "name_en": "Epoxy Resin HMWA74E",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "高光泽、初期耐水好、降粘快"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HMWA74E) in the HM series, engineered for water-based industrial and anti-corrosion coatings with good stability, hardness and chemical resistance."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HMWA75E",
+    "name": "HMWA75E",
+    "name_en": "Epoxy Resin HMWA75E",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "高光泽、丰满度高、防锈性优异"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HMWA75E) in the HM series, engineered for water-based industrial and anti-corrosion coatings with good stability, hardness and chemical resistance."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HMWA75S",
+    "name": "HMWA75S",
+    "name_en": "Epoxy Resin HMWA75S",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "高光泽、丰满度高 耐候性强"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HMWA75S) in the HM series, engineered for water-based industrial and anti-corrosion coatings with good stability, hardness and chemical resistance."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "HMWA77",
+    "name": "HMWA77",
+    "name_en": "Epoxy Resin HMWA77",
+    "description": "",
+    "specs": [
+      {
+        "label": "主要特性",
+        "value": "高颜基比 高光泽 附着力强 耐水好"
+      }
+    ],
+    "description_en": "A waterborne epoxy resin grade (HMWA77) in the HM series, engineered for water-based industrial and anti-corrosion coatings with good stability, hardness and chemical resistance."
+  },
+  {
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "key": "epoxyResin",
+    "name": "环氧树脂",
+    "name_en": "Epoxy Resin",
+    "description": "环氧树脂（Epoxy Resin）是一类分子中含有两个或两个以上环氧基团的高分子聚合物。由于分子中具有活泼的环氧基团，它们可与多种固化剂发生交联反应形成三维网状结构，从而展现出优异的性能。",
+    "specs": [],
+    "description_en": "Epoxy Resin is a polymer containing two or more epoxide groups per molecule. Its reactive epoxide groups cross-link with various curing agents to form a 3D network delivering excellent mechanical, thermal and chemical resistance."
+  },
+  {
+    "category": "catalystsAndAdditives",
+    "category_zh": "催化剂与助剂",
+    "key": "DMP30",
+    "name": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚）",
+    "name_en": "2,4,6-Tris(dimethylaminomethyl)phenol (DMP-30)",
+    "description": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚），2,4,6-TRIS(DIMETHYLAMINOMETHYL)PHENOL 是一种重要的化工助剂，其结构为苯酚环上的三个位置（2,4,6位）被二甲氨基甲基（—CH₂N(CH₃)₂）取代，兼具酚的活性和叔胺的碱性，可以替代K54，广泛应用于环氧树脂固化剂、催化剂和改性剂。",
+    "specs": [
+      {
+        "label": "溶解性",
+        "value": "易溶于有机溶剂（如乙醇、丙酮、苯），微溶于水。"
+      }
+    ],
+    "description_en": "DMP-30 (2,4,6-tris(dimethylaminomethyl)phenol) is an important curing agent and catalyst. With both a phenolic hydroxyl and three tertiary amine groups, it combines phenolic activity with tertiary-amine basicity. It can replace K54 and is widely used in epoxy curing, catalysis and modification."
+  },
+  {
+    "category": "catalystsAndAdditives",
+    "category_zh": "催化剂与助剂",
+    "key": "Benzyldimethylamine",
+    "name": "苄基二甲胺（N,N-二甲基苄胺）",
+    "name_en": "N,N-Dimethylbenzylamine (BDMA)",
+    "description": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚），2,4,6-TRIS(DIMETHYLAMINOMETHYL)PHENOL 是一种重要的化工助剂，其结构为苯酚环上的三个位置（2,4,6位）被二甲氨基甲基（—CH₂N(CH₃)₂）取代，兼具酚的活性和叔胺的碱性，可以替代K54，广泛应用于环氧树脂固化剂、催化剂和改性剂。",
+    "specs": [
+      {
+        "label": "溶解性",
+        "value": "微溶于冷水但溶于热水，可混溶于醇、醚。"
+      }
+    ],
+    "description_en": "N,N-Dimethylbenzylamine (BDMA) is a tertiary amine catalyst and accelerator. It is widely used as a curing accelerator and catalyst for epoxy resins, polyurethanes and unsaturated polyesters, offering balanced reactivity and good storage stability."
+  },
+  {
+    "category": "aminoAcids",
+    "category_zh": "胺类产品",
+    "key": "HM230",
+    "name": "HM230",
+    "name_en": "Amine Curing Agent HM230",
+    "description": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+    "specs": [
+      {
+        "label": "活泼氢当量",
+        "value": "约115 g/eq（每个分子含2个活泼氢）。"
+      },
+      {
+        "label": "粘度",
+        "value": "约12 mPa·s（25°C）。"
+      },
+      {
+        "label": "溶解性",
+        "value": "易溶于水、醇、酮等极性溶剂，与许多树脂相容性好。"
+      },
+      {
+        "label": "柔性链段",
+        "value": "聚醚结构赋予制品柔韧性和抗冲击性。"
+      },
+      {
+        "label": "低毒性",
+        "value": "相对其他胺类固化剂毒性较低。"
+      }
+    ],
+    "description_en": "Aliphatic/cycloaliphatic diamines are important epoxy curing agents. 4,4'-Diaminodicyclohexylmethane (HMDA) consists of two cyclohexyl rings linked by a methylene group, each bearing a primary amine at the 4-position. They show low volatility and high thermal stability; cured materials resist yellowing and outperform aromatic diamines in weatherability."
+  },
+  {
+    "category": "aminoAcids",
+    "category_zh": "胺类产品",
+    "key": "HM400",
+    "name": "HM400",
+    "name_en": "Amine Curing Agent HM400",
+    "description": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+    "specs": [
+      {
+        "label": "活泼氢当量",
+        "value": "约115 g/eq（每个分子含2个活泼氢）。"
+      },
+      {
+        "label": "粘度",
+        "value": "约12 mPa·s（25°C）"
+      }
+    ],
+    "description_en": "Aliphatic/cycloaliphatic diamines are important epoxy curing agents. 4,4'-Diaminodicyclohexylmethane (HMDA) consists of two cyclohexyl rings linked by a methylene group, each bearing a primary amine at the 4-position. They show low volatility and high thermal stability; cured materials resist yellowing and outperform aromatic diamines in weatherability."
+  },
+  {
+    "category": "aminoAcids",
+    "category_zh": "胺类产品",
+    "key": "HM403",
+    "name": "HM403",
+    "name_en": "Amine Curing Agent HM403",
+    "description": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+    "specs": [],
+    "description_en": "Aliphatic/cycloaliphatic diamines are important epoxy curing agents. 4,4'-Diaminodicyclohexylmethane (HMDA) consists of two cyclohexyl rings linked by a methylene group, each bearing a primary amine at the 4-position. They show low volatility and high thermal stability; cured materials resist yellowing and outperform aromatic diamines in weatherability."
+  },
+  {
+    "category": "aminoAcids",
+    "category_zh": "胺类产品",
+    "key": "HM2000",
+    "name": "HM2000",
+    "name_en": "Amine Curing Agent HM2000",
+    "description": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+    "specs": [
+      {
+        "label": "活泼氢当量",
+        "value": "约115 g/eq（每个分子含2个活泼氢）。"
+      },
+      {
+        "label": "粘度",
+        "value": "约12 mPa·s（25°C）"
+      }
+    ],
+    "description_en": "Aliphatic/cycloaliphatic diamines are important epoxy curing agents. 4,4'-Diaminodicyclohexylmethane (HMDA) consists of two cyclohexyl rings linked by a methylene group, each bearing a primary amine at the 4-position. They show low volatility and high thermal stability; cured materials resist yellowing and outperform aromatic diamines in weatherability."
+  },
+  {
+    "category": "aminoAcids",
+    "category_zh": "胺类产品",
+    "key": "HM5000",
+    "name": "HM5000",
+    "name_en": "Amine Curing Agent HM5000",
+    "description": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+    "specs": [
+      {
+        "label": "活泼氢当量",
+        "value": "约115 g/eq（每个分子含2个活泼氢）"
+      },
+      {
+        "label": "粘度",
+        "value": "约12 mPa·s（25°C）"
+      }
+    ],
+    "description_en": "Aliphatic/cycloaliphatic diamines are important epoxy curing agents. 4,4'-Diaminodicyclohexylmethane (HMDA) consists of two cyclohexyl rings linked by a methylene group, each bearing a primary amine at the 4-position. They show low volatility and high thermal stability; cured materials resist yellowing and outperform aromatic diamines in weatherability."
+  },
+  {
+    "category": "aminoAcids",
+    "category_zh": "胺类产品",
+    "key": "HM600",
+    "name": "HM600",
+    "name_en": "Amine Curing Agent HM600",
+    "description": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+    "specs": [
+      {
+        "label": "活泼氢当量",
+        "value": "约115 g/eq（每个分子含2个活泼氢）"
+      }
+    ],
+    "description_en": "Aliphatic/cycloaliphatic diamines are important epoxy curing agents. 4,4'-Diaminodicyclohexylmethane (HMDA) consists of two cyclohexyl rings linked by a methylene group, each bearing a primary amine at the 4-position. They show low volatility and high thermal stability; cured materials resist yellowing and outperform aromatic diamines in weatherability."
+  },
+  {
+    "category": "aminoAcids",
+    "category_zh": "胺类产品",
+    "key": "HMDA",
+    "name": "4,4'-二氨基二环己基甲烷(HMDA)",
+    "name_en": "4,4'-Diaminodicyclohexylmethane (HMDA)",
+    "description": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+    "specs": [
+      {
+        "label": "熔点",
+        "value": "35~50°C （取决于异构体比例）"
+      },
+      {
+        "label": "溶解性",
+        "value": "易溶于有机溶剂（如乙醇、丙酮），微溶于水。"
+      },
+      {
+        "label": "包装与储存",
+        "value": "180公斤/铁桶 密封避光，保持阴凉干燥，远离氧化剂和酸类。"
+      }
+    ],
+    "description_en": "4,4'-Diaminodicyclohexylmethane (HMDA) is an important alicyclic diamine. Two cyclohexyl rings are linked by a methylene group, each bearing a primary amine at the 4-position. It shows low volatility and high thermal stability; the cured material resists yellowing (better than aromatic diamines)."
+  },
+  {
+    "category": "aminoAcids",
+    "category_zh": "胺类产品",
+    "key": "IPDA",
+    "name": "IPDA",
+    "name_en": "Isophorone Diamine (IPDA)",
+    "description": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+    "specs": [
+      {
+        "label": "粘度",
+        "value": "中等（约18 mPa·s，25°C）"
+      },
+      {
+        "label": "低挥发性",
+        "value": "微溶于水和有机溶剂（如乙醇、丙酮）"
+      },
+      {
+        "label": "包装与储存",
+        "value": "180公斤/铁桶 密封避光，保持阴凉干燥。"
+      }
+    ],
+    "description_en": "Aliphatic/cycloaliphatic diamines are important epoxy curing agents. 4,4'-Diaminodicyclohexylmethane (HMDA) consists of two cyclohexyl rings linked by a methylene group, each bearing a primary amine at the 4-position. They show low volatility and high thermal stability; cured materials resist yellowing and outperform aromatic diamines in weatherability."
+  },
+  {
+    "category": "aminoAcids",
+    "category_zh": "胺类产品",
+    "key": "MXDA",
+    "name": "MXDA",
+    "name_en": "m-Xylylenediamine (MXDA)",
+    "description": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+    "specs": [
+      {
+        "label": "外观",
+        "value": "无色至淡黄色液体，胺类刺激性气味"
+      },
+      {
+        "label": "粘度",
+        "value": "6.8（约18 mPa·s，25°C）"
+      }
+    ],
+    "description_en": "Aliphatic/cycloaliphatic diamines are important epoxy curing agents. 4,4'-Diaminodicyclohexylmethane (HMDA) consists of two cyclohexyl rings linked by a methylene group, each bearing a primary amine at the 4-position. They show low volatility and high thermal stability; cured materials resist yellowing and outperform aromatic diamines in weatherability."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM207",
+    "name": "HM-207 聚丙二醇二缩水甘油醚",
+    "name_en": "Polypropylene Glycol Diglycidyl Ether (HM-207)",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM215",
+    "name": "HM-215 聚乙二醇二缩水甘油醚",
+    "name_en": "Polyethylene Glycol Diglycidyl Ether (HM-215)",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM216",
+    "name": "HM-216 三乙二醇二缩水甘油醚",
+    "name_en": "Triethylene Glycol Diglycidyl Ether (HM-216)",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM669",
+    "name": "HM-669 乙二醇二缩水甘油醚",
+    "name_en": "Ethylene Glycol Diglycidyl Ether (HM-669)",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM692",
+    "name": "HM-692 苄基缩水甘油醚",
+    "name_en": "Benzyl Glycidyl Ether (HM-692)",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM622",
+    "name": "HM-622 1.4-丁二醇二缩水甘油醚",
+    "name_en": "1,4-Butanediol Diglycidyl Ether (HM-622)",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM632",
+    "name": "HM-632 1.6-己二醇二缩水甘油醚",
+    "name_en": "1,6-Hexanediol Diglycidyl Ether (HM-632)",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM678",
+    "name": "HM-678 新戊二醇二缩水甘油醚",
+    "name_en": "Neopentyl Glycol Diglycidyl Ether (HM-678)",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM691",
+    "name": "HM-691 邻甲苯基缩水甘油醚",
+    "name_en": "o-Cresyl Glycidyl Ether (HM-691)",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HMAGE",
+    "name": "HM-AGE 碳十二十四烷基缩水甘油醚",
+    "name_en": "C12-C14 Alkyl Glycidyl Ether (HM-AGE)",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM501",
+    "name": "HM501",
+    "name_en": "Epoxy Reactive Diluent HM501",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "用于绝缘材料、电子灌封、电工浇注等领域。"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM620",
+    "name": "HM620",
+    "name_en": "Epoxy Reactive Diluent HM620",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "用于绝缘材料、电子灌封、电工浇注、汽车漆。"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM621",
+    "name": "HM621",
+    "name_en": "Epoxy Reactive Diluent HM621",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "无溶剂涂料、层压、胶粘剂、复合材料等环氧体系"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM710",
+    "name": "HM710",
+    "name_en": "Epoxy Reactive Diluent HM710",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "`分子内含有碳碳双键和环氧键 主要用于合成硅烷偶联剂，\n还可用作纤维改性剂、氯化有机物的稳定剂`"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM712",
+    "name": "HM712",
+    "name_en": "Epoxy Reactive Diluent HM712",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "用作环氧树脂的稀释剂，有机化合物的稳定剂，以及合成醚、酯的中间体。"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HMWA715",
+    "name": "HMWA715",
+    "name_en": "Epoxy Reactive Diluent HMWA715",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "用于涂料、电子电器、胶粘剂，还可用于制备改性胺固化剂"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HMWA716",
+    "name": "HMWA716",
+    "name_en": "Epoxy Reactive Diluent HMWA716",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "用于涂料、电子灌封和湿式浸渍积层等"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM201",
+    "name": "HM201",
+    "name_en": "Epoxy Reactive Diluent HM201",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "适用于电子电器等绝缘材料，也可用于电子化学品和汽车电泳漆。"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM202",
+    "name": "HM202",
+    "name_en": "Epoxy Reactive Diluent HM202",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "涂料、层压、电子封装、形成较硬的固化产品，提高胶粘剂等环氧体系。"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM635",
+    "name": "HM635",
+    "name_en": "Epoxy Reactive Diluent HM635",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "增韧性活性稀释剂，可用泛用于无溶剂涂料、胶黏剂"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM661",
+    "name": "HM661",
+    "name_en": "Epoxy Reactive Diluent HM661",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "航空黏胶剂 水性薄膜环 氧涂料固化剂"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM810",
+    "name": "HM810",
+    "name_en": "Epoxy Reactive Diluent HM810",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "用于涂料、油漆、染料等面漆和修补漆等产品。"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM819",
+    "name": "HM819",
+    "name_en": "Epoxy Reactive Diluent HM819",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "用于复合材料、防压、胶粘剂、透明环氧体系LED 及电工浇注成型的环氧体系。"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "epoxyDiluents",
+    "category_zh": "环氧稀释剂",
+    "key": "HM820",
+    "name": "HM820",
+    "name_en": "Epoxy Reactive Diluent HM820",
+    "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+    "specs": [
+      {
+        "label": "备注",
+        "value": "高固相涂层、高性能环氧胶浆、电气及电子粘合剂、灌封剂、光刻胶以及结构胶粘剂等领域"
+      }
+    ],
+    "description_en": "Epoxy reactive diluents, also called reactive solvents, are compounds that dissolve or disperse film-forming substances while also participating in the film-forming curing reaction, remaining in the coating as non-volatile components. Used with epoxy resins, they reduce viscosity, take part in curing to form a homogeneous system and improve toughness. They are divided into active diluents (with epoxide groups, participating in curing) and non-active diluents (physical viscosity reduction only); selection balances viscosity reduction, cured properties and safety."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "HM6610",
+    "name": "HM6610",
+    "name_en": "Phenalkamine Curing Agent HM6610",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Epoxy topcoat for flooring  Electronic potting adhesive"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "HM6611",
+    "name": "HM6611",
+    "name_en": "Phenalkamine Curing Agent HM6611",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Self-leveling epoxy floor topcoat  Epoxy casting material"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "HM6613",
+    "name": "HM6613",
+    "name_en": "Phenalkamine Curing Agent HM6613",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Composite materials; Pipe winding; Tank winding;"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "HM6616",
+    "name": "HM6616",
+    "name_en": "Phenalkamine Curing Agent HM6616",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Jewelry adhesive  Flexible LED strip"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "HM6617",
+    "name": "HM6617",
+    "name_en": "Phenalkamine Curing Agent HM6617",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Jewelry adhesive; Electronic potting compound; (FRP) products"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "HM6501",
+    "name": "HM6501",
+    "name_en": "Phenalkamine Curing Agent HM6501",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Multiple epoxy anti-corrosion coatings"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "HM6503",
+    "name": "HM6503",
+    "name_en": "Phenalkamine Curing Agent HM6503",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Epoxy flooring, Adhesives"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "HM6506",
+    "name": "HM6506",
+    "name_en": "Phenalkamine Curing Agent HM6506",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Epoxy flooring, Electronic potting adhesive"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "HM6507",
+    "name": "HM6507",
+    "name_en": "Phenalkamine Curing Agent HM6507",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Stone casting, Epoxy flooring"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "HM6701",
+    "name": "HM6701",
+    "name_en": "Phenalkamine Curing Agent HM6701",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "特性",
+        "value": "色浅、高光泽、前期操作时间长、后期固化快。"
+      },
+      {
+        "label": "应用",
+        "value": "胺类促进剂、人造植物的雨露"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "CAHM6611",
+    "name": "CAHM6611",
+    "name_en": "Phenalkamine Curing Agent CAHM6611",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "特性",
+        "value": "气味小、色泽浅、韧性好、操作时间长"
+      },
+      {
+        "label": "应用",
+        "value": "室内装修填缝剂、陶瓷木材粘接。"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "CAHM6613",
+    "name": "CAHM6613",
+    "name_en": "Phenalkamine Curing Agent CAHM6613",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Composite materials; Pipe winding; Tank winding;"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "CAHM6615",
+    "name": "CAHM6615",
+    "name_en": "Phenalkamine Curing Agent CAHM6615",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Epoxy topcoat for flooring  Electronic potting adhesive"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "CAHM6616",
+    "name": "CAHM6616",
+    "name_en": "Phenalkamine Curing Agent CAHM6616",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Jewelry adhesive  Flexible LED strip"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "CAHM6617",
+    "name": "CAHM6617",
+    "name_en": "Phenalkamine Curing Agent CAHM6617",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Jewelry adhesive; Electronic potting compound; (FRP) products"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "category": "crossLinkingAgents",
+    "category_zh": "固化剂",
+    "key": "CAHM6619",
+    "name": "CAHM6619",
+    "name_en": "Phenalkamine Curing Agent CAHM6619",
+    "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+    "specs": [
+      {
+        "label": "应用",
+        "value": "Self-leveling epoxy floor topcoat  Epoxy casting material"
+      }
+    ],
+    "description_en": "Phenalkamine curing agents are modified amine curing agents produced by Mannich condensation of phenols, aldehydes and polyamines, mainly for epoxy curing. They feature fast, low-temperature and moisture-tolerant curing, low toxicity and low volatility, plus good chemical and water resistance, and are widely used in anti-corrosion coatings and adhesives."
+  },
+  {
+    "key": "HM128",
+    "name": "HM128也常被称为 E-128 或 E-51 树脂（对应环氧值约 0.51）。",
+    "description": "HM128也常被称为 E-128 或 E-51 树脂（对应环氧值约 0.51）。",
+    "specs": [],
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "name_en": "Bisphenol A Epoxy Resin E51 (HM128)",
+    "description_en": "HM128, also known as E-128 or E-51 resin (epoxy value ~0.51), is a low-molecular-weight liquid bisphenol A epoxy resin with low viscosity, high epoxy value and high purity, suited to applications demanding flowability and electrical performance."
+  },
+  {
+    "key": "HM127",
+    "name": "HM127是双酚 A 型低分子量液态环氧树脂，对应 E - 54 等级，核心优势为低粘度、高环氧值、高纯度，适配对工艺流动性与电气性能要求高的场景，与 128 树脂同属通用型但性能更优。",
+    "description": "HM127是双酚 A 型低分子量液态环氧树脂，对应 E - 54 等级，核心优势为低粘度、高环氧值、高纯度，适配对工艺流动性与电气性能要求高的场景，与 128 树脂同属通用型但性能更优。",
+    "specs": [
+      {
+        "label": "无色至淡黄色液体",
+        "value": "1.电子电气封装与灌封"
+      }
+    ],
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "name_en": "Bisphenol A Epoxy Resin E54 (HM127)",
+    "description_en": "HM127 is a low-molecular-weight liquid bisphenol A epoxy resin corresponding to grade E-54. Its core advantages are low viscosity, high epoxy value and high purity, making it suitable for processes requiring high flow and electrical performance, with performance superior to E-51 within the same general-purpose family."
+  },
+  {
+    "key": "HM170",
+    "name": "HM170是双酚F型环氧树脂，核心优势是低粘度、高流动性、固化物韧性与粘接性好，适配无溶剂涂料、电子灌封、胶粘剂等场景，比双酚A型环氧树脂更易施工且不易开裂。",
+    "description": "HM170是双酚F型环氧树脂，核心优势是低粘度、高流动性、固化物韧性与粘接性好，适配无溶剂涂料、电子灌封、胶粘剂等场景，比双酚A型环氧树脂更易施工且不易开裂。",
+    "specs": [],
+    "category": "functionalResin",
+    "category_zh": "功能性树脂",
+    "name_en": "Bisphenol F Epoxy Resin (HM170)",
+    "description_en": "HM170 is a bisphenol F epoxy resin. Its core advantages are low viscosity, high flow, and cured products with good toughness and adhesion. It is suitable for solvent-free coatings, electronic potting and adhesives, and is easier to process and less prone to cracking than bisphenol A epoxy resins."
+  }
+]

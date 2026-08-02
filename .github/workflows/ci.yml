@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  # ── 质量门禁（阶段 B：硬门禁，任一步失败即阻断合并）────────────────
+  quality-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # 1) 工具链（lint / format / commitlint / husky）
+      - name: Install tooling
+        run: npm install --no-audit --no-fund
+
+      # 2) 静态检查：--max-warnings 0，出现任何 error/warning 即失败
+      - name: Lint
+        run: npm run lint
+
+      # 3) 格式化一致性：与 Prettier 不一致即失败（本地用 npm run format 修复）
+      - name: Format check
+        run: npm run format:check
+
+  # ── 提交信息规范：仅对 PR 生效，校验本次 PR 的所有提交 ─────────────
+  commit-lint:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install tooling
+        run: npm install --no-audit --no-fund
+
+      - name: Validate commit messages
+        run: >-
+          npx commitlint
+          --from ${{ github.event.pull_request.base.sha }}
+          --to ${{ github.event.pull_request.head.sha }}
+          --verbose
+
+  # ── 测试与构建 ────────────────────────────────────────────────────
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Backend test
+        run: cd backend && npm install --no-audit --no-fund && npm test
+
+      - name: Build frontend
+        run: cd frontend && npm install --no-audit --no-fund && npm run build
+
+      - name: Build admin
+        run: cd admin && npm install --no-audit --no-fund && npm run build

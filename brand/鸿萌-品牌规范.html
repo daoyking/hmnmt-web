@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>湖北鸿萌新材料科技 · 品牌标志规范</title>
+<style>
+  :root{
+    --deep:#0B2D5B;     /* 品牌深蓝 */
+    --tech:#2563EB;     /* 科技蓝   */
+    --cyan:#35E0F2;     /* AI 青色  */
+    --ink:#0A1A2F;      /* 深色文字 */
+    --surface:#F4F7FB;  /* 浅底     */
+    --muted:#5B6B82;    /* 辅助文字 */
+    --white:#FFFFFF;
+    --line:#E2E9F2;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC','Inter',sans-serif;background:var(--surface);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:48px 32px 80px}
+  header.top{background:linear-gradient(120deg,var(--deep),var(--tech));color:#fff;border-radius:20px;padding:44px 48px;margin-bottom:40px}
+  header.top .kicker{font-size:15px;letter-spacing:3px;opacity:.85;text-transform:uppercase}
+  header.top h1{font-size:40px;font-weight:800;margin:10px 0 6px;letter-spacing:1px}
+  header.top p{font-size:16px;opacity:.9}
+  section{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:34px 36px;margin-bottom:28px}
+  section h2{font-size:22px;font-weight:700;color:var(--deep);margin-bottom:6px;display:flex;align-items:center;gap:10px}
+  section h2::before{content:"";width:8px;height:22px;background:var(--tech);border-radius:4px;display:inline-block}
+  section .sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .logo-card{border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:200px}
+  .logo-card.dark{background:linear-gradient(135deg,var(--deep),#0E1B3A)}
+  .logo-card .cap{font-size:13px;color:var(--muted);letter-spacing:1px}
+  .logo-card.dark .cap{color:#A9BCE0}
+  .col-ic{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .col-ic .cn{font-size:40px;font-weight:800;color:var(--deep);letter-spacing:2px}
+  .col-ic .en{font-size:15px;font-weight:600;letter-spacing:4px;color:var(--tech)}
+  .col-ic .tag{font-size:12px;color:var(--muted);letter-spacing:1px}
+  .colors{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .sw{height:120px;border-radius:12px;display:flex;align-items:flex-end;padding:14px;color:#fff;font-size:13px;font-weight:600}
+  .sw.darktext{color:var(--ink)}
+  .sw .meta{background:rgba(255,255,255,.16);backdrop-filter:blur(2px);border-radius:8px;padding:8px 10px;width:100%}
+  .sw.darktext .meta{background:rgba(255,255,255,.7)}
+  .sw .meta b{display:block;font-size:14px;margin-bottom:2px}
+  .sw .meta span{font-weight:500;opacity:.92;font-size:12px}
+  .type-row{display:flex;gap:24px;flex-wrap:wrap;align-items:baseline;border-top:1px dashed var(--line);padding-top:18px;margin-top:6px}
+  .type-row .t1{font-size:46px;font-weight:800;color:var(--deep)}
+  .type-row .t2{font-size:22px;font-weight:600;letter-spacing:4px;color:var(--tech)}
+  .type-row .t3{font-size:15px;color:var(--muted)}
+  .guide{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .gblock{border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+  .gblock h3{font-size:16px;color:var(--deep);margin-bottom:12px}
+  .gblock ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .gblock li{font-size:14px;color:var(--ink);display:flex;gap:10px;align-items:flex-start}
+  .gblock li b{color:var(--tech);font-weight:700;flex:0 0 auto}
+  .dont li b{color:#D6455B}
+  .clear{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+  .clear .box{position:relative;width:160px;height:160px;border:1px dashed var(--tech);border-radius:14px;display:flex;align-items:center;justify-content:center}
+  .clear .box .lbl{position:absolute;font-size:11px;color:var(--tech);background:var(--white);padding:0 6px}
+  .clear .txt{font-size:14px;color:var(--muted);max-width:360px}
+  .clear .txt b{color:var(--ink)}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:36px}
+  .pill{display:inline-block;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:12px;color:var(--muted);margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="kicker">Brand Identity Guidelines</div>
+    <h1>湖北鸿萌新材料科技</h1>
+    <p>品牌标志（Logo）规范 · 标准色值 · 使用规范 · v1.0</p>
+  </header>
+
+  <!-- 1. 标志 -->
+  <section>
+    <h2>1 · 标志 Logo</h2>
+    <div class="sub">以六边形象征新材料 / 分子结构与科技盾形；白色「H」为鸿萌首字母；中心青色节点代表 AI 智能核心。</div>
+    <div class="gallery">
+
+      <!-- 横版主标志 -->
+      <div class="logo-card">
+        <svg width="340" height="98" viewBox="0 0 560 160" xmlns="http://www.w3.org/2000/svg" aria-label="横版主标志">
+          <defs><linearGradient id="b1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2D5B"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs>
+          <g transform="translate(14,14) scale(0.34)">
+            <path d="M120 16 L210 68 L210 172 L120 224 L30 172 L30 68 Z" fill="url(#b1)" stroke="url(#b1)" stroke-width="18" stroke-linejoin="round"/>
+            <g fill="#FFFFFF"><rect x="84" y="72" width="16" height="96" rx="8"/><rect x="140" y="72" width="16" height="96" rx="8"/><rect x="84" y="112" width="72" height="16" rx="8"/></g>
+            <circle cx="120" cy="120" r="11" fill="#35E0F2"/>
+          </g>
+          <text x="172" y="86" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="62" font-weight="700" fill="#0B2D5B">鸿萌</text>
+          <text x="175" y="120" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="4" fill="#2563EB">HONGMENG</text>
+          <text x="175" y="144" font-family="'PingFang SC',sans-serif" font-size="15" font-weight="500" letter-spacing="2" fill="#5B6B82">新材料 · 智能科技</text>
+        </svg>
+        <div class="cap">主标志（横版）</div>
+      </div>
+
+      <!-- 竖版 -->
+      <div class="logo-card">
+        <div class="col-ic">
+          <svg width="96" height="96" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-label="标志图形">
+            <defs><linearGradient id="b2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2D5B"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs>
+            <path d="M120 16 L210 68 L210 172 L120 224 L30 172 L30 68 Z" fill="url(#b2)" stroke="url(#b2)" stroke-width="18" stroke-linejoin="round"/>
+            <g fill="#FFFFFF"><rect x="84" y="72" width="16" height="96" rx="8"/><rect x="140" y="72" width="16" height="96" rx="8"/><rect x="84" y="112" width="72" height="16" rx="8"/></g>
+            <circle cx="120" cy="120" r="11" fill="#35E0F2"/>
+          </svg>
+          <div class="cn">鸿萌</div>
+          <div class="en">HONGMENG</div>
+          <div class="tag">新材料 · 智能科技</div>
+        </div>
+        <div class="cap">竖版标志</div>
+      </div>
+
+      <!-- 标志图形 -->
+      <div class="logo-card">
+        <svg width="150" height="150" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-label="标志图形">
+          <defs><linearGradient id="b3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2D5B"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs>
+          <path d="M120 16 L210 68 L210 172 L120 224 L30 172 L30 68 Z" fill="url(#b3)" stroke="url(#b3)" stroke-width="18" stroke-linejoin="round"/>
+          <g fill="#FFFFFF"><rect x="84" y="72" width="16" height="96" rx="8"/><rect x="140" y="72" width="16" height="96" rx="8"/><rect x="84" y="112" width="72" height="16" rx="8"/></g>
+          <circle cx="120" cy="120" r="11" fill="#35E0F2"/>
+        </svg>
+        <div class="cap">标志图形（Icon）</div>
+      </div>
+
+      <!-- 反白 -->
+      <div class="logo-card dark">
+        <svg width="150" height="150" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-label="反白标志图形">
+          <path d="M120 16 L210 68 L210 172 L120 224 L30 172 L30 68 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round"/>
+          <g fill="#0B2D5B"><rect x="84" y="72" width="16" height="96" rx="8"/><rect x="140" y="72" width="16" height="96" rx="8"/><rect x="84" y="112" width="72" height="16" rx="8"/></g>
+          <circle cx="120" cy="120" r="11" fill="#35E0F2"/>
+        </svg>
+        <div class="cap">反白标志（深色背景）</div>
+      </div>
+
+      <!-- 单色（黑） -->
+      <div class="logo-card">
+        <svg width="150" height="150" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-label="单色标志">
+          <defs><mask id="m1"><rect width="240" height="240" fill="#fff"/><g fill="#000"><rect x="84" y="72" width="16" height="96" rx="8"/><rect x="140" y="72" width="16" height="96" rx="8"/><rect x="84" y="112" width="72" height="16" rx="8"/></g></mask></defs>
+          <path d="M120 16 L210 68 L210 172 L120 224 L30 172 L30 68 Z" fill="#0A1A2F" mask="url(#m1)" stroke="#0A1A2F" stroke-width="18" stroke-linejoin="round"/>
+          <circle cx="120" cy="120" r="11" fill="#0A1A2F"/>
+        </svg>
+        <div class="cap">单色标志（黑）</div>
+      </div>
+
+      <!-- 单色（白） -->
+      <div class="logo-card dark">
+        <svg width="150" height="150" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-label="单色标志白">
+          <defs><mask id="m2"><rect width="240" height="240" fill="#fff"/><g fill="#000"><rect x="84" y="72" width="16" height="96" rx="8"/><rect x="140" y="72" width="16" height="96" rx="8"/><rect x="84" y="112" width="72" height="16" rx="8"/></g></mask></defs>
+          <path d="M120 16 L210 68 L210 172 L120 224 L30 172 L30 68 Z" fill="#FFFFFF" mask="url(#m2)" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round"/>
+          <circle cx="120" cy="120" r="11" fill="#FFFFFF"/>
+        </svg>
+        <div class="cap">单色标志（白）</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 2. 标准色值 -->
+  <section>
+    <h2>2 · 标准色值</h2>
+    <div class="sub">主色为深蓝，科技蓝为渐变与辅助色，青色为 AI 强调色。请严格使用下列 HEX / RGB 值。</div>
+    <div class="colors">
+      <div class="sw" style="background:#0B2D5B"><div class="meta"><b>品牌深蓝 Primary</b><span>#0B2D5B · RGB 11,45,91</span></div></div>
+      <div class="sw" style="background:#2563EB"><div class="meta"><b>科技蓝 Tech Blue</b><span>#2563EB · RGB 37,99,235</span></div></div>
+      <div class="sw" style="background:#35E0F2;color:#0A1A2F"><div class="meta"><b>AI 青色 Accent</b><span>#35E0F2 · RGB 53,224,242</span></div></div>
+      <div class="sw darktext" style="background:#0A1A2F"><div class="meta"><b>深色文字 Ink</b><span>#0A1A2F · RGB 10,26,47</span></div></div>
+      <div class="sw darktext" style="background:#F4F7FB"><div class="meta"><b>浅底 Surface</b><span>#F4F7FB · RGB 244,247,251</span></div></div>
+      <div class="sw" style="background:#FFFFFF;color:#0A1A2F;border:1px solid #E2E9F2"><div class="meta"><b>纯白 White</b><span>#FFFFFF · RGB 255,255,255</span></div></div>
+    </div>
+  </section>
+
+  <!-- 3. 字体 -->
+  <section>
+    <h2>3 · 标准字体</h2>
+    <div class="sub">中文使用无衬线黑体（如 PingFang SC / 思源黑体），西文使用 Inter / Helvetica Neue，保持几何、现代、克制。</div>
+    <div class="type-row">
+      <div class="t1">鸿萌</div>
+      <div class="t2">HONGMENG</div>
+      <div class="t3">新材料 · 智能科技 — 用于辅助说明与标签</div>
+    </div>
+  </section>
+
+  <!-- 4. 使用规范 -->
+  <section>
+    <h2>4 · 使用规范</h2>
+    <div class="sub">为保证识别度与一致性，请遵循以下规范。</div>
+    <div class="guide">
+
+      <div class="gblock">
+        <h3>安全区域 Clear Space</h3>
+        <div class="clear">
+          <div class="box">
+            <span class="lbl" style="top:-9px;left:50%;transform:translateX(-50%)">安全边距</span>
+            <span class="lbl" style="bottom:-9px;left:50%;transform:translateX(-50%)">= 图标高度 1/4</span>
+            <svg width="96" height="96" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="bc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2D5B"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs>
+              <path d="M120 16 L210 68 L210 172 L120 224 L30 172 L30 68 Z" fill="url(#bc)" stroke="url(#bc)" stroke-width="18" stroke-linejoin="round"/>
+              <g fill="#FFFFFF"><rect x="84" y="72" width="16" height="96" rx="8"/><rect x="140" y="72" width="16" height="96" rx="8"/><rect x="84" y="112" width="72" height="16" rx="8"/></g>
+              <circle cx="120" cy="120" r="11" fill="#35E0F2"/>
+            </svg>
+          </div>
+          <div class="txt">标志四周需保留不小于<b>图标高度 1/4</b> 的空白区域，期间不得放置任何其他文字、图形或装饰。</div>
+        </div>
+      </div>
+
+      <div class="gblock">
+        <h3>最小尺寸 Min Size</h3>
+        <ul>
+          <li><b>屏幕</b>图标不小于 24px；横版标志不小于 120px 宽。</li>
+          <li><b>印刷</b>图标不小于 8mm；标志整体不小于 18mm 宽。</li>
+          <li><b>小于最小尺寸</b>时建议仅使用标志图形（Icon）。</li>
+        </ul>
+      </div>
+
+      <div class="gblock">
+        <h3>背景应用 Backgrounds</h3>
+        <ul>
+          <li><b>浅色背景</b>使用标准深色标志（主标志）。</li>
+          <li><b>深色背景</b>使用反白标志（白 / 单色白）。</li>
+          <li><b>品牌深蓝底</b>使用反白或单色白标志。</li>
+          <li><b>避免</b>在杂乱图片上直接放置，必要时应加浅色底衬。</li>
+        </ul>
+      </div>
+
+      <div class="gblock dont">
+        <h3>禁止事项 Don'ts</h3>
+        <ul>
+          <li><b>不要</b>拉伸、压扁或旋转标志。</li>
+          <li><b>不要</b>更改标志颜色或渐变方向。</li>
+          <li><b>不要</b>给标志添加投影、描边或特效。</li>
+          <li><b>不要</b>改动标志内部比例与间距。</li>
+          <li><b>不要</b>将标志与广告语、装饰元素靠得太近。</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    湖北鸿萌新材料科技公司 · 品牌标志规范 v1.0
+    <br><span class="pill">本规范为设计交付稿，可导入 Ardot 画布后继续编辑</span>
+  </footer>
+
+</div>
+</body>
+</html>

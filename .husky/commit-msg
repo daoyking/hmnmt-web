@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+# 提交信息必须符合 Conventional Commits（feat/fix/docs/...），否则拒绝提交
+npx --no-install commitlint --edit "$1"

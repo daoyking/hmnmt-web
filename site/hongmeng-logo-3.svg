@@ -1,0 +1,58 @@
+<?xml version="1.0" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="logo-3" viewBox="0 0 500 500">
+                        <defs>
+                            <linearGradient id="birdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00B4D8;stop-opacity:1"/>
+                                <stop offset="100%" style="stop-color:#1E6FD9;stop-opacity:1"/>
+                            </linearGradient>
+                            <linearGradient id="moleculeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#1E6FD9;stop-opacity:1"/>
+                                <stop offset="100%" style="stop-color:#0D3A73;stop-opacity:1"/>
+                            </linearGradient>
+                        </defs>
+                        
+                        <!-- 鸿雁主体 -->
+                        <path d="M150,300 Q250,150 350,300" fill="none" stroke="url(#birdGrad)" stroke-width="20" stroke-linecap="round"/>
+                        
+                        <!-- 分子翅膀 -->
+                        <g transform="translate(200, 220)">
+                            <!-- 左侧翅膀分子结构 -->
+                            <circle cx="-50" cy="0" r="8" fill="url(#moleculeGrad)"/>
+                            <circle cx="-80" cy="-30" r="8" fill="url(#moleculeGrad)"/>
+                            <circle cx="-80" cy="30" r="8" fill="url(#moleculeGrad)"/>
+                            <circle cx="-110" cy="0" r="8" fill="url(#moleculeGrad)"/>
+                            
+                            <!-- 右侧翅膀分子结构 -->
+                            <circle cx="50" cy="0" r="8" fill="url(#moleculeGrad)"/>
+                            <circle cx="80" cy="-30" r="8" fill="url(#moleculeGrad)"/>
+                            <circle cx="80" cy="30" r="8" fill="url(#moleculeGrad)"/>
+                            <circle cx="110" cy="0" r="8" fill="url(#moleculeGrad)"/>
+                            
+                            <!-- 分子连接线 -->
+                            <line x1="-50" y1="0" x2="-80" y2="-30" stroke="url(#moleculeGrad)" stroke-width="3"/>
+                            <line x1="-50" y1="0" x2="-80" y2="30" stroke="url(#moleculeGrad)" stroke-width="3"/>
+                            <line x1="-80" y1="-30" x2="-110" y2="0" stroke="url(#moleculeGrad)" stroke-width="3"/>
+                            <line x1="-80" y1="30" x2="-110" y2="0" stroke="url(#moleculeGrad)" stroke-width="3"/>
+                            
+                            <line x1="50" y1="0" x2="80" y2="-30" stroke="url(#moleculeGrad)" stroke-width="3"/>
+                            <line x1="50" y1="0" x2="80" y2="30" stroke="url(#moleculeGrad)" stroke-width="3"/>
+                            <line x1="80" y1="-30" x2="110" y2="0" stroke="url(#moleculeGrad)" stroke-width="3"/>
+                            <line x1="80" y1="30" x2="110" y2="0" stroke="url(#moleculeGrad)" stroke-width="3"/>
+                        </g>
+                        
+                        <!-- 雁头 -->
+                        <circle cx="350" cy="280" r="15" fill="url(#birdGrad)"/>
+                        
+                        <!-- H字母标识 -->
+                        <text x="250" y="150" text-anchor="middle" fill="url(#moleculeGrad)" font-family="Arial" font-size="60" font-weight="bold">
+                            H
+                        </text>
+                        
+                        <!-- 公司名称 -->
+                        <text x="250" y="400" text-anchor="middle" fill="#333" font-family="Microsoft YaHei" font-size="24" font-weight="bold">
+                            鸿萌新材料
+                        </text>
+                        <text x="250" y="440" text-anchor="middle" fill="#666" font-family="Arial" font-size="14">
+                            Innovation · Technology · Materials
+                        </text>
+                    </svg>

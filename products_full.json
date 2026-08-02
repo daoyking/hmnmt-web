@@ -1,0 +1,544 @@
+[
+ {
+  "key": "HM128",
+  "name": "HM128也常被称为 E-128 或 E-51 树脂（对应环氧值约 0.51）。",
+  "description": "HM128也常被称为 E-128 或 E-51 树脂（对应环氧值约 0.51）。",
+  "specs": [],
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM127",
+  "name": "HM127是双酚 A 型低分子量液态环氧树脂，对应 E - 54 等级，核心优势为低粘度、高环氧值、高纯度，适配对工艺流动性与电气性能要求高的场景，与 128 树脂同属通用型但性能更优。",
+  "description": "HM127是双酚 A 型低分子量液态环氧树脂，对应 E - 54 等级，核心优势为低粘度、高环氧值、高纯度，适配对工艺流动性与电气性能要求高的场景，与 128 树脂同属通用型但性能更优。",
+  "specs": [
+   {
+    "label": "无色至淡黄色液体",
+    "value": "1.电子电气封装与灌封"
+   }
+  ],
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM170",
+  "name": "HM170是双酚F型环氧树脂，核心优势是低粘度、高流动性、固化物韧性与粘接性好，适配无溶剂涂料、电子灌封、胶粘剂等场景，比双酚A型环氧树脂更易施工且不易开裂。",
+  "description": "HM170是双酚F型环氧树脂，核心优势是低粘度、高流动性、固化物韧性与粘接性好，适配无溶剂涂料、电子灌封、胶粘剂等场景，比双酚A型环氧树脂更易施工且不易开裂。",
+  "specs": [],
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM126",
+  "name": "HM126又称作E44 树脂（Epoxy Resin E44），化学名称为双酚 A 型环氧树脂，是目前应用最广泛、通用性最强的中等黏度液态环氧树脂。",
+  "description": "HM126又称作E44 树脂（Epoxy Resin E44），化学名称为双酚 A 型环氧树脂，是目前应用最广泛、通用性最强的中等黏度液态环氧树脂。",
+  "specs": [],
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM901",
+  "name": "HM901又称作E20 树脂（Epoxy Resin E20），是一种固态的双酚 A 型环氧树脂。它是环氧树脂家族中分子量较大、软化点较高的一个品种。液态树脂（如 E44、E51、双酚 F）不同，E20 在常温下为淡黄色至黄色固体，软化点较低的固体。",
+  "description": "E20树脂主要用于对低 VOC 排放、厚涂和表面质量要求高等场合。",
+  "specs": [],
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "Solid",
+  "name": "固态",
+  "description": "固形份",
+  "specs": [
+   {
+    "label": "纯度高 分子量分布窄",
+    "value": "粘接强度高、韧性好"
+   },
+   {
+    "label": "分子量大、纯度 高",
+    "value": "防腐涂料、 涂料、粉末涂料"
+   },
+   {
+    "label": "丙酮",
+    "value": "电泳涂料 粉末涂料"
+   },
+   {
+    "label": "涂料",
+    "value": "粘接强度更高，韧性更好"
+   }
+  ],
+  "category": "functionalResin",
+  "category_zh": "功能性树脂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "DMP30",
+  "name": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚）",
+  "description": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚），2,4,6-TRIS(DIMETHYLAMINOMETHYL)PHENOL 是一种重要的化工助剂，其结构为苯酚环上的三个位置（2,4,6位）被二甲氨基甲基（—CH₂N(CH₃)₂）取代，兼具酚的活性和叔胺的碱性，可以替代K54，广泛应用于环氧树脂固化剂、催化剂和改性剂。",
+  "specs": [],
+  "category": "catalystsAndAdditives",
+  "category_zh": "催化剂与助剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "Alkalinity",
+  "name": "碱性",
+  "description": "叔胺基团使其具有较强碱性，可参与酸中和反应。",
+  "specs": [],
+  "category": "catalystsAndAdditives",
+  "category_zh": "催化剂与助剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "Benzyldimethylamine",
+  "name": "苄基二甲胺（N,N-二甲基苄胺）",
+  "description": "苄基二甲胺（N,N-二甲基苄胺）是一种有机化合物，又称N,N-二甲基苯甲胺。主要用作环氧树脂固化剂、有机合成中间体、脱氢催化剂等，具有强腐蚀性和刺激性。",
+  "specs": [],
+  "category": "catalystsAndAdditives",
+  "category_zh": "催化剂与助剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "Dodecylphenol",
+  "name": "十二烷基酚",
+  "description": "十二烷基酚，也被称为正十二烷基酚，是一种重要的有机化工中间体，其化学结构中包含一个苯环和一个十二烷基侧链。这种物质因其独特的化学性质，在多个工业领域中有着广泛的应用。",
+  "specs": [],
+  "category": "catalystsAndAdditives",
+  "category_zh": "催化剂与助剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM230",
+  "name": "聚醚胺 HM230",
+  "description": "聚醚胺HM230（Polyetheramine HM230）是一种主要由伯氨基封端的聚环氧丙烷化合物，以聚丙二醇（PPG）为主链，两端为氨基（-NH₂）封端的线性分子。其特点具有低粘度、低色度、低蒸汽压等特点。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "CuringAgent",
+  "name": "(1) 固化剂",
+  "description": "用于涂料（环氧树脂固化剂）、胶粘剂（饰品胶固化剂，电子封口胶固化剂，电子灌封料固化剂）、复合材料（风电叶片胶固化剂，建筑结构胶固化剂，重防腐涂料固化剂）等，提供中等反应速度和高韧性，也可以与其他固化剂（如HM400、HM403）复配调节性能。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "PolyurethaneModification",
+  "name": "(2) 聚氨酯改性",
+  "description": "作为端氨基聚醚（ATPE），用于弹性体（鱼竿，高尔夫球杆）、胶粘剂（聚醚胺类改性固化剂），改善柔顺性和耐候性。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "OtherApplications",
+  "name": "(3) 其他用途",
+  "description": "纺织助剂、燃油添加剂、表面活性剂等。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM400",
+  "name": "聚醚胺 HM400",
+  "description": "聚醚胺HM400（Polyetheramine HM400）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低粘度、低色度、低蒸汽压等特点。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM403",
+  "name": "聚醚胺 HM403",
+  "description": "聚醚胺HM403（Polyetheramine HM403）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低色度、低蒸汽压。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM2000",
+  "name": "聚醚胺 HM2000",
+  "description": "聚醚胺HM2000（Polyetheramine HM2000）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低粘度、低色度、低蒸汽压；改进柔韧性、提高剥离强度。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM5000",
+  "name": "聚醚胺 HM5000",
+  "description": "聚醚胺HM5000（Polyetheramine HM5000）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低色度、低蒸汽压。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM600",
+  "name": "聚醚胺 HM600",
+  "description": "聚醚胺HM600是一个脂肪族聚醚二胺,衍生自氧化丙烯封端的聚乙烯醇,其特点具有聚醚主链赋予柔韧性、聚乙,烯醇赋予亲水性、端胺基反应活性、聚乙烯醇赋予生物相容性。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HMDA",
+  "name": "4,4'-二氨基二环己基甲烷(HMDA)",
+  "description": "HMDA（4,4'-Diaminodicyclohexylmethane）是一种重要的脂环族二胺化合物，两个环己基通过亚甲基（—CH₂—）连接，每个环己基的4号位各有一个氨基（—NH₂）。可能存在不同立体异构（如顺式/反式构型），影响其结晶性和反应活性。低挥发性、高热稳定性，固化后材料耐黄变（优于芳香族二胺）。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "Polyurethane",
+  "name": "(2)聚氨酯",
+  "description": "作为扩链剂或交联剂，提升制品硬度、耐热性。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "IPDA",
+  "name": "异佛尔酮二胺(IPDA)",
+  "description": "异佛尔酮二胺（IPDA）是一种脂环族二元胺，化学名称为 3-氨基甲基-3,5,5-三甲基环己基胺（Isophorone Diamine），含两个伯氨基（−NH₂），具有反应活性高、空间位阻适中的特点，与环氧基团反应形成交联网络，固化产物具有高机械强度、耐化学品性和耐候性，广泛用于环氧固化剂、聚氨酯改性剂等。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "MXDA",
+  "name": "间苯二甲胺(MXDA)",
+  "description": "间苯二甲胺是一种重要的芳香族二胺化合物，也称MXDA,是含苯环脂肪胺的环氧树脂固化剂，结构上由苯环的1,3位（间位）连接两个氨基甲基（-CH2NH2）构成。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "EpoxyCuringAgent",
+  "name": "环氧固化剂",
+  "description": "MXDA作为高性能固化剂，粘度低，常温可固化，分子结构中的苯环赋予固化物优于乙烯胺更好的耐热性能，化学稳定性和机械强度，广泛应用于涂料、胶粘剂、复合材料（如风电叶片、汽车部件）等领域。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "PolyamideSynthesis",
+  "name": "聚酰胺合成",
+  "description": "用于生产耐高温聚酰胺（如PA-MXD6），适用于食品包装薄膜、电子元件等。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "PharmaceuticalandPesticideIntermediate",
+  "name": "医药与农药中间体",
+  "description": "合成药物或农用化学品的关键原料。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "OtherFields",
+  "name": "其他领域",
+  "description": "橡胶助剂、染料、表面活性剂等。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "Hexamethylenediamine",
+  "name": "己二胺(1,6-己二胺)",
+  "description": "己二胺（1,6-己二胺）是一种直链脂肪族二胺，其结构为两端带氨基的六碳链（NH₂-(CH₂)₆-NH₂），是尼龙66、尼龙610等聚合物的关键原料，广泛应用于高分子材料、纤维、塑料等领域。‌",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HexamethylenediamineReactivity",
+  "name": "反应性",
+  "description": "能与二元酸（如己二酸）缩聚形成聚酰胺（尼龙66）。",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "Pentamethylenediamine",
+  "name": "戊二胺(1,5-戊二胺)",
+  "description": "戊二胺（1,5-戊二胺）是一种有机化合物，属于二胺类，其分子结构含两个氨基官能团（-NH₂），常温下为无色透明液体，可溶于水、乙醇，微溶于乙醚，主要用于生产尼龙54、尼龙510等聚酰胺材料。‌",
+  "specs": [],
+  "category": "aminoAcids",
+  "category_zh": "胺类产品",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "BenzylAlcohol",
+  "name": "苯甲醇",
+  "description": "苯甲醇是一种有机化合物，是最简单的芳香醇之一，结构上由苯环与羟甲基（—CH₂OH）直接相连，可看作是苯基取代的甲醇。苯甲醇是一种无色液体，具有温和的芳香气味。它作为溶剂具有极性、低毒性和低蒸汽压等优点，通过物理混合降低环氧树脂的粘度，改善施工性能。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "KeyCharacteristics",
+  "name": "关键特性",
+  "description": "它不参与环氧树脂的固化反应。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "UniqueLatentSolventEffect",
+  "name": "独特的 “潜溶剂” 效应",
+  "description": "虽然苯甲醇沸点很高（205℃），理论上挥发很慢，但在环氧 - 胺固化体系中，苯甲醇会与胺类固化剂发生反应（生成苄基胺或被胺吸收），或者被固化的树脂网络 “包裹”。因此，在环氧地坪或涂料中，加入苯甲醇后，涂膜表面不易出现由于溶剂挥发造成的针孔或火山口，光泽度高，流平性好。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM207",
+  "name": "HM-207 聚丙二醇二缩水甘油醚",
+  "description": "HM-207（Polypropylene Glycol Diglycidyl Ether，简称 PPGDGE）是一种长链双官能团脂肪族环氧活性稀释剂。它与聚乙二醇二缩水甘油醚（PEGDGE）结构非常相似，唯一的区别在于中间的柔性链是 “聚丙二醇”（PPG）而非 “聚乙二醇”（PEG）。这一微小的结构差异（多了侧甲基），赋予了它截然不同的性能特点 ——更强的疏水性。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM215",
+  "name": "HM-215 聚乙二醇二缩水甘油醚",
+  "description": "`HM-215（简称PEGDGE）是一类长链双官能团脂肪族环氧活性稀释剂。\n与小分子稀释剂（如 EGDE、BDDE）不同，PEGDGE 是基于聚乙二醇（PEG）骨架合成的，其分子量可以在较大范围内调节（通常对应 PEG-200 至 PEG-600），因此粘度和柔韧性也随之变化。`",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "Superiortougheningperformance",
+  "name": "超强增韧（内增塑作用）",
+  "description": "分子中间含有较长的聚醚柔性链（-CH2-CH2-O-）n，固化后像 “弹簧” 一样存在于交联网络中。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "Tougheningeffect",
+  "name": "增韧效果",
+  "description": "优于 EGDE、BDDE 和 HDGE，能显著提高固化物的断裂伸长率，降低内应力，防止涂层或胶粘剂开裂。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "Highhydrophilicity",
+  "name": "高亲水性",
+  "description": "由于分子中含有大量的醚键和羟基结构，它极易吸水。这既是优点（用于水性体系），也是缺点（影响耐水性）。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM215Reactivity",
+  "name": "反应性",
+  "description": "作为双官能团稀释剂，它参与交联反应，不会像单官能稀释剂那样降低太多的交联密度，但会显著降低固化物的玻璃化转变温度（Tg）。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM216",
+  "name": "HM-216 三乙二醇二缩水甘油醚",
+  "description": "HM-216（简称 TEGDE）是双官能脂肪族环氧活性稀释剂，因分子含长聚醚链，兼具低粘度、高柔韧性与优异亲水性，适配水性环氧及高韧性需求场景。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM669",
+  "name": "HM-669 乙二醇二缩水甘油醚",
+  "description": "`HM-669（简称 EGDE）是一种双官能团的脂肪族环氧活性稀释剂。\n相比于单官能活性稀释剂，EGDE 因为分子两端都有环氧基团，能更好地参与交联反应，对固化物性能的破坏性更小。`",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM692",
+  "name": "HM-692 苄基缩水甘油醚",
+  "description": "HM-692（简称 BGE）是一种单官能团芳香族环氧活性稀释剂。它结合了脂肪族稀释剂的低粘度和芳香族结构的良好相溶性，主要用于降低环氧树脂粘度并改善其工艺性能。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM692Strongdilutingeffect",
+  "name": "强稀释性",
+  "description": "由于其分子结构相对较小且含有苯环，它对双酚 A 型环氧树脂（如 E-51）具有极佳的稀释能力，少量添加即可显著降低体系粘度，比 AGE（C12-14 烷基缩水甘油醚）降粘效果更好，固化后产物的耐化学药品性和耐水性通常优于长链脂肪族稀释剂（如 AGE）。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM692Goodcompatibility",
+  "name": "相溶性好",
+  "description": "分子中的苄基（苯甲基）结构使其与双酚 A 环氧树脂的结构相似，因此具有极好的相溶性，不易出现分层或析出。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM692Monofunctionalgroup",
+  "name": "单官能团",
+  "description": "作为单官能度稀释剂，它在固化过程中会终止分子链的增长（链终止型），因此会降低固化物的交联密度。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM692Increasedbrittleness",
+  "name": "脆性增加",
+  "description": "由于是单官能团，加入量过大（通常超过 15-20%）会导致固化物交联密度下降，变脆，耐热性（Tg）和机械强度降低。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM692Toxicity",
+  "name": "毒性",
+  "description": "具有一定的皮肤刺激性和毒性，操作时需注意防护。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM622",
+  "name": "HM-622 1.4-丁二醇二缩水甘油醚",
+  "description": "HM-622（简称 BDDE）是双官能团脂肪族缩水甘油醚，以极低粘度、强稀释增韧与优异交联性著称，双环氧端基 + 柔性丁基链，水溶性好，兼顾稀释与增韧，是环氧体系核心活性稀释剂与交联剂。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM632",
+  "name": "HM-632 1.6-己二醇二缩水甘油醚",
+  "description": "HM-632是一种低毒性的环氧分子，其长链末端带有两个环氧侧基。它主要用作环氧树脂的反应性稀释剂，可赋予树脂高强度和抗冲击性。HM-632可用于合成环氧聚合物，以开发形状记忆聚合物。它也可用于阳离子聚合物的光聚合。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM678",
+  "name": "HM-678 新戊二醇二缩水甘油醚",
+  "description": "HM-678是一种双官能团环氧树脂活性稀释剂，其长链末端带有两个环氧侧基。低粘度、低毒、色浅，兼具降粘、增韧与交联功能，在涂料、胶粘剂、电子电气、复合材料等领域应用广泛。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HM691",
+  "name": "HM-691 邻甲苯基缩水甘油醚",
+  "description": "`HM-691是一种具有特殊性质的化学物质，该物质含苯环、醚键和环氧基团，结构中具有刚性链段，化学性质稳定，与强酸、强碱及氧化剂不相容。\nHM-691兼具单环氧稀释能力和双环氧稀释特性，可改善树脂的耐溶剂性、耐水性能、耐热性及防腐性能，其低挥发性和低成本特性有助于降低操作成本及挥发物释放。`",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ },
+ {
+  "key": "HMAGE",
+  "name": "HM-AGE 碳十二十四烷基缩水甘油醚",
+  "description": "HM-AGE 是一种单官能团长链脂肪族环氧活性稀释剂，由十二~十四烷基与缩水甘油醚键合而成，核心优势是低粘度、高相容性、低表面张力与优异的耐水性，常用于油性环氧体系的降粘与增韧。",
+  "specs": [],
+  "category": "epoxyDiluents",
+  "category_zh": "环氧稀释剂",
+  "name_en": null,
+  "description_en": null
+ }
+]

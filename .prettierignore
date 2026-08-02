@@ -1,0 +1,18 @@
+node_modules
+dist
+build
+site
+**/*.map
+**/*.config.js
+**/*.config.mjs
+**/*.cjs
+backend/site.db*
+backend/*.bak*
+**/*.timestamp-*.mjs
+
+# 数据文件：内容由脚本生成/导入，格式化只会制造巨大无意义 diff
+products_*.json
+backend/products_*.json
+backend/*.json
+*_raw.html
+package-lock.json

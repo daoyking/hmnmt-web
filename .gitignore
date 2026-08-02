@@ -1,0 +1,30 @@
+# 依赖
+node_modules/
+.pnp/
+.pnp.js
+
+# 构建产物
+dist/
+build/
+*.tsbuildinfo
+
+# 运行时/数据
+backend/site.db*
+backend/*.bak*
+*.log
+
+# 缓存
+__pycache__/
+*.pyc
+*.timestamp-*.mjs
+
+# 本地助手工作区（非项目源码）
+.workbuddy/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.idea/
+.vscode/

@@ -1,0 +1,464 @@
+{
+  "126": {
+    "f": {
+      "name": "HM126又称作E44 树脂（Epoxy Resin E44），化学名称为双酚 A 型环氧树脂，是目前应用最广泛、通用性最强的中等黏度液态环氧树脂。",
+      "MainApplicationFieldsContent": "E44 是名副其实的 “万能胶” 原料和基础树脂，主要用于:",
+      "FloorCoatings": "1.地坪涂料：",
+      "FloorCoatingsContent": "最经典的应用。用于制作环氧树脂地坪、自流平地坪。",
+      "FloorCoatingsAdvantages": "硬度高、耐磨性好、易清洁。",
+      "CompositeMaterialsFRP": "4.复合材料（FRP）：",
+      "CompositeMaterialsFRPContent": "用于手糊玻璃钢制品、模具制作。",
+      "CompositeMaterialsFRPAdvantages": "浸润性适中，制品表面光洁度好。",
+      "PackagingSpecifications": "240kg/铁桶 或者900kg/吨桶或30000kg槽车"
+    }
+  },
+  "127": {
+    "f": {
+      "name": "HM127是双酚 A 型低分子量液态环氧树脂，对应 E - 54 等级，核心优势为低粘度、高环氧值、高纯度，适配对工艺流动性与电气性能要求高的场景，与 128 树脂同属通用型但性能更优。"
+    }
+  },
+  "128": {
+    "f": {
+      "name": "HM128也常被称为 E-128 或 E-51 树脂（对应环氧值约 0.51）。"
+    }
+  },
+  "170": {
+    "f": {
+      "name": "HM170是双酚F型环氧树脂，核心优势是低粘度、高流动性、固化物韧性与粘接性好，适配无溶剂涂料、电子灌封、胶粘剂等场景，比双酚A型环氧树脂更易施工且不易开裂。",
+      "MainApplicationFieldsContent": "双酚 F 型环氧树脂是低黏度、高致密、环保型环氧树脂的首选，特别适合无溶剂重防腐、精密电子封装和高性能复合材料领域。"
+    }
+  },
+  "190": {
+    "f": {
+      "PackagingSpecifications": "25kg/袋或者500kg/袋"
+    }
+  },
+  "201": {
+    "f": {
+      "Remarks": "适用于电子电器等绝缘材料，也可用于电子化学品和汽车电泳漆。"
+    }
+  },
+  "202": {
+    "f": {
+      "Remarks": "涂料、层压、电子封装、形成较硬的固化产品，提高胶粘剂等环氧体系。"
+    }
+  },
+  "207": {
+    "f": {
+      "name": "HM-207 聚丙二醇二缩水甘油醚",
+      "Content": "HM-207（Polypropylene Glycol Diglycidyl Ether，简称 PPGDGE）是一种长链双官能团脂肪族环氧活性稀释剂。它与聚乙二醇二缩水甘油醚（PEGDGE）结构非常相似，唯一的区别在于中间的柔性链是 “聚丙二醇”（PPG）而非 “聚乙二醇”（PEG）。这一微小的结构差异（多了侧甲基），赋予了它截然不同的性能特点 ——更强的疏水性。",
+      "Solubility": "不溶于水，可溶于醇、醚、酮等有机溶剂，与环氧树脂相容性极好。",
+      "ExcellenthydrophobicityContent": "由于分子链上含有甲基侧基（-CH3），它具有疏水性。",
+      "ComparisonContent": "PEGDGE（聚乙二醇型）吸水性强，耐水性差；而 PPGDGE 固化后，能显著提高环氧树脂体系的耐水性、耐湿气性和耐化学腐蚀性。",
+      "ExcellenttougheningeffectContent": "长链聚醚结构赋予了固化物极高的柔韧性。它能像 “弹簧” 一样分散应力，显著提高断裂伸长率，防止固化物因内应力而开裂。",
+      "InternalplasticizingeffectContent": "它能有效降低环氧树脂的脆性，但会显著降低固化物的玻璃化转变温度（Tg），因此不适合耐高温的应用场景。",
+      "ReactivityContent": "双官能团参与交联，不会像单官能稀释剂那样导致表面发粘或力学强度大幅下降。",
+      "PackagingSpecifications": "200公斤/铁桶 或 1000公斤/吨桶",
+      "OperationInstructions": "需佩戴手套、护目镜等防护装备，保持通风。",
+      "StorageConditions": "避光、密封保存于阴凉处，避免阳光直射和高温环境。"
+    }
+  },
+  "215": {
+    "f": {
+      "name": "HM-215 聚乙二醇二缩水甘油醚",
+      "Solubility": "水溶性极好。它是所有环氧稀释剂中亲水性最强的一类，能与水以任意比例混溶。",
+      "ReactivityContent": "作为双官能团稀释剂，它参与交联反应，不会像单官能稀释剂那样降低太多的交联密度，但会显著降低固化物的玻璃化转变温度（Tg）。",
+      "PackagingSpecifications": "200公斤/铁桶 或 1000公斤/吨桶"
+    }
+  },
+  "216": {
+    "f": {
+      "name": "HM-216 三乙二醇二缩水甘油醚",
+      "Content": "HM-216（简称 TEGDE）是双官能脂肪族环氧活性稀释剂，因分子含长聚醚链，兼具低粘度、高柔韧性与优异亲水性，适配水性环氧及高韧性需求场景。",
+      "Solubility": "与水、乙醇、丙酮等混溶，亲水性强，易分散于水性体系。",
+      "PropertiesContent": "HM-216 是性能均衡的双官能环氧稀释剂，以高柔韧性、优异亲水性、较低毒性为核心优势，特别适合水性环氧与高韧性配方，在环保与高性能要求的涂料、胶粘剂、电子灌封等领域应用广泛。"
+    }
+  },
+  "230": {
+    "f": {
+      "name": "聚醚胺 HM230",
+      "Content": "聚醚胺HM230（Polyetheramine HM230）是一种主要由伯氨基封端的聚环氧丙烷化合物，以聚丙二醇（PPG）为主链，两端为氨基（-NH₂）封端的线性分子。其特点具有低粘度、低色度、低蒸汽压等特点。",
+      "MolecularWeight": "约 230",
+      "Appearance": "无色至淡黄色透明液体",
+      "ActiveHydrogenEquivalent": "约115 g/eq（每个分子含2个活泼氢）。",
+      "Viscosity": "约12 mPa·s（25°C）。",
+      "Solubility": "易溶于水、醇、酮等极性溶剂，与许多树脂相容性好。",
+      "Reactivity": "伯氨基（-NH₂）活性高，可与环氧基、异氰酸酯基等发生反应。",
+      "FlexibleSegments": "聚醚结构赋予制品柔韧性和抗冲击性。",
+      "LowToxicity": "相对其他胺类固化剂毒性较低。",
+      "HydrolysisResistance": "聚醚链段化学稳定性较好。",
+      "PackagingSpecifications": "195公斤/铁桶 或 950公斤/吨桶"
+    }
+  },
+  "305": {
+    "f": {
+      "KeyFeatures": "环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂，还可用于水性环氧"
+    }
+  },
+  "308": {
+    "f": {
+      "KeyFeatures": "用于配制各种环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂"
+    }
+  },
+  "316": {
+    "f": {
+      "KeyFeatures": "可用于配制各种环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂"
+    }
+  },
+  "330": {
+    "f": {
+      "KeyFeatures": "是一种双官能团、耐候型环氧树脂活性稀释剂，与环氧树脂混合使用，降低收缩率，还可以提高环氧树脂的耐候性。"
+    }
+  },
+  "333": {
+    "f": {
+      "KeyFeatures": "用作环氧树脂的反应性稀释剂、纤维防皱处理剂等。适用于电子灌封、涂料、建筑 胶 及 胶粘剂等"
+    }
+  },
+  "336": {
+    "f": {
+      "KeyFeatures": "适 用于电子灌封、涂料、建筑结构胶、人造大理石等"
+    }
+  },
+  "370": {
+    "f": {
+      "KeyFeatures": "用于复合材料、防腐涂料、涂料、胶粘剂等对于韧性要求高的环氧体系"
+    }
+  },
+  "371": {
+    "f": {
+      "KeyFeatures": "用于配制各种环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂"
+    }
+  },
+  "394": {
+    "f": {
+      "KeyFeatures": "反应活性较高，固化快，交联密度高，比用其他稀释剂具有更好的性能。"
+    }
+  },
+  "400": {
+    "f": {
+      "name": "聚醚胺 HM400",
+      "Content": "聚醚胺HM400（Polyetheramine HM400）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低粘度、低色度、低蒸汽压等特点。",
+      "MolecularWeight": "约 430",
+      "Appearance": "无色至淡黄色透明液体",
+      "ActiveHydrogenEquivalent": "约115 g/eq（每个分子含2个活泼氢）。",
+      "Viscosity": "约12 mPa·s（25°C）",
+      "MainApplicationFields": "聚醚胺HM400主要用于环氧树脂固化剂、阴极电泳漆固化剂、聚脲固化剂、饰品胶 (软胶) 固化剂；热塑性聚酰胺胶粘剂；电子封口胶固化剂、电子灌封料固化剂；RIM 聚氨酯、聚脲、喷涂聚脲；聚醚胺类改性固化剂等。",
+      "Toxicity": "对皮肤、眼睛有刺激性。",
+      "StorageConditions": "避光、密封保存于阴凉处，远离火源。"
+    }
+  },
+  "403": {
+    "f": {
+      "name": "聚醚胺 HM403",
+      "Content": "聚醚胺HM403（Polyetheramine HM403）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低色度、低蒸汽压。",
+      "MolecularWeight": "约 440",
+      "Appearance": "无色至淡黄色透明液体",
+      "MainApplicationFields": "聚醚胺HM403（Polyetheramine HM403）主要用于喷涂聚脲和RIM的关键组份、阴极电泳漆固化剂；环氧树脂固化剂、饰品胶 (软胶) 固化剂；聚醚胺类改性固化剂等。"
+    }
+  },
+  "501": {
+    "f": {
+      "Remarks": "用于绝缘材料、电子灌封、电工浇注等领域。",
+      "KeyFeatures": "用于绝缘材料、浸渍料、无溶剂型涂料、胶粘剂、电子灌封、电工浇注等领域。"
+    }
+  },
+  "600": {
+    "f": {
+      "name": "聚醚胺 HM600",
+      "Content": "聚醚胺HM600是一个脂肪族聚醚二胺,衍生自氧化丙烯封端的聚乙烯醇,其特点具有聚醚主链赋予柔韧性、聚乙,烯醇赋予亲水性、端胺基反应活性、聚乙烯醇赋予生物相容性。",
+      "MolecularWeight": "约 600",
+      "Appearance": "无色至淡黄色透明液体",
+      "ActiveHydrogenEquivalent": "约115 g/eq（每个分子含2个活泼氢）",
+      "MainApplicationFields": "聚醚胺HM600主要用于聚酰胺改性，增强亲水性；制备无生物排斥性的物品或涂料；与异氰酸酯反应制备 水凝胶等。"
+    }
+  },
+  "620": {
+    "f": {
+      "Remarks": "用于绝缘材料、电子灌封、电工浇注、汽车漆。"
+    }
+  },
+  "621": {
+    "f": {
+      "Remarks": "无溶剂涂料、层压、胶粘剂、复合材料等环氧体系"
+    }
+  },
+  "622": {
+    "f": {
+      "name": "HM-622 1.4-丁二醇二缩水甘油醚",
+      "Content": "HM-622（简称 BDDE）是双官能团脂肪族缩水甘油醚，以极低粘度、强稀释增韧与优异交联性著称，双环氧端基 + 柔性丁基链，水溶性好，兼顾稀释与增韧，是环氧体系核心活性稀释剂与交联剂。"
+    }
+  },
+  "632": {
+    "f": {
+      "name": "HM-632 1.6-己二醇二缩水甘油醚",
+      "Content": "HM-632是一种低毒性的环氧分子，其长链末端带有两个环氧侧基。它主要用作环氧树脂的反应性稀释剂，可赋予树脂高强度和抗冲击性。HM-632可用于合成环氧聚合物，以开发形状记忆聚合物。它也可用于阳离子聚合物的光聚合。",
+      "ElectronicSealants": "3.电子密封剂：",
+      "ElectronicSealantsContent": "用于电子元器件灌封与密封，保障耐湿热、耐化学性与电绝缘保护，适配精密部件填充与柔性封装。",
+      "EpoxyPottingCompounds": "4.环氧灌封料：",
+      "EpoxyPottingCompoundsContent": "适配电器模块、传感器灌封，提升填充效率与固化后可靠性，尤其适合需要抗震动的场景。",
+      "FiberreinforcedComposites": "5.纤维增强复合材料：",
+      "FiberreinforcedCompositesContent": "改善树脂对碳纤维、玻璃纤维的浸润，提升层间剪切强度与抗冲击性，适配风电叶片、体育器材、汽车部件等。",
+      "Modifier": "8.改性剂：",
+      "ModifierContent": "用于电子元器件灌封与密封，保障耐湿热、耐化学性与电绝缘保护，适配精密部件填充与柔性封装。"
+    }
+  },
+  "635": {
+    "f": {
+      "Remarks": "增韧性活性稀释剂，可用泛用于无溶剂涂料、胶黏剂"
+    }
+  },
+  "661": {
+    "f": {
+      "Remarks": "航空黏胶剂 水性薄膜环 氧涂料固化剂"
+    }
+  },
+  "669": {
+    "f": {
+      "name": "HM-669 乙二醇二缩水甘油醚",
+      "Solubility": "可溶于乙醇、丙酮、苯等有机溶剂，具有一定的水溶性。",
+      "WaterborneEpoxySystems": "水性环氧体系：",
+      "WaterborneEpoxySystemsContent": "由于其具有一定的亲水性，常被用于水性环氧树脂的改性或作为水性体系的活性稀释剂，帮助分散。",
+      "ElectronicandElectricalPotting": "2.电子电气灌封：",
+      "ElectronicandElectricalPottingContent": "低粘度利于深层灌注，固化物韧性与绝缘性好，适合精密电子元件灌封。",
+      "ETextileFinishingAgent": "3.纺织整理剂：",
+      "ETextileFinishingAgentContent": "作为交联剂用于纺织品的抗皱、防缩整理（耐久压烫整理）。",
+      "EChemicalIntermediate": "4.化学中间体：",
+      "EChemicalIntermediateContent": "用于合成各种改性环氧树脂、离子交换树脂或用于有机合成。",
+      "PaperAuxiliary": "5.造纸助剂：",
+      "PaperAuxiliaryContent": "用于纸张的增强剂和湿强剂。"
+    }
+  },
+  "678": {
+    "f": {
+      "name": "HM-678 新戊二醇二缩水甘油醚",
+      "Content": "HM-678是一种双官能团环氧树脂活性稀释剂，其长链末端带有两个环氧侧基。低粘度、低毒、色浅，兼具降粘、增韧与交联功能，在涂料、胶粘剂、电子电气、复合材料等领域应用广泛。",
+      "SpecialtyCoatingsContent": "适配风电叶片、桥梁等重防腐涂料，以及电机、变压器用绝缘涂料，平衡工艺性与性能。",
+      "StructuralAdhesives": "3.结构胶粘剂：",
+      "StructuralAdhesivesContent": "降低环氧结构胶粘度，提升浸润性，增强粘接强度与耐老化性，适配金属、复合材料、陶瓷等高强度粘接。",
+      "ElectronicSealants": "4.电子密封剂：",
+      "ElectronicSealantsContent": "用于电子元器件灌封，保障耐湿热、耐化学性与电绝缘保护，适配精密部件填充。",
+      "EpoxyPottingCompounds": "5.环氧灌封料：",
+      "EpoxyPottingCompoundsContent": "适配电器模块、传感器灌封，提升填充效率与固化后可靠性。",
+      "Coppercladlaminatesinsulatingmaterials": "6.覆铜板与绝缘材料：",
+      "CoppercladlaminatesinsulatingmaterialsContent": "用于环氧覆铜板，平衡流动性与板材耐热性、介电性能，适配多层板与高频板制备。",
+      "FiberReinforcedComposites": "7.纤维增强复合材料：",
+      "FiberReinforcedCompositesContent": "改善树脂对碳纤维、玻璃纤维的浸润，提升层间剪切强度与抗冲击性，适配风电叶片、航空航天结构件等。",
+      "Modifier": "8.改性剂：",
+      "ModifierContent": "用于制备改性胺固化剂、功能树脂，拓展环氧材料应用边界。",
+      "RecommendedDosageContent": "环氧质量的 5%-15%，过量可能降低 Tg 与耐热性。",
+      "CuringCompatibilityContent": "与胺类、酸酐类固化剂相容性好，需根据体系调整用量与固化参数。"
+    }
+  },
+  "691": {
+    "f": {
+      "name": "HM-691 邻甲苯基缩水甘油醚",
+      "Solubility": "可溶于有机溶剂（如丙酮、甲苯），难溶于水。",
+      "AnticorrosionCoatings": "防腐涂料：",
+      "AnticorrosionCoatingsContent": "用于重防腐涂料（如船舶、化工设备、桥梁等），提升涂层的耐盐雾、耐化学品与耐候性，同时改善涂料施工时的流平性。",
+      "StructuralAdhesives": "结构胶粘剂：",
+      "StructuralAdhesivesContent": "在环氧结构胶中降低粘度，提升对基材的浸润性，增强粘接强度与耐老化性，适用于金属、复合材料、陶瓷等的高强度粘接。",
+      "ElectronicSealants": "电子密封剂：",
+      "ElectronicSealantsContent": "用于电子元器件的灌封与密封，在降低体系粘度的同时，保证密封后的耐湿热、耐化学性与电绝缘保护。",
+      "CompositeMaterials": "3.复合材料",
+      "SMCBMCMoldingCompounds": "4.SMC/BMC 模塑料",
+      "SMCBMCMoldingCompoundsContent": "用于片状模塑料（SMC）、团状模塑料（BMC），优化成型工艺性，提升制品的力学性能与耐腐蚀性。"
+    }
+  },
+  "692": {
+    "f": {
+      "name": "HM-692 苄基缩水甘油醚",
+      "Content": "HM-692（简称 BGE）是一种单官能团芳香族环氧活性稀释剂。它结合了脂肪族稀释剂的低粘度和芳香族结构的良好相溶性，主要用于降低环氧树脂粘度并改善其工艺性能。",
+      "Solubility": "溶于乙醇、丙酮、苯等有机溶剂，不溶于水。",
+      "Strongdilutingeffect": "强稀释性",
+      "StrongdilutingeffectContent": "由于其分子结构相对较小且含有苯环，它对双酚 A 型环氧树脂（如 E-51）具有极佳的稀释能力，少量添加即可显著降低体系粘度，比 AGE（C12-14 烷基缩水甘油醚）降粘效果更好，固化后产物的耐化学药品性和耐水性通常优于长链脂肪族稀释剂（如 AGE）。",
+      "Goodcompatibility": "相溶性好",
+      "GoodcompatibilityContent": "分子中的苄基（苯甲基）结构使其与双酚 A 环氧树脂的结构相似，因此具有极好的相溶性，不易出现分层或析出。",
+      "Monofunctionalgroup": "单官能团",
+      "MonofunctionalgroupContent": "作为单官能度稀释剂，它在固化过程中会终止分子链的增长（链终止型），因此会降低固化物的交联密度。",
+      "Increasedbrittleness": "脆性增加",
+      "IncreasedbrittlenessContent": "由于是单官能团，加入量过大（通常超过 15-20%）会导致固化物交联密度下降，变脆，耐热性（Tg）和机械强度降低。",
+      "ToxicityContent": "具有一定的皮肤刺激性和毒性，操作时需注意防护。",
+      "EpoxyresinreactivediluentContent": "主要用于无溶剂环氧涂料、地坪涂料、防腐涂料。"
+    }
+  },
+  "694": {
+    "f": {
+      "KeyFeatures": "用于 涂 料、层 压、电子封装、胶粘剂等环氧体系。提高固化物的介电性能。"
+    }
+  },
+  "712": {
+    "f": {
+      "Remarks": "用作环氧树脂的稀释剂，有机化合物的稳定剂，以及合成醚、酯的中间体。"
+    }
+  },
+  "746": {
+    "f": {
+      "KeyFeatures": "用于涂料、电子灌封和湿式浸渍积层，提高柔韧性 ; 用于浇注缠绕成型的电器产品。"
+    }
+  },
+  "747": {
+    "f": {
+      "KeyFeatures": "用于地坪涂料、灌封和湿式浸渍积层，提高柔韧性"
+    }
+  },
+  "749": {
+    "f": {
+      "KeyFeatures": "食品级环氧涂料的稀释，用作环氧灌封料、浇注料、胶粘剂、绝缘 浸渍、地坪涂料等"
+    }
+  },
+  "754": {
+    "f": {
+      "KeyFeatures": "用作环氧灌封料、浇注料、胶粘剂、绝缘浸渍、地坪涂料等"
+    }
+  },
+  "755": {
+    "f": {
+      "KeyFeatures": "用作环氧灌封料、浇注料、胶粘剂、绝缘浸渍、地坪涂料等"
+    }
+  },
+  "756": {
+    "f": {
+      "KeyFeatures": "脂肪族和芳香族环氧树脂相容性好，有效改善涂料的性能，降低涂料成本 ; 适合于高固体份涂料、电子灌封材料等环氧体系。"
+    }
+  },
+  "810": {
+    "f": {
+      "Remarks": "用于涂料、油漆、染料等面漆和修补漆等产品。"
+    }
+  },
+  "819": {
+    "f": {
+      "Remarks": "用于复合材料、防压、胶粘剂、透明环氧体系LED 及电工浇注成型的环氧体系。"
+    }
+  },
+  "820": {
+    "f": {
+      "Remarks": "高固相涂层、高性能环氧胶浆、电气及电子粘合剂、灌封剂、光刻胶以及结构胶粘剂等领域"
+    }
+  },
+  "901": {
+    "f": {
+      "name": "HM901又称作E20 树脂（Epoxy Resin E20），是一种固态的双酚 A 型环氧树脂。它是环氧树脂家族中分子量较大、软化点较高的一个品种。液态树脂（如 E44、E51、双酚 F）不同，E20 在常温下为淡黄色至黄色固体，软化点较低的固体。",
+      "Content": "E20树脂主要用于对低 VOC 排放、厚涂和表面质量要求高等场合。"
+    }
+  },
+  "2000": {
+    "f": {
+      "name": "聚醚胺 HM2000",
+      "Content": "聚醚胺HM2000（Polyetheramine HM2000）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低粘度、低色度、低蒸汽压；改进柔韧性、提高剥离强度。",
+      "MolecularWeight": "约 2000",
+      "Appearance": "无色至淡黄色透明液体",
+      "ActiveHydrogenEquivalent": "约115 g/eq（每个分子含2个活泼氢）。",
+      "Viscosity": "约12 mPa·s（25°C）",
+      "MainApplicationFields": "聚醚胺HM2000 主要用于喷涂聚脲和RIM的关键组份、阴极电泳漆固化剂；环氧树脂固化剂、饰品胶 (软胶) 固化剂；聚醚胺类改性固化剂等。"
+    }
+  },
+  "2140": {
+    "f": {
+      "KeyFeatures": "分散性好、干燥快、附着力好"
+    }
+  },
+  "2150": {
+    "f": {
+      "KeyFeatures": "对PP、OPP附着力好",
+      "EKeyFeatures": "醇溶性好、与NC混溶性好",
+      "KKeyFeatures": "高光泽、金属附着力好",
+      "DKeyFeatures": "光泽高、硬度好，与NC相容性好",
+      "LKeyFeatures": "高硬度、耐磨性、耐溶剂"
+    }
+  },
+  "2152": {
+    "f": {
+      "KeyFeatures": "密着性佳、耐候性佳"
+    }
+  },
+  "2155": {
+    "f": {
+      "KeyFeatures": "耐酒精、高Tg，保光性好"
+    }
+  },
+  "5000": {
+    "f": {
+      "name": "聚醚胺 HM5000",
+      "Content": "聚醚胺HM5000（Polyetheramine HM5000）是一种主要由伯氨基封端的聚环氧丙烷化合物。其特点具有低色度、低蒸汽压。",
+      "MolecularWeight": "约 5000",
+      "Appearance": "无色至淡黄色透明液体",
+      "ActiveHydrogenEquivalent": "约115 g/eq（每个分子含2个活泼氢）",
+      "Viscosity": "约12 mPa·s（25°C）",
+      "MainApplicationFields": "聚醚胺HM5000 主要用于喷涂聚脲交联，环氧树脂固化剂、聚醚胺类改性固化剂、表面活性剂、腐蚀抑制剂，胺类管固化剂；鱼竿 高尔夫球杆。"
+    }
+  },
+  "6260": {
+    "f": {
+      "KeyFeatures": "硬度高、附着力强",
+      "EKeyFeatures": "硬度高、高光泽 粘度低",
+      "SKeyFeatures": "干燥快、高硬度、颜料润湿性好"
+    }
+  },
+  "6270": {
+    "f": {
+      "KeyFeatures": "高固含、高光泽、低粘度",
+      "EKeyFeatures": "硬度高，高固含，低粘度"
+    }
+  },
+  "6275": {
+    "f": {
+      "KeyFeatures": "低粘度、高丰满度、高光泽"
+    }
+  },
+  "6280": {
+    "f": {
+      "KeyFeatures": "高丰满度、颜料润湿性高"
+    }
+  },
+  "6701": {
+    "f": {
+      "Properties": "色浅、高光泽、前期操作时间长、后期固化快。",
+      "Application": "胺类促进剂、人造植物的雨露"
+    }
+  },
+  "8150": {
+    "f": {
+      "KeyFeatures": "CAB相容性好、耐候性强",
+      "MainApplications": "面漆、汽车漆",
+      "EKeyFeatures": "硬度高、与CAB相容性佳",
+      "EMainApplications": "双组份塑胶漆",
+      "SKeyFeatures": "颜料润湿分散性佳、相容性好",
+      "SMainApplications": "色桨用树脂、耐候性PU塑胶"
+    }
+  },
+  "8160": {
+    "f": {
+      "KeyFeatures": "高光泽、高丰满度、流平性好",
+      "MainApplications": "PU面漆、底漆",
+      "EKeyFeatures": "高光泽、高丰满度、耐化学好",
+      "EMainApplications": "船舶漆、工业漆",
+      "SKeyFeatures": "附着力、颜色润湿性佳",
+      "SMainApplications": "PU塑胶、金属漆、实色漆",
+      "KKeyFeatures": "硬度高、干燥快、相容性好",
+      "KMainApplications": "工业防腐漆、金属、塑胶、木器漆"
+    }
+  },
+  "8170": {
+    "f": {
+      "KeyFeatures": "高固含、丰满度好、流平性佳",
+      "MainApplications": "双组份PU塑胶漆",
+      "EKeyFeatures": "高固含、干燥快、耐化学好",
+      "SKeyFeatures": "丰满度高、润湿分散好",
+      "SMainApplications": "工业漆、集装箱漆"
+    }
+  },
+  "8180": {
+    "f": {
+      "KeyFeatures": "高光泽、丰满度、润湿分散佳",
+      "MainApplications": "双组份聚氨酯涂料",
+      "EKeyFeatures": "耐候性、耐黄变性好、相容性优"
+    }
+  },
+  "90175": {
+    "f": {
+      "name": "HM901-75 树脂（又称901X75）是将固态E20 环氧树脂用二甲苯稀释成75% 固含量的溶剂型双酚 A 型环氧树脂溶液，常温下为淡黄色透明液体，核心用于防腐涂料，兼顾施工便捷性与性能稳定性。"
+    }
+  }
+}

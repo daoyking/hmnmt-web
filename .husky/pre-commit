@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# 仅对本次改动的 .js/.vue 文件做 ESLint 自动修复 + Prettier 格式化
+# 零成本落地《代码审查标准与流程》的"分级审查 / 提交前自检"要求
+npx lint-staged
