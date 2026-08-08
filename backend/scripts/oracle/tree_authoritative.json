@@ -1,0 +1,505 @@
+{
+  "source": "useBaseData-DYUTwRch.js",
+  "extractedAt": "2026-08-08T06:27:36.591Z",
+  "menu": [
+    {
+      "path": "home",
+      "label": "首页",
+      "labelEn": "Home",
+      "labelKey": "menu.home",
+      "labelSource": "i18n"
+    },
+    {
+      "path": "aboutUs",
+      "label": "关于我们",
+      "labelEn": "About Us",
+      "labelKey": "menu.aboutUs",
+      "labelSource": "i18n"
+    },
+    {
+      "path": "corporateDevelopment",
+      "label": "企业发展",
+      "labelEn": "Corporate Development",
+      "labelKey": "menu.CorporateDevelopment",
+      "labelSource": "i18n"
+    },
+    {
+      "path": "productCenter",
+      "label": "产品中心",
+      "labelEn": "Product Center",
+      "labelKey": "menu.ProductCenter",
+      "labelSource": "i18n",
+      "children": [
+        {
+          "path": "functionalResin",
+          "label": "功能性树脂",
+          "labelEn": "Functional Resin",
+          "labelKey": "productCenter.functionalResin",
+          "labelSource": "i18n"
+        },
+        {
+          "path": "catalystsAndAdditives",
+          "label": "催化剂与助剂",
+          "labelEn": "Catalysts and Additives",
+          "labelKey": "productCenter.catalystsAndAdditives",
+          "labelSource": "i18n"
+        },
+        {
+          "path": "aminoAcids",
+          "label": "胺类产品",
+          "labelEn": "Amine Products",
+          "labelKey": "productCenter.aminoAcids",
+          "labelSource": "i18n"
+        },
+        {
+          "path": "epoxyDiluents",
+          "label": "环氧稀释剂",
+          "labelEn": "Epoxy Diluents",
+          "labelKey": "productCenter.epoxyDiluents",
+          "labelSource": "i18n"
+        },
+        {
+          "path": "crossLinkingAgents",
+          "label": "固化剂",
+          "labelEn": "Curing Agent",
+          "labelKey": "productCenter.crossLinkingAgents",
+          "labelSource": "i18n"
+        }
+      ]
+    },
+    {
+      "path": "sampleApplication",
+      "label": "申请样品",
+      "labelEn": "Sample Application",
+      "labelKey": "menu.Sampleapplication",
+      "labelSource": "i18n"
+    },
+    {
+      "path": "contactUs",
+      "label": "联系我们",
+      "labelEn": "Contact Us",
+      "labelKey": "menu.ContactUs",
+      "labelSource": "i18n"
+    }
+  ],
+  "trees": {
+    "functionalResin": [
+      {
+        "path": "epoxyResin",
+        "label": "环氧树脂",
+        "labelEn": "Epoxy Resin",
+        "labelKey": "functionalResin.epoxyResin",
+        "labelSource": "i18n",
+        "children": [
+          {
+            "path": "generalPurposeEpoxyResin",
+            "label": "通用型环氧树脂",
+            "labelEn": "General-Purpose Epoxy Resin",
+            "labelKey": "functionalResin.generalPurposeEpoxyResin",
+            "labelSource": "i18n",
+            "children": [
+              {
+                "path": "hm128",
+                "label": "HM128",
+                "labelEn": "HM128",
+                "labelSource": "literal"
+              },
+              {
+                "path": "hm127",
+                "label": "HM127",
+                "labelEn": "HM127",
+                "labelSource": "literal"
+              },
+              {
+                "path": "hm170",
+                "label": "HM170",
+                "labelEn": "HM170",
+                "labelSource": "literal"
+              },
+              {
+                "path": "hm126",
+                "label": "HM126 (E44)",
+                "labelEn": "HM126 (E44)",
+                "labelSource": "literal"
+              },
+              {
+                "path": "hm901",
+                "label": "HM901",
+                "labelEn": "HM901",
+                "labelSource": "literal"
+              },
+              {
+                "path": "hm90175",
+                "label": "HM901-75",
+                "labelEn": "HM901-75",
+                "labelSource": "literal"
+              }
+            ]
+          },
+          {
+            "path": "hmEpoxyResin",
+            "label": "多功能环氧树脂",
+            "labelEn": "HM Epoxy Resin",
+            "labelKey": "functionalResin.HMEpoxyResin",
+            "labelSource": "i18n",
+            "children": [
+              {
+                "path": "acrylicResin",
+                "label": "丙烯酸树脂",
+                "labelEn": "Acrylic Resin",
+                "labelKey": "functionalResin.AcrylicResin",
+                "labelSource": "i18n",
+                "children": [
+                  {
+                    "path": "solventborne",
+                    "label": "溶剂型丙烯酸树脂",
+                    "labelEn": "Solvent-borne Acrylic Resin",
+                    "labelKey": "functionalResin.Solventborne",
+                    "labelSource": "i18n"
+                  },
+                  {
+                    "path": "thermosetting",
+                    "label": "热固性丙烯酸树脂",
+                    "labelEn": "Thermosetting Acrylic Resin",
+                    "labelKey": "functionalResin.Thermosetting",
+                    "labelSource": "i18n"
+                  },
+                  {
+                    "path": "thermoplastic",
+                    "label": "热塑性丙烯酸树脂",
+                    "labelEn": "Thermoplastic Acrylic Resin",
+                    "labelKey": "functionalResin.Thermoplastic",
+                    "labelSource": "i18n"
+                  }
+                ]
+              },
+              {
+                "path": "waterborneResin",
+                "label": "水性树脂",
+                "labelEn": "Waterborne Resin",
+                "labelKey": "functionalResin.WaterborneResin",
+                "labelSource": "i18n",
+                "children": [
+                  {
+                    "path": "waterborneEpoxyResin",
+                    "label": "水性环氧树脂",
+                    "labelEn": "Waterborne Epoxy Resin",
+                    "labelKey": "functionalResin.WaterborneEpoxyResin",
+                    "labelSource": "i18n"
+                  },
+                  {
+                    "path": "waterborneAlkydResin",
+                    "label": "水性醇酸树脂",
+                    "labelEn": "Waterborne Alkyd Resin",
+                    "labelKey": "functionalResin.WaterborneAlkydResin",
+                    "labelSource": "i18n"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "path": "novolacEpoxyResin",
+            "label": "酚醛环氧树脂",
+            "labelEn": "Novolac Epoxy Resin",
+            "labelKey": "functionalResin.NovolacEpoxyResin",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "chloroetherResin",
+            "label": "氯醚树脂",
+            "labelEn": "Chloroether Resin",
+            "labelKey": "functionalResin.ChloroetherResin",
+            "labelSource": "i18n"
+          }
+        ]
+      }
+    ],
+    "catalystsAndAdditives": [
+      {
+        "path": "dmp30",
+        "label": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚）",
+        "labelEn": "DMP-30 (2,4,6-tris(dimethylaminomethyl)phenol)",
+        "labelKey": "catalystsAndAdditives.DMP30",
+        "labelSource": "i18n"
+      },
+      {
+        "path": "benzyldimethylamine",
+        "label": "苄基二甲胺（N,N-二甲基苄胺）",
+        "labelEn": "Benzyldimethylamine",
+        "labelKey": "catalystsAndAdditives.Benzyldimethylamine",
+        "labelSource": "i18n"
+      },
+      {
+        "path": "dodecylphenol",
+        "label": "十二烷基酚",
+        "labelEn": "Dodecylphenol",
+        "labelKey": "catalystsAndAdditives.Dodecylphenol",
+        "labelSource": "i18n"
+      }
+    ],
+    "aminoAcids": [
+      {
+        "path": "Polyetheramine",
+        "label": "聚醚胺",
+        "labelEn": "Polyetheramine ",
+        "labelKey": "aminoAcids.Polyetheramine",
+        "labelSource": "i18n",
+        "children": [
+          {
+            "path": "hm230",
+            "label": "聚醚胺 HM230",
+            "labelEn": "Polyetheramine HM230",
+            "labelKey": "aminoAcids.HM230",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "hm400",
+            "label": "聚醚胺 HM400",
+            "labelEn": "Polyetheramine HM400",
+            "labelKey": "aminoAcids.HM400",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "hm403",
+            "label": "聚醚胺 HM403",
+            "labelEn": "Polyetheramine HM403",
+            "labelKey": "aminoAcids.HM403",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "hm2000",
+            "label": "聚醚胺 HM2000",
+            "labelEn": "Polyetheramine HM2000",
+            "labelKey": "aminoAcids.HM2000",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "hm5000",
+            "label": "聚醚胺 HM5000",
+            "labelEn": "Polyetheramine HM5000",
+            "labelKey": "aminoAcids.HM5000",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "hm600",
+            "label": "聚醚胺 HM600",
+            "labelEn": "Polyetheramine HM600",
+            "labelKey": "aminoAcids.HM600",
+            "labelSource": "i18n"
+          }
+        ]
+      },
+      {
+        "path": "SpecialtyAmines",
+        "label": "特种胺",
+        "labelEn": "Specialty Amines",
+        "labelKey": "aminoAcids.SpecialtyAmines",
+        "labelSource": "i18n",
+        "children": [
+          {
+            "path": "hmda",
+            "label": "4,4'-二氨基二环己基甲烷(HMDA)",
+            "labelEn": "4,4'-Diaminodicyclohexylmethane(HMDA)",
+            "labelKey": "aminoAcids.HMDA",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "ipda",
+            "label": "异佛尔酮二胺(IPDA)",
+            "labelEn": "Isophorone Diamine (IPDA)",
+            "labelKey": "aminoAcids.IPDA",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "mxda",
+            "label": "间苯二甲胺(MXDA)",
+            "labelEn": "m-Xylylenediamine (MXDA)",
+            "labelKey": "aminoAcids.MXDA",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "hexamethylenediamine",
+            "label": "己二胺(1,6-己二胺)",
+            "labelEn": "Hexamethylenediamine (1,6-Hexamethylenediamine)",
+            "labelKey": "aminoAcids.Hexamethylenediamine",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "pentamethylenediamine",
+            "label": "戊二胺(1,5-戊二胺)",
+            "labelEn": "Pentamethylenediamine (1,5-Pentamethylenediamine)",
+            "labelKey": "aminoAcids.Pentamethylenediamine",
+            "labelSource": "i18n"
+          }
+        ]
+      }
+    ],
+    "epoxyDiluents": [
+      {
+        "path": "epoxyDiluents",
+        "label": "环氧稀释剂",
+        "labelEn": "Epoxy Diluents",
+        "labelKey": "productCenter.epoxyDiluents",
+        "labelSource": "i18n",
+        "children": [
+          {
+            "path": "benzylAlcohol",
+            "label": "苯甲醇",
+            "labelEn": "Benzyl Alcohol",
+            "labelKey": "epoxyDiluents.BenzylAlcohol",
+            "labelSource": "i18n",
+            "children": []
+          },
+          {
+            "path": "generalPurposeReactiveDiluent",
+            "label": "通用型活性稀释剂",
+            "labelEn": "General-Purpose Reactive Diluent",
+            "labelKey": "epoxyDiluents.GeneralPurposeReactiveDiluent",
+            "labelSource": "i18n",
+            "children": [
+              {
+                "path": "hm207",
+                "label": "HM-207 聚丙二醇二缩水甘油醚",
+                "labelEn": "HM-207 Polypropylene Glycol Diglycidyl Ether",
+                "labelKey": "epoxyDiluents.HM207",
+                "labelSource": "i18n"
+              },
+              {
+                "path": "hm215",
+                "label": "HM-215 聚乙二醇二缩水甘油醚",
+                "labelEn": "HM-215 Polyethylene Glycol Diglycidyl Ether",
+                "labelKey": "epoxyDiluents.HM215",
+                "labelSource": "i18n"
+              },
+              {
+                "path": "hm216",
+                "label": "HM-216 三乙二醇二缩水甘油醚",
+                "labelEn": "HM-216 Triethylene Glycol Diglycidyl Ether",
+                "labelKey": "epoxyDiluents.HM216",
+                "labelSource": "i18n"
+              },
+              {
+                "path": "hm669",
+                "label": "HM-669 乙二醇二缩水甘油醚",
+                "labelEn": "HM-669 Ethylene Glycol Diglycidyl Ether",
+                "labelKey": "epoxyDiluents.HM669",
+                "labelSource": "i18n"
+              },
+              {
+                "path": "hm692",
+                "label": "HM-692 苄基缩水甘油醚",
+                "labelEn": "HM-692 Benzyl Glycidyl Ether",
+                "labelKey": "epoxyDiluents.HM692",
+                "labelSource": "i18n"
+              },
+              {
+                "path": "hm622",
+                "label": "HM-622 1.4-丁二醇二缩水甘油醚",
+                "labelEn": "HM-622 1,4-Butanediol Diglycidyl Ether",
+                "labelKey": "epoxyDiluents.HM622",
+                "labelSource": "i18n"
+              },
+              {
+                "path": "hm632",
+                "label": "HM-632 1.6-己二醇二缩水甘油醚",
+                "labelEn": "HM-632 1,6-Hexanediol Diglycidyl Ether",
+                "labelKey": "epoxyDiluents.HM632",
+                "labelSource": "i18n"
+              },
+              {
+                "path": "hm678",
+                "label": "HM-678 新戊二醇二缩水甘油醚",
+                "labelEn": "HM-678 Neopentyl Glycol Diglycidyl Ether",
+                "labelKey": "epoxyDiluents.HM678",
+                "labelSource": "i18n"
+              },
+              {
+                "path": "hm691",
+                "label": "HM-691 邻甲苯基缩水甘油醚",
+                "labelEn": "HM-691 o-Cresyl Glycidyl Ether",
+                "labelKey": "epoxyDiluents.HM691",
+                "labelSource": "i18n"
+              },
+              {
+                "path": "hmAGE",
+                "label": "HM-AGE 碳十二十四烷基缩水甘油醚",
+                "labelEn": "HM-AGE C10–C14 Alkyl Glycidyl Ether",
+                "labelKey": "epoxyDiluents.HMAGE",
+                "labelSource": "i18n"
+              }
+            ]
+          },
+          {
+            "path": "specialReactiveDiluent",
+            "label": "特种活性稀释剂",
+            "labelEn": "Special Reactive Diluent",
+            "labelKey": "epoxyDiluents.SpecialReactiveDiluent",
+            "labelSource": "i18n",
+            "children": [
+              {
+                "path": "highPurity",
+                "label": "高纯度活性稀释剂",
+                "labelEn": "High-Purity Reactive Diluent",
+                "labelKey": "epoxyDiluents.HighPurityReactiveDiluent",
+                "labelSource": "i18n"
+              },
+              {
+                "path": "lowhalogen",
+                "label": "低卤素活性稀释剂",
+                "labelEn": "Low-halogen reactive diluent",
+                "labelKey": "epoxyDiluents.Lowhalogenreactivediluent",
+                "labelSource": "i18n"
+              }
+            ]
+          },
+          {
+            "path": "monodiandmulti",
+            "label": "单双以及多官能团特种稀释剂",
+            "labelEn": "Multi-functional special reactive diluents",
+            "labelKey": "epoxyDiluents.Monodiandmultifunctionalspecialreactivediluents",
+            "labelSource": "i18n",
+            "children": []
+          }
+        ]
+      }
+    ],
+    "crossLinkingAgents": [
+      {
+        "path": "curingAgent",
+        "label": "固化剂",
+        "labelEn": "Curing Agent",
+        "labelKey": "crossLinkingAgents.CuringAgent",
+        "labelSource": "i18n",
+        "children": [
+          {
+            "path": "polyetheramine",
+            "label": "聚醚胺固化剂",
+            "labelEn": "Polyetheramine curing agent",
+            "labelKey": "crossLinkingAgents.Polyetheraminecuringagent",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "phenalkamine",
+            "label": "酚醛胺固化剂",
+            "labelEn": "Phenalkamine Curing Agent",
+            "labelKey": "crossLinkingAgents.PhenalkamineCuringAgent",
+            "labelSource": "i18n"
+          },
+          {
+            "path": "cycloaliphaticAmine",
+            "label": "脂环胺固化剂",
+            "labelEn": "Cycloaliphatic Amine Curing Agent",
+            "labelKey": "crossLinkingAgents.CycloaliphaticAmineCuringAgent",
+            "labelSource": "i18n"
+          }
+        ]
+      }
+    ]
+  },
+  "stats": {
+    "nodeCount": 55,
+    "maxDepth": 4,
+    "uniquePaths": 55
+  }
+}

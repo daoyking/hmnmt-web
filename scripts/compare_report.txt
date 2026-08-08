@@ -1,0 +1,186 @@
+==================================================================================
+原站 hmnmt.com 产品中心  VS  本地复刻站 products_full.json  一致性对比报告
+==================================================================================
+
+--- 零、数据源概览 ----------------------------------------------------------------------
+原站入口 bundle     : /tmp/index_bundle.js（解码后 1,801,336 字符，中文 20,598 字）
+原站 chunk 目录     : /tmp/orig_all（146 个 js）
+原站 i18n 中文词条  : 5,059 条（key 1,774 个）
+本地产品数据        : /Users/jindy/WorkBuddy/湖北鸿萌新材料公司网站/backend/products_full.json
+本地产品数 / 规格数 : 120 款 / 674 条
+
+--- 一、原站产品清单（来自 bundle 路由表，权威目录） -------------------------------------------------
+原站「产品中心」共 7 个分类目录 / 59 个产品页：
+  ▸ aminoAcids (12)
+      hexamethylenediamine  hm2000  hm230  hm400  hm403  hm5000
+      hm600  hmda  index  ipda  mxda  pentamethylenediamine
+  ▸ catalystsAndAdditives (4)
+      benzyldimethylamine  dmp30  dodecylphenol  index
+  ▸ chemicalIntermediates (1)
+      index
+  ▸ chemicalReagents (1)
+      index
+  ▸ crossLinkingAgents (7)
+      aliphaticAmine  cycloaliphaticAmine  index  phenalkamine  polyetheramine  sealing
+      waterborne
+  ▸ epoxyDiluents (16)
+      benzylAlcohol  epoxyDiluents  highPurity  hm207  hm215  hm216
+      hm622  hm632  hm669  hm678  hm691  hm692
+      hmAGE  index  lowhalogen  monodiandmulti
+  ▸ functionalResin (18)
+      acrylicResin  chloroetherResin  epoxyResin  hm126  hm127  hm128
+      hm170  hm901  hm90175  hmEpoxyResin  index  novolacEpoxyResin
+      solventborne  thermoplastic  thermosetting  waterborneAlkydResin  waterborneEpoxyResin  waterborneResin
+
+原站规格表型号行（chunk 内 hmModel/type 字段）: 112 个
+  ▸ aliphaticAmine (8): HM201  HM202  HM621  HM635  HM661  HM810  HM819  HM820
+  ▸ chloroetherResin (5): HM15  HM25  HM35  HM45  HM60
+  ▸ cycloaliphaticAmine (10): HM6611  HM6613  HM6614  HM6615  HM6616  HM6617  HM6618  HM6619  HM6620  HM6701
+  ▸ highPurity (6): HM501  HM620  HM710  HM712  HM715  HM716
+  ▸ hmEpoxyResin (11): HM104  HM104E  HM104R  HM106  HM109  HM127E  HM128E  HM128R  HM128S  HM134  HM136
+  ▸ monodiandmulti (16): HM305  HM308  HM316  HM330  HM333  HM336  HM370  HM371  HM394  HM694  HM746  HM747  HM749  HM754  HM755  HM756
+  ▸ novolacEpoxyResin (2): HM44  HM51
+  ▸ phenalkamine (8): HM6501  HM6502  HM6503  HM6504  HM6505  HM6506  HM6507  HM6508
+  ▸ polyetheramine (1): HM6610
+  ▸ solventborne (12): HM8150  HM8150E  HM8150S  HM8160  HM8160E  HM8160K  HM8160S  HM8170  HM8170E  HM8170S  HM8180  HM8180E
+  ▸ thermoplastic (10): HM2140  HM2150  HM2150D  HM2150E  HM2150K  HM2150L  HM2150S  HM2152  HM2155  HM2155S
+  ▸ thermosetting (8): HM6255  HM6260  HM6260E  HM6260S  HM6270  HM6270E  HM6275  HM6280
+  ▸ waterborneAlkydResin (8): HMWA43  HMWA43E  HMWA72  HMWA74  HMWA75  HMWA75E  HMWA75S  HMWA77
+  ▸ waterborneEpoxyResin (7): HMWT100  HMWT40  HMWT52  HMWT54  HMWT56  HMWT64  HMWT75
+
+--- 二、产品集合对比 ---------------------------------------------------------------------
+● 交集：本地 120 款中有 120 款能在原站找到对应（覆盖率 100.0%）
+  匹配方式分布: 型号码精确匹配×89, 中文名文本命中×23, i18n key 匹配×8
+
+● 我们有、原站没有的产品: 0 款
+    （无 —— 本地 120 款在原站均可找到对应，无自造产品）
+
+● 原站规格表共 112 个型号行（权威产品目录）
+  ├─【本地已覆盖】79 个
+  ├─【命名差异】数字牌号相同、前缀不同（同一产品，非缺漏）: 4 个
+  │     原站 HM6615     ←→ 本地 CAHM6615       [cycloaliphaticAmine]
+  │     原站 HM6619     ←→ 本地 CAHM6619       [cycloaliphaticAmine]
+  │     原站 HM715      ←→ 本地 HMWA715        [highPurity]
+  │     原站 HM716      ←→ 本地 HMWA716        [highPurity]
+  └─【★确认缺漏】原站规格表有、本地完全没有: 29 个
+        [chloroetherResin] HM15  HM25  HM35  HM45  HM60
+        [cycloaliphaticAmine] HM6614  HM6618  HM6620
+        [hmEpoxyResin] HM104  HM104E  HM104R  HM106  HM109  HM127E  HM128E  HM128R  HM128S  HM134  HM136
+        [novolacEpoxyResin] HM44  HM51
+        [phenalkamine] HM6505
+        [thermoplastic] HM2150S  HM2155S
+        [thermosetting] HM6255
+        [waterborneAlkydResin] HMWA74  HMWA75
+        [waterborneEpoxyResin] HMWT100  HMWT64
+
+--- 三、抽样规格对比（5 款代表产品，逐 label 比对） -------------------------------------------------
+
+【HM128】
+  本地: HM128 / Bisphenol A Epoxy Resin E51 (HM128)  [功能性树脂]  规格 8 条
+  原站证据: chunk=hm128-CWTregQZ.js, 表格行字段0个, 数值24个, i18n专属词条2条
+     · generalPurposeEpoxyResin = General-Purpose Epoxy Resin
+     · HM128 = HM128 is also commonly referred to as E-128 or E-51 resin (the corresponding epo
+  → 一致 8 项 / 差异 0 项 / 未取证 0 项
+      ✓ 外观 = 无色粘稠液体   [原站 i18n 公共词条精确一致]
+      ✓ 色度(APHA) = 10-20   [原站 chunk 字面量精确一致]
+      ✓ 环氧当量(g/eq) = 184-190   [原站 chunk 字面量精确一致]
+      ✓ 粘度(Cp.s) = 12000-15000   [原站 chunk 字面量精确一致]
+      ✓ 总氯(ppm) = Max1000   [原站 chunk 字面量精确一致]
+      ✓ 无机氯(ppm) = Max5   [原站 chunk 字面量精确一致]
+      ✓ 可水解氯(ppm) = Max500   [原站 chunk 字面量精确一致]
+      ✓ 水份(%) = Max0.1   [原站 chunk 字面量精确一致]
+
+【DMP-30】
+  本地: DMP-30 / 2,4,6-Tris(dimethylaminomethyl)phenol  [催化剂与助剂]  规格 7 条
+  原站证据: chunk=dmp30-Cwyb_LOx.js, 表格行字段0个, 数值20个, i18n专属词条9条
+     · DMP30 = DMP-30 (2,4,6-tris(dimethylaminomethyl)phenol)
+     · DMP30Content = DMP-30 (2,4,6-tris(dimethylaminomethyl)phenol) is an important chemical additive
+     · DMP30ChemicalName = 2,4,6-Tris(dimethylaminomethyl)phenol
+     · DMP30BoilingPoint = Approx. 250 °C (decomposes)
+     · DMP30Viscosity = 160~260 mPa·s (at 25 °C)
+  → 一致 7 项 / 差异 0 项 / 未取证 0 项
+      ✓ 粘度 = 160~260（25°C）   [原站 i18n 产品专属词条精确一致]
+      ✓ 溶解性 = 易溶于有机溶剂（如乙醇、丙酮、苯），微溶于水。   [原站 i18n 产品专属词条精确一致]
+      ✓ 沸点 = 约250°C（分解）   [原站 i18n 产品专属词条精确一致]
+      ✓ 外观 = 无色至淡黄色透明液体。   [原站 i18n 公共词条精确一致]
+      ✓ 胺值(mg KOH/g) = 580~630   [原站数值命中: 580,630]
+      ✓ 水分(%) = ≤0.40   [原站数值命中: 0.4]
+      ✓ 毒性 = 对人体有刺激性，可能引起过敏或灼伤。   [原站 i18n 产品专属词条精确一致]
+
+【聚醚胺HM230】
+  本地: 聚醚胺HM230 / Polyetheramine HM230  [胺类产品]  规格 11 条
+  原站证据: chunk=hm230-BpShGPDQ.js, 表格行字段0个, 数值18个, i18n专属词条15条
+     · Polyetheramine = Polyetheramine 
+     · HM230 = Polyetheramine HM230
+     · HM230Content = Polyetheramine HM230 is a polypropylene oxide compound mainly terminated with pr
+     · HM230MolecularWeight = Approximately 230
+     · HM230Appearance = Colorless to pale yellow transparent liquid
+  → 一致 11 项 / 差异 0 项 / 未取证 0 项
+      ✓ 外观 = 无色至淡黄色透明液体   [原站 i18n 产品专属词条精确一致]
+      ✓ 粘度 = 约12 mPa·s（25°C）。   [原站 i18n 产品专属词条精确一致]
+      ✓ 溶解性 = 易溶于水、醇、酮等极性溶剂，与许多树脂相容性好。   [原站 i18n 产品专属词条精确一致]
+      ✓ 分子量 = 约 230   [原站 i18n 产品专属词条精确一致]
+      ✓ 活泼氢当量 = 约115 g/eq（每个分子含2个活泼氢）。   [原站 i18n 产品专属词条精确一致]
+      ✓ 官能度 = ≤50 max   [原站 chunk 字面量精确一致]
+      ✓ 总胺值 = 8.10-8.70   [原站 chunk 字面量精确一致]
+      ✓ 伯胺率(%) = ≥97.0   [原站数值命中: 97]
+      ✓ 色值 = ≤20   [原站 chunk 字面量精确一致]
+      ✓ 水分(%) = ≤0.20   [原站数值命中: 0.2]
+      ✓ 反应活性 = 伯氨基（-NH₂）活性高，可与环氧基、异氰酸酯基等发生反应。   [原站 i18n 产品专属词条精确一致]
+
+【己二胺(1,6-己二胺)】
+  本地: 己二胺(1,6-己二胺) / 1,6-Hexanediamine (Hexamethylenediamine)  [胺类产品]  规格 10 条
+  原站证据: chunk=hexamethylenediamine-CjPavu74.js, 表格行字段0个, 数值14个, i18n专属词条10条
+     · Hexamethylenediamine = Hexamethylenediamine (1,6-Hexamethylenediamine)
+     · HexamethylenediamineContent = Hexamethylenediamine (1,6-Hexamethylenediamine) is a linear aliphatic diamine wi
+     · HexamethylenediamineAppearance = White crystal or colorless liquid (at room temperature)
+     · HexamethylenediaminePhysicalProperties = Easily soluble in polar solvents such as water and ethanol, with ammonia odor
+     · HexamethylenediamineBasicity = Contains two amino groups (-NH₂), showing strong basicity and can react with aci
+  → 一致 9 项 / 差异 0 项 / 未取证 1 项
+      ✓ 外观 = 白色晶体或无色液体（常温）   [原站 i18n 产品专属词条精确一致]
+      ✓ 碱性 = 由于含有两个氨基（-NH₂），显较强碱性，可与酸反应生成盐。   [原站 i18n 产品专属词条精确一致]
+      ✓ 物理性质 = 易溶于水、乙醇等极性溶剂，有氨味。   [原站 i18n 产品专属词条精确一致]
+      ✓ 溶解性 = 易溶于水、乙醇等极性溶剂   [原站 i18n 公共词条精确一致]
+      ✓ 反应活性 = 能与二元酸（如己二酸）缩聚形成聚酰胺（尼龙66）   [原站 i18n 产品专属词条精确一致]
+      ✓ 安全性 = 对皮肤、眼睛有刺激性   [原站 i18n 产品专属词条精确一致]
+      ✓ 储存 = 避光、密封保存于阴凉处，远离火源   [原站 i18n 产品专属词条精确一致]
+      ✓ 操作 = 需佩戴手套、护目镜等防护装备   [原站 i18n 产品专属词条精确一致]
+      ✓ 毒性 = 对皮肤、眼睛有刺激性。   [原站 i18n 产品专属词条精确一致]
+      ? 气味 = 有氨味   [文本型，原站未取到对应片段]
+
+【HM501】
+  本地: HM501 / Butyl Glycidyl Ether (HM501)  [环氧稀释剂]  规格 4 条
+  原站证据: chunk=highPurity [表格行 HM501], 表格行字段5个, 数值5个, i18n专属词条3条
+     · 原站表格行: hmModel=HM501, color=MAX15, viscosity=MAX3, purity=Min99.6, totalChlorine=MAX200
+     · epoxyDiluents = Epoxy Diluents
+     · HM501Remarks = Used in insulation materials, electronic potting, electrical casting and other f
+     · HM501KeyFeatures = Used in fields such as insulation materials, impregnating materials, solvent-fre
+  → 一致 4 项 / 差异 0 项 / 未取证 0 项
+      ✓ 色号(APHA) = MAX15   [原站规格表同行字段精确一致]
+      ✓ 粘度(mPa.s/25℃) = MAX3   [原站规格表同行字段精确一致]
+      ✓ 纯度(%) = Min99.6   [原站规格表同行字段精确一致]
+      ✓ 总氯(ppm) = MAX200   [原站规格表同行字段精确一致]
+
+--- 四、总体一致性判断 --------------------------------------------------------------------
+1) 正向（我们 → 原站）：本地 120 款中 120 款在原站有对应，0 款无对应 → 无自造内容
+2) 反向（原站 → 我们）：原站规格表 112 个型号中，命名差异 4 个，★确认缺漏 29 个
+   → 【存在差异】本地缺少上述 29 款原站产品
+3) 抽样规格：共 40 项 → 一致 39 项（98%）/ 差异 0 项 / 未取证 1 项
+     - HM128            ✓8  ✗0  ?0   （一致率 100%）
+     - DMP-30           ✓7  ✗0  ?0   （一致率 100%）
+     - 聚醚胺HM230         ✓11  ✗0  ?0   （一致率 100%）
+     - 己二胺(1,6-己二胺)     ✓9  ✗0  ?1   （一致率 90%）
+     - HM501            ✓4  ✗0  ?0   （一致率 100%）
+
+【判定口径说明】
+  · 原站为 Vue SPA：规格「中文值」存于 i18n 扁平词典（含产品前缀 key，如 DMP30Viscosity），
+    规格「纯数字」硬编码于各产品 chunk，二者均不与 label 绑定。
+  · 因此采用五级取证（由强到弱）：规格表同行字段 > i18n 产品专属词条 >
+    i18n 公共词条 > chunk 字面量 > chunk 数值池。
+  · 「?未取证」表示原站该项证据未被本次策略捕获（可能在未下载的 chunk 或图片中），
+    属于「无法证实」而非「已证伪」，不计入不一致。「✗差异」才是需人工复核的疑似不一致。
+
+★ 总体判断：【内容一致，但存在覆盖缺口】
+   · 内容准确性：本地 120 款产品 100% 能在原站找到出处，无自造；抽样 40 项规格一致 39 项、差异 0 项 → 已录入内容与原站吻合。
+   · 覆盖完整性：原站规格表另有 29 个型号本地未收录 → 需补录。
+==================================================================================

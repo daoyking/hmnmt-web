@@ -288,6 +288,27 @@ app.delete('/api/messages/:id', authMiddleware, (req, res) => {
   res.json({ ok: true });
 });
 
+// ---------- 原站权威节点数据（系列规格表 / 父节点文案，由导入脚本灌入）----------
+/**
+ * 安全读取表：表不存在（未跑过 import_authoritative.mjs）时返回空数组，
+ * 避免整站聚合接口 500，前端据此自动回退到旧渲染路径。
+ * @param {string} table 表名
+ * @param {string} orderBy 排序表达式
+ * @returns {Array<object>} 行数组
+ */
+function listSafe(table, orderBy) {
+  try {
+    return list(table, orderBy);
+  } catch {
+    return [];
+  }
+}
+
+app.get('/api/series_tables', (req, res) =>
+  res.json(listSafe('series_tables', 'slug ASC, seq ASC')),
+);
+app.get('/api/node_contents', (req, res) => res.json(listSafe('node_contents', 'slug ASC')));
+
 // ---------- 整站聚合接口（供前台数据驱动渲染）----------
 app.get('/api/site/full', (req, res) => {
   res.json({
@@ -301,6 +322,8 @@ app.get('/api/site/full', (req, res) => {
     contact: getOne('contact'),
     footer: list('footer_links'),
     pages: list('pages'),
+    series_tables: listSafe('series_tables', 'slug ASC, seq ASC'),
+    node_contents: listSafe('node_contents', 'slug ASC'),
   });
 });
 

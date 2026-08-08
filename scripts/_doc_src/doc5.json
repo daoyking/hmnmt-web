@@ -1,0 +1,3807 @@
+{
+  "content": {
+    "blocks": [
+      {
+        "content": [
+          {
+            "id": "p:0:1",
+            "range": { "end": 15, "start": 0 },
+            "t": "固化剂Curing Agent",
+            "type": "text"
+          }
+        ],
+        "id": "p:0:16",
+        "idx": 0,
+        "para": { "is_blank": false },
+        "para_begin": 0,
+        "para_idx": 0,
+        "preview": "固化剂Curing Agent",
+        "range": { "end": 16, "start": 0 },
+        "text": "固化剂Curing Agent",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:16:1",
+            "range": { "end": 35, "start": 0 },
+            "t": "聚醚胺固化剂  Polyetheramine curing agent",
+            "type": "text"
+          }
+        ],
+        "id": "p:16:52",
+        "idx": 16,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "num_id": 2, "numbering_type": "decimal" }
+        },
+        "para_begin": 16,
+        "para_idx": 1,
+        "preview": "聚醚胺固化剂  Polyetheramine curing agent",
+        "range": { "end": 52, "start": 16 },
+        "text": "聚醚胺固化剂  Polyetheramine curing agent",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:52:1",
+            "range": { "end": 77, "start": 0 },
+            "t": "改性聚醚胺环氧固化剂无色无味，符合绿色环保要求，具有优异的耐黄变性和防腐性。产品粘度低、具有良好的流平性，固化以后附着力强，韧性足，耐水和耐化学性能优异。",
+            "type": "text"
+          }
+        ],
+        "id": "p:52:130",
+        "idx": 52,
+        "para": { "is_blank": false, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 52,
+        "para_idx": 2,
+        "preview": "改性聚醚胺环氧固化剂无色无味，符合绿色环保要求，具有优异的耐黄变性和防腐性。产品粘度低、具有良好的流平性，固化以后附着力强，韧性足，耐水和耐化学性能优异。",
+        "range": { "end": 130, "start": 52 },
+        "text": "改性聚醚胺环氧固化剂无色无味，符合绿色环保要求，具有优异的耐黄变性和防腐性。产品粘度低、具有良好的流平性，固化以后附着力强，韧性足，耐水和耐化学性能优异。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:130:1",
+            "range": { "end": 374, "start": 0 },
+            "t": "Modified Polyetheramine Epoxy Curing Agent is colorless and odorless, meeting green environmental protection requirements. It features excellent yellowing resistance and anti-corrosion properties. The product has low viscosity and good leveling performance. After curing, it exhibits strong adhesion, high toughness, and outstanding water resistance and chemical resistance.",
+            "type": "text"
+          }
+        ],
+        "id": "p:130:505",
+        "idx": 130,
+        "para": {
+          "indent": { "first_line_pt": 24.0 },
+          "is_blank": false,
+          "numbering": { "numbering_type": "decimal" }
+        },
+        "para_begin": 130,
+        "para_idx": 3,
+        "preview": "Modified Polyetheramine Epoxy Curing Agent is colorless and odorless, meeting green environmental protection requirements. It features excellent yellowing resistance and anti-corrosion properties. The product has low viscosity and good leveling performance. After curing, it exhibits strong adhesion, high toughness, and outstanding water resistance and chemical resistance.",
+        "range": { "end": 505, "start": 130 },
+        "text": "Modified Polyetheramine Epoxy Curing Agent is colorless and odorless, meeting green environmental protection requirements. It features excellent yellowing resistance and anti-corrosion properties. The product has low viscosity and good leveling performance. After curing, it exhibits strong adhesion, high toughness, and outstanding water resistance and chemical resistance.",
+        "type": "paragraph"
+      },
+      {
+        "id": "tbl:505:1852",
+        "idx": 505,
+        "table": {
+          "borders": {
+            "bottom": { "color": "auto", "sz_eighth_pt": 4 },
+            "inside_h": { "color": "auto", "sz_eighth_pt": 4 },
+            "inside_v": { "color": "auto", "sz_eighth_pt": 4 },
+            "left": { "color": "auto", "sz_eighth_pt": 4 },
+            "right": { "color": "auto", "sz_eighth_pt": 4 },
+            "top": { "color": "auto", "sz_eighth_pt": 4 }
+          },
+          "cell_margin": { "bottom": 0.0, "left": 108.0, "right": 108.0, "top": 0.0 },
+          "cells": [
+            {
+              "col": 1,
+              "height_pt": 16.15,
+              "height_rule": "atLeast",
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 1,
+              "text": "Type",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 2,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Color（G/H）",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 3,
+              "para": {
+                "alignment": "both",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 1,
+              "text": "Viscosity（CPS/25℃)",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 4,
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 1,
+              "text": "Amine Value (mgKOH/g)",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 5,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "A.H.E.W（AHEW）",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 6,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Ratio（EEW=190）",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 1,
+              "text": "Relative Density（25℃)",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 8,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Gel Time（100g/25℃)",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 9,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Application",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 2,
+              "text": "HM6610",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 2,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "   2",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 2,
+              "text": "100-200",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 2,
+              "text": "260-280",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "col": 5,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "   95",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "col": 6,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "  100:50",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "col": 7,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "  1.00",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "col": 8,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "40-50min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 9,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "Epoxy topcoat for flooring  Electronic potting adhesive",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "HM6611",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "   2",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "50-100",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "295-300",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "   87",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "  100:46",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "  0.95",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "75-80min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 9,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 3,
+              "text": "Self-leveling epoxy floor topcoat  Epoxy casting material",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "HM6613",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "   2",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "30-60",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "310-320",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "   76",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "  100:40",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "  0.95",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "85-90min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "Composite materials; Pipe winding; Tank winding; ",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "HM6614",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "   2",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "30-60",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "310-320",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "   76",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "  100:40",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "  0.95",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "85-90min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "Composite materials; Pipe winding; Tank winding",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "HM6615",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "   3",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "300-500",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "260-265",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "   95",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "  100:50",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "  1.03",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "30-35min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "Epoxy topcoat for flooring  Electronic potting adhesive ",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "HM6616",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "   3",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "250-400",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "270-280",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "  190",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "  100:100",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "  1.02",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "3-4h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "Jewelry adhesive  Flexible LED strip",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "HM6617",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "   1",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "50-150",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "320-330",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "   96",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "  100:50",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "  0.98",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "3-4h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "Jewelry adhesive; Electronic potting compound; (FRP) products",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "HM6618",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "   1",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "50-150",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "320-330",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "   96",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "  100:50",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "  0.98",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "7-8h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "Epoxy topcoat for flooring  Electronic potting adhesive",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "HM6619",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "   2",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "300-500",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "280-290",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "   96",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "  100:50",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "  1.00",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "60-70min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "Self-leveling epoxy floor topcoat  Epoxy casting material",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "HM6620",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "   1",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "5-15",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "450-470",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "   47",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "  100:25",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "  0.94",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "6-7h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "Composite materials; Pipe winding; Tank winding",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            }
+          ],
+          "col_count": 9,
+          "col_widths_pct": [5.5, 6.8, 10.2, 11.2, 9.0, 9.0, 10.9, 10.5, 26.9],
+          "row_count": 11,
+          "style": "Table Grid",
+          "width_pct": 100.0
+        },
+        "type": "table"
+      },
+      {
+        "content": [],
+        "id": "p:1852:1853",
+        "idx": 1852,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1852,
+        "para_idx": 4,
+        "preview": "",
+        "range": { "end": 1853, "start": 1852 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1853:1854",
+        "idx": 1853,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1853,
+        "para_idx": 5,
+        "preview": "",
+        "range": { "end": 1854, "start": 1853 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1854:1855",
+        "idx": 1854,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1854,
+        "para_idx": 6,
+        "preview": "",
+        "range": { "end": 1855, "start": 1854 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1855:1856",
+        "idx": 1855,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1855,
+        "para_idx": 7,
+        "preview": "",
+        "range": { "end": 1856, "start": 1855 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1856:1857",
+        "idx": 1856,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1856,
+        "para_idx": 8,
+        "preview": "",
+        "range": { "end": 1857, "start": 1856 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1857:1858",
+        "idx": 1857,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1857,
+        "para_idx": 9,
+        "preview": "",
+        "range": { "end": 1858, "start": 1857 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1858:1859",
+        "idx": 1858,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1858,
+        "para_idx": 10,
+        "preview": "",
+        "range": { "end": 1859, "start": 1858 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1859:1860",
+        "idx": 1859,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1859,
+        "para_idx": 11,
+        "preview": "",
+        "range": { "end": 1860, "start": 1859 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1860:1861",
+        "idx": 1860,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1860,
+        "para_idx": 12,
+        "preview": "",
+        "range": { "end": 1861, "start": 1860 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1861:1862",
+        "idx": 1861,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1861,
+        "para_idx": 13,
+        "preview": "",
+        "range": { "end": 1862, "start": 1861 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1862:1863",
+        "idx": 1862,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1862,
+        "para_idx": 14,
+        "preview": "",
+        "range": { "end": 1863, "start": 1862 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1863:1864",
+        "idx": 1863,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1863,
+        "para_idx": 15,
+        "preview": "",
+        "range": { "end": 1864, "start": 1863 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1864:1865",
+        "idx": 1864,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1864,
+        "para_idx": 16,
+        "preview": "",
+        "range": { "end": 1865, "start": 1864 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1865:1866",
+        "idx": 1865,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1865,
+        "para_idx": 17,
+        "preview": "",
+        "range": { "end": 1866, "start": 1865 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1866:1867",
+        "idx": 1866,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1866,
+        "para_idx": 18,
+        "preview": "",
+        "range": { "end": 1867, "start": 1866 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1867:1868",
+        "idx": 1867,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1867,
+        "para_idx": 19,
+        "preview": "",
+        "range": { "end": 1868, "start": 1867 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1868:1869",
+        "idx": 1868,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1868,
+        "para_idx": 20,
+        "preview": "",
+        "range": { "end": 1869, "start": 1868 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1869:1870",
+        "idx": 1869,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1869,
+        "para_idx": 21,
+        "preview": "",
+        "range": { "end": 1870, "start": 1869 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1870:1871",
+        "idx": 1870,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1870,
+        "para_idx": 22,
+        "preview": "",
+        "range": { "end": 1871, "start": 1870 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1871:1872",
+        "idx": 1871,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1871,
+        "para_idx": 23,
+        "preview": "",
+        "range": { "end": 1872, "start": 1871 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1872:1873",
+        "idx": 1872,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1872,
+        "para_idx": 24,
+        "preview": "",
+        "range": { "end": 1873, "start": 1872 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1873:1874",
+        "idx": 1873,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1873,
+        "para_idx": 25,
+        "preview": "",
+        "range": { "end": 1874, "start": 1873 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1874:1875",
+        "idx": 1874,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1874,
+        "para_idx": 26,
+        "preview": "",
+        "range": { "end": 1875, "start": 1874 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1875:1",
+            "range": { "end": 32, "start": 0 },
+            "t": "酚醛胺固化剂 Phenalkamine Curing Agent",
+            "type": "text"
+          }
+        ],
+        "id": "p:1875:1908",
+        "idx": 1875,
+        "para": {
+          "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+          "is_blank": false,
+          "numbering": { "level": 1, "num_id": 2, "numbering_type": "decimal" }
+        },
+        "para_begin": 1875,
+        "para_idx": 27,
+        "preview": "酚醛胺固化剂 Phenalkamine Curing Agent",
+        "range": { "end": 1908, "start": 1875 },
+        "text": "酚醛胺固化剂 Phenalkamine Curing Agent",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1908:1",
+            "range": { "end": 92, "start": 0 },
+            "t": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+            "type": "text"
+          }
+        ],
+        "id": "p:1908:2001",
+        "idx": 1908,
+        "para": { "is_blank": false, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 1908,
+        "para_idx": 28,
+        "preview": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+        "range": { "end": 2001, "start": 1908 },
+        "text": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2001:1",
+            "range": { "end": 392, "start": 0 },
+            "t": "Phenalkamine curing agent is a modified amine curing agent prepared from phenols, aldehydes and polyamines via Mannich condensation reaction. It is mainly used for curing epoxy resins, featuring fast curing, low-temperature curing, moisture curing, low toxicity, low volatility, chemical resistance and hydrophobicity. It is widely used in anti-corrosion coatings, adhesives and other fields.",
+            "type": "text"
+          }
+        ],
+        "id": "p:2001:2394",
+        "idx": 2001,
+        "para": {
+          "indent": { "first_line_pt": 24.0 },
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" }
+        },
+        "para_begin": 2001,
+        "para_idx": 29,
+        "preview": "Phenalkamine curing agent is a modified amine curing agent prepared from phenols, aldehydes and polyamines via Mannich condensation reaction. It is mainly used for curing epoxy resins, featuring fast curing, low-temperature curing, moisture curing, low toxicity, low volatility, chemical resistance and hydrophobicity. It is widely used in anti-corrosion coatings, adhesives and other fields.",
+        "range": { "end": 2394, "start": 2001 },
+        "text": "Phenalkamine curing agent is a modified amine curing agent prepared from phenols, aldehydes and polyamines via Mannich condensation reaction. It is mainly used for curing epoxy resins, featuring fast curing, low-temperature curing, moisture curing, low toxicity, low volatility, chemical resistance and hydrophobicity. It is widely used in anti-corrosion coatings, adhesives and other fields.",
+        "type": "paragraph"
+      },
+      {
+        "id": "tbl:2394:3442",
+        "idx": 2394,
+        "table": {
+          "borders": {
+            "bottom": { "color": "auto", "sz_eighth_pt": 4 },
+            "inside_h": { "color": "auto", "sz_eighth_pt": 4 },
+            "inside_v": { "color": "auto", "sz_eighth_pt": 4 },
+            "left": { "color": "auto", "sz_eighth_pt": 4 },
+            "right": { "color": "auto", "sz_eighth_pt": 4 },
+            "top": { "color": "auto", "sz_eighth_pt": 4 }
+          },
+          "cell_margin": { "bottom": 0.0, "left": 108.0, "right": 108.0, "top": 0.0 },
+          "cells": [
+            {
+              "col": 1,
+              "height_pt": 16.15,
+              "height_rule": "atLeast",
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 1,
+              "text": "Type",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 2,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Appearance",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 3,
+              "para": {
+                "alignment": "both",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 1,
+              "text": "Viscosity（CPS/25℃)",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 4,
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 1,
+              "text": "Amine Value (mgKOH/g)",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 5,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "A.H.E.W（AHEW）",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 6,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Ratio（EEW=190）",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 7,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Gel Time（100g/25℃)",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 8,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Application",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 2,
+              "text": "HM6501",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 2,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "Yellow transparent liquid",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 2,
+              "text": "3000-4000",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 2,
+              "text": "270-290",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "col": 5,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "   144",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "col": 6,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "  100:75",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "col": 7,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "30-50min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 8,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "Multiple epoxy anti-corrosion coatings",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "HM6502",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "Orange transparent liquid",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "20000-30000",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "300-320",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "   130",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "  100:65",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "70-80min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "col": 8,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 3,
+              "text": "Multiple epoxy anti-corrosion coatings",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "HM6503",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": " Red transparent liquid",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "10000-20000",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "220-300",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "   196",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "  100:100",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "20-40min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "Epoxy flooring, Adhesives",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "HM6504",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "  Dark brown liquid",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "1000-2000",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "282-320",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "   198",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "  100:100",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "20-40min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "Epoxy flooring, Adhesives",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "HM6505",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "  Dark brown liquid",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "8000-15000",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "250-320",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "   174",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "  100:100",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "30-40min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "Epoxy flooring, Adhesives",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "HM6506",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "  Black liquid",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "5000-1500",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "270-280",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "   196",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "  100:100",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 7,
+              "text": "15-25min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "Epoxy flooring, Electronic potting adhesive",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "HM6507",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "  Brown liquid",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "2000-4000",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "250-280",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "   195",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "  100:100",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 8,
+              "text": "15-25min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "Stone casting, Epoxy flooring",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "HM6508",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "  Orange-red liquid",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 5.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "10000-15000",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 10.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "180-230",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "   151",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "  100:80",
+              "text_property": { "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 9,
+              "text": "40-50min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "Multiple epoxy anti-corrosion coatings",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 5.0 }
+            }
+          ],
+          "col_count": 8,
+          "col_widths_pct": [6.2, 14.4, 10.8, 13.8, 10.0, 10.5, 12.3, 22.0],
+          "row_count": 9,
+          "style": "Table Grid",
+          "width_pct": 100.0
+        },
+        "type": "table"
+      },
+      {
+        "content": [],
+        "id": "p:3442:3443",
+        "idx": 3442,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3442,
+        "para_idx": 30,
+        "preview": "",
+        "range": { "end": 3443, "start": 3442 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3443:3444",
+        "idx": 3443,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3443,
+        "para_idx": 31,
+        "preview": "",
+        "range": { "end": 3444, "start": 3443 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3444:3445",
+        "idx": 3444,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3444,
+        "para_idx": 32,
+        "preview": "",
+        "range": { "end": 3445, "start": 3444 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3445:3446",
+        "idx": 3445,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3445,
+        "para_idx": 33,
+        "preview": "",
+        "range": { "end": 3446, "start": 3445 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3446:3447",
+        "idx": 3446,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3446,
+        "para_idx": 34,
+        "preview": "",
+        "range": { "end": 3447, "start": 3446 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3447:3448",
+        "idx": 3447,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3447,
+        "para_idx": 35,
+        "preview": "",
+        "range": { "end": 3448, "start": 3447 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3448:3449",
+        "idx": 3448,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3448,
+        "para_idx": 36,
+        "preview": "",
+        "range": { "end": 3449, "start": 3448 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3449:3450",
+        "idx": 3449,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3449,
+        "para_idx": 37,
+        "preview": "",
+        "range": { "end": 3450, "start": 3449 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3450:3451",
+        "idx": 3450,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3450,
+        "para_idx": 38,
+        "preview": "",
+        "range": { "end": 3451, "start": 3450 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3451:3452",
+        "idx": 3451,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3451,
+        "para_idx": 39,
+        "preview": "",
+        "range": { "end": 3452, "start": 3451 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3452:3453",
+        "idx": 3452,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3452,
+        "para_idx": 40,
+        "preview": "",
+        "range": { "end": 3453, "start": 3452 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3453:3454",
+        "idx": 3453,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3453,
+        "para_idx": 41,
+        "preview": "",
+        "range": { "end": 3454, "start": 3453 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3454:3455",
+        "idx": 3454,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3454,
+        "para_idx": 42,
+        "preview": "",
+        "range": { "end": 3455, "start": 3454 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3455:3456",
+        "idx": 3455,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3455,
+        "para_idx": 43,
+        "preview": "",
+        "range": { "end": 3456, "start": 3455 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3456:3457",
+        "idx": 3456,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3456,
+        "para_idx": 44,
+        "preview": "",
+        "range": { "end": 3457, "start": 3456 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3457:3458",
+        "idx": 3457,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3457,
+        "para_idx": 45,
+        "preview": "",
+        "range": { "end": 3458, "start": 3457 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3458:3459",
+        "idx": 3458,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3458,
+        "para_idx": 46,
+        "preview": "",
+        "range": { "end": 3459, "start": 3458 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3459:3460",
+        "idx": 3459,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3459,
+        "para_idx": 47,
+        "preview": "",
+        "range": { "end": 3460, "start": 3459 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3460:3461",
+        "idx": 3460,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3460,
+        "para_idx": 48,
+        "preview": "",
+        "range": { "end": 3461, "start": 3460 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3461:3462",
+        "idx": 3461,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3461,
+        "para_idx": 49,
+        "preview": "",
+        "range": { "end": 3462, "start": 3461 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3462:3463",
+        "idx": 3462,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3462,
+        "para_idx": 50,
+        "preview": "",
+        "range": { "end": 3463, "start": 3462 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3463:3464",
+        "idx": 3463,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3463,
+        "para_idx": 51,
+        "preview": "",
+        "range": { "end": 3464, "start": 3463 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3464:3465",
+        "idx": 3464,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 3464,
+        "para_idx": 52,
+        "preview": "",
+        "range": { "end": 3465, "start": 3464 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3465:1",
+            "range": { "end": 39, "start": 0 },
+            "t": "脂环胺固化剂Cycloaliphatic Amine Curing Agent",
+            "type": "text"
+          }
+        ],
+        "id": "p:3465:3505",
+        "idx": 3465,
+        "para": {
+          "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+          "is_blank": false,
+          "numbering": { "level": 1, "num_id": 2, "numbering_type": "decimal" }
+        },
+        "para_begin": 3465,
+        "para_idx": 53,
+        "preview": "脂环胺固化剂Cycloaliphatic Amine Curing Agent",
+        "range": { "end": 3505, "start": 3465 },
+        "text": "脂环胺固化剂Cycloaliphatic Amine Curing Agent",
+        "type": "paragraph"
+      },
+      {
+        "id": "tbl:3505:5019",
+        "idx": 3505,
+        "table": {
+          "borders": {
+            "bottom": { "color": "auto", "sz_eighth_pt": 4 },
+            "inside_h": { "color": "auto", "sz_eighth_pt": 4 },
+            "inside_v": { "color": "auto", "sz_eighth_pt": 4 },
+            "left": { "color": "auto", "sz_eighth_pt": 4 },
+            "right": { "color": "auto", "sz_eighth_pt": 4 },
+            "top": { "color": "auto", "sz_eighth_pt": 4 }
+          },
+          "cell_margin": { "bottom": 0.0, "left": 108.0, "right": 108.0, "top": 0.0 },
+          "cells": [
+            {
+              "col": 1,
+              "height_pt": 16.15,
+              "height_rule": "atLeast",
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 1,
+              "text": "Type",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 6.5 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 1,
+              "text": "Color（G/H）",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 3,
+              "para": {
+                "alignment": "both",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 1,
+              "text": "Viscosity（CPS/25℃)",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 4,
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 1,
+              "text": "Amine Value (mgKOH/g)",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 5,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "A.H.E.W（AHEW）",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 6,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Ratio（EEW=190）",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 7,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Gel Time（100g/25℃)",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 8,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Properties",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 9,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 1,
+              "text": "Application",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 2,
+              "text": "HM6701",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 2,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "   1",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 6.5 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 2,
+              "text": "50-150",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 13.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 2,
+              "text": "380",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "col": 5,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "   98",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "col": 6,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "  100:51",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 2,
+              "text": "25min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 8,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "色浅、高光泽、前期操作时间长、后期固化快。Light color, high gloss, long pot life at early stage and fast curing at later stage",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 9,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 2,
+              "text": "胺类促进剂、人造植物的雨露Amine accelerator, dewdrop for artificial plants",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "HM6611",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "  1",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "3000-5000",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 13.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "300",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "   185",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "  100:98",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "35min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 3,
+              "text": "气味小、色泽浅、韧性好、操作时间长Low odor, light color, good toughness, long pot life",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "col": 9,
+              "para": { "numbering": { "level": 1, "numbering_type": "decimal" } },
+              "row": 3,
+              "text": "室内装修填缝剂、陶瓷木材粘接。Indoor renovation sealant, bonding for ceramics and wood",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "HM6613",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "   2",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "30-60",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 13.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "310-320",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "   76",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "  100:40",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "85-90min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "85-90min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 4,
+              "text": "Composite materials; Pipe winding; Tank winding; ",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "HM6614",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "   2",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "30-60",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 13.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "310-320",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "   76",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "  100:40",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "85-90min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "85-90min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 5,
+              "text": "Composite materials; Pipe winding; Tank winding",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "HM6615",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "   3",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "300-500",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 13.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "260-265",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "   95",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "  100:50",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "30-35min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "30-35min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 6,
+              "text": "Epoxy topcoat for flooring  Electronic potting adhesive ",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "HM6616",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "   3",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "250-400",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 13.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "270-280",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "  190",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "  100:100",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "3-4h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "3-4h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 7,
+              "text": "Jewelry adhesive  Flexible LED strip",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "HM6617",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "   1",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "50-150",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 13.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "320-330",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "   96",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "  100:50",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "3-4h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "3-4h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 8,
+              "text": "Jewelry adhesive; Electronic potting compound; (FRP) products",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "HM6618",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "   1",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "50-150",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 13.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "320-330",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "   96",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "  100:50",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "7-8h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "7-8h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 9,
+              "text": "Epoxy topcoat for flooring  Electronic potting adhesive",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "HM6619",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "   2",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "300-500",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 13.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "280-290",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "   96",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "  100:50",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "60-70min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "60-70min",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 10,
+              "text": "Self-leveling epoxy floor topcoat  Epoxy casting material",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 1,
+              "para": {
+                "alignment": "left",
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "HM6620",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 2,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "   1",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 3,
+              "para": {
+                "indent": { "first_line_pt": 13.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "5-15",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 4,
+              "para": {
+                "indent": { "first_line_pt": 13.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "450-470",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 5,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "   47",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 6,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "  100:25",
+              "text_property": { "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 7,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "6-7h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 8,
+              "para": {
+                "indent": { "first_line_pt": 6.5, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "6-7h",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            },
+            {
+              "bg": "auto",
+              "col": 9,
+              "para": {
+                "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+                "numbering": { "level": 1, "numbering_type": "decimal" }
+              },
+              "row": 11,
+              "text": "Composite materials; Pipe winding; Tank winding",
+              "text_property": { "font_family": "Times New Roman", "font_size_pt": 6.5 }
+            }
+          ],
+          "col_count": 9,
+          "col_widths_pct": [7.1, 8.5, 11.7, 12.3, 11.3, 9.2, 9.8, 10.4, 19.7],
+          "row_count": 11,
+          "style": "Table Grid",
+          "width_pct": 100.0
+        },
+        "type": "table"
+      },
+      {
+        "content": [],
+        "id": "p:5019:5020",
+        "idx": 5019,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 5019,
+        "para_idx": 54,
+        "preview": "",
+        "range": { "end": 5020, "start": 5019 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5020:5021",
+        "idx": 5020,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 5020,
+        "para_idx": 55,
+        "preview": "",
+        "range": { "end": 5021, "start": 5020 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5021:5022",
+        "idx": 5021,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 5021,
+        "para_idx": 56,
+        "preview": "",
+        "range": { "end": 5022, "start": 5021 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5022:5023",
+        "idx": 5022,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 5022,
+        "para_idx": 57,
+        "preview": "",
+        "range": { "end": 5023, "start": 5022 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5023:5024",
+        "idx": 5023,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 5023,
+        "para_idx": 58,
+        "preview": "",
+        "range": { "end": 5024, "start": 5023 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5024:5025",
+        "idx": 5024,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 5024,
+        "para_idx": 59,
+        "preview": "",
+        "range": { "end": 5025, "start": 5024 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5025:5026",
+        "idx": 5025,
+        "para": { "is_blank": true, "numbering": { "level": 1, "numbering_type": "decimal" } },
+        "para_begin": 5025,
+        "para_idx": 60,
+        "preview": "",
+        "range": { "end": 5026, "start": 5025 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5026:1",
+            "range": { "end": 30, "start": 0 },
+            "t": "4.水性固化剂Waterborne Curing Agent",
+            "type": "text"
+          }
+        ],
+        "id": "p:5026:5057",
+        "idx": 5026,
+        "para": { "is_blank": false },
+        "para_begin": 5026,
+        "para_idx": 61,
+        "preview": "4.水性固化剂Waterborne Curing Agent",
+        "range": { "end": 5057, "start": 5026 },
+        "text": "4.水性固化剂Waterborne Curing Agent",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5057:1",
+            "range": { "end": 36, "start": 0 },
+            "t": "5.脂肪胺固化剂Aliphatic Amine Curing Agent",
+            "type": "text"
+          }
+        ],
+        "id": "p:5057:5094",
+        "idx": 5057,
+        "para": { "is_blank": false },
+        "para_begin": 5057,
+        "para_idx": 62,
+        "preview": "5.脂肪胺固化剂Aliphatic Amine Curing Agent",
+        "range": { "end": 5094, "start": 5057 },
+        "text": "5.脂肪胺固化剂Aliphatic Amine Curing Agent",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5094:1",
+            "range": { "end": 27, "start": 0 },
+            "t": "6.密封固化剂Sealing Curing Agent",
+            "type": "text"
+          }
+        ],
+        "id": "p:5094:5122",
+        "idx": 5094,
+        "para": { "is_blank": false },
+        "para_begin": 5094,
+        "para_idx": 63,
+        "preview": "6.密封固化剂Sealing Curing Agent",
+        "range": { "end": 5122, "start": 5094 },
+        "text": "6.密封固化剂Sealing Curing Agent",
+        "type": "paragraph"
+      }
+    ]
+  },
+  "file_id": "/Users/jindy/about-project/about-HongmengNewMaterialsTechnology/5.固化剂.docx",
+  "header_footer": { "footers": [], "headers": [] },
+  "page_breaks": [0, 5123],
+  "page_layout": {
+    "page_breaks": [0, 5123],
+    "page_breaks_source": "explicit_page_or_section_breaks_only",
+    "sections": [
+      {
+        "page_margin": {
+          "bottom_dxa": 1440.0,
+          "footer_dxa": 992.0,
+          "gutter_dxa": 0.0,
+          "header_dxa": 851.0,
+          "left_dxa": 1800.0,
+          "right_dxa": 1800.0,
+          "top_dxa": 1440.0
+        },
+        "page_size": { "h_dxa": 16838.0, "orient": 0, "w_dxa": 11906.0 },
+        "range": { "end": 5123, "start": 0 }
+      }
+    ]
+  },
+  "styles": {
+    "document_default": {
+      "text_property": {
+        "font_family": {
+          "ascii": "Times New Roman",
+          "east_asia": "宋体",
+          "h_ansi": "Times New Roman"
+        }
+      }
+    }
+  },
+  "substories": [],
+  "substories_included": false,
+  "version": 0
+}

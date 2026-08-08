@@ -1,0 +1,3855 @@
+{
+  "content": {
+    "blocks": [
+      {
+        "content": [
+          {
+            "id": "p:0:1",
+            "range": { "end": 161, "start": 0 },
+            "t": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚），2,4,6-TRIS(DIMETHYLAMINOMETHYL)PHENOL 是一种重要的化工助剂，其结构为苯酚环上的三个位置（2,4,6位）被二甲氨基甲基（—CH₂N(CH₃)₂）取代，兼具酚的活性和叔胺的碱性，可以替代K54，广泛应用于环氧树脂固化剂、催化剂和改性剂。",
+            "type": "text"
+          }
+        ],
+        "id": "p:0:162",
+        "idx": 0,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 0,
+        "para_idx": 0,
+        "preview": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚），2,4,6-TRIS(DIMETHYLAMINOMETHYL)PHENOL 是一种重要的化工助剂，其结构为苯酚环上的三个位置（2,4,6位）被二甲氨基甲基（—CH₂N(CH₃)₂）取代，兼具酚的活性和叔胺的碱性，可以替代K54，广泛应用于环氧树脂固化剂、催化剂和改性剂。",
+        "range": { "end": 162, "start": 0 },
+        "text": "DMP-30（2,4,6-三(二甲氨基甲基)苯酚），2,4,6-TRIS(DIMETHYLAMINOMETHYL)PHENOL 是一种重要的化工助剂，其结构为苯酚环上的三个位置（2,4,6位）被二甲氨基甲基（—CH₂N(CH₃)₂）取代，兼具酚的活性和叔胺的碱性，可以替代K54，广泛应用于环氧树脂固化剂、催化剂和改性剂。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:162:1",
+            "range": { "end": 381, "start": 0 },
+            "t": "DMP-30 (2,4,6-tris(dimethylaminomethyl)phenol) is an important chemical additive. Its structure features three dimethylaminomethyl groups (–CH₂N(CH₃)₂) substituted at the 2-, 4-, and 6-positions of the phenol ring. It combines the reactivity of phenols and the basicity of tertiary amines, can replace K54, and is widely used as an epoxy resin curing agent, catalyst, and modifier.",
+            "type": "text"
+          }
+        ],
+        "id": "p:162:544",
+        "idx": 162,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 162,
+        "para_idx": 1,
+        "preview": "DMP-30 (2,4,6-tris(dimethylaminomethyl)phenol) is an important chemical additive. Its structure features three dimethylaminomethyl groups (–CH₂N(CH₃)₂) substituted at the 2-, 4-, and 6-positions of the phenol ring. It combines the reactivity of phenols and the basicity of tertiary amines, can replace K54, and is widely used as an epoxy resin curing agent, catalyst, and modifier.",
+        "range": { "end": 544, "start": 162 },
+        "text": "DMP-30 (2,4,6-tris(dimethylaminomethyl)phenol) is an important chemical additive. Its structure features three dimethylaminomethyl groups (–CH₂N(CH₃)₂) substituted at the 2-, 4-, and 6-positions of the phenol ring. It combines the reactivity of phenols and the basicity of tertiary amines, can replace K54, and is widely used as an epoxy resin curing agent, catalyst, and modifier.",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:544:545",
+        "idx": 544,
+        "para": {
+          "is_blank": true,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 544,
+        "para_idx": 2,
+        "preview": "",
+        "range": { "end": 545, "start": 544 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:545:1", "range": { "end": 5, "start": 0 }, "t": "技术指标：", "type": "text" }
+        ],
+        "id": "p:545:551",
+        "idx": 545,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 545,
+        "para_idx": 3,
+        "preview": "技术指标：",
+        "range": { "end": 551, "start": 545 },
+        "text": "技术指标：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:551:1",
+            "range": { "end": 21, "start": 0 },
+            "t": "化学名：2,4,6-三(二甲氨基甲基)苯酚",
+            "type": "text"
+          }
+        ],
+        "id": "p:551:573",
+        "idx": 551,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 551,
+        "para_idx": 4,
+        "preview": "化学名：2,4,6-三(二甲氨基甲基)苯酚",
+        "range": { "end": 573, "start": 551 },
+        "text": "化学名：2,4,6-三(二甲氨基甲基)苯酚",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:573:1",
+            "range": { "end": 12, "start": 0 },
+            "t": "CAS号：90-72-2",
+            "type": "text"
+          }
+        ],
+        "id": "p:573:586",
+        "idx": 573,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 573,
+        "para_idx": 5,
+        "preview": "CAS号：90-72-2",
+        "range": { "end": 586, "start": 573 },
+        "text": "CAS号：90-72-2",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:586:1",
+            "range": { "end": 13, "start": 0 },
+            "t": "分子式：C₁₅H₂₇N₃O",
+            "type": "text"
+          }
+        ],
+        "id": "p:586:600",
+        "idx": 586,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 586,
+        "para_idx": 6,
+        "preview": "分子式：C₁₅H₂₇N₃O",
+        "range": { "end": 600, "start": 586 },
+        "text": "分子式：C₁₅H₂₇N₃O",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:600:1",
+            "range": { "end": 14, "start": 0 },
+            "t": "外观：无色至淡黄色透明液体。",
+            "type": "text"
+          }
+        ],
+        "id": "p:600:615",
+        "idx": 600,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 600,
+        "para_idx": 7,
+        "preview": "外观：无色至淡黄色透明液体。",
+        "range": { "end": 615, "start": 600 },
+        "text": "外观：无色至淡黄色透明液体。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:615:1",
+            "range": { "end": 13, "start": 0 },
+            "t": "沸点：约250°C（分解）",
+            "type": "text"
+          }
+        ],
+        "id": "p:615:629",
+        "idx": 615,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 615,
+        "para_idx": 8,
+        "preview": "沸点：约250°C（分解）",
+        "range": { "end": 629, "start": 615 },
+        "text": "沸点：约250°C（分解）",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:629:1",
+            "range": { "end": 17, "start": 0 },
+            "t": "粘度：160~260（25°C）。",
+            "type": "text"
+          }
+        ],
+        "id": "p:629:647",
+        "idx": 629,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 629,
+        "para_idx": 9,
+        "preview": "粘度：160~260（25°C）。",
+        "range": { "end": 647, "start": 629 },
+        "text": "粘度：160~260（25°C）。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:647:1", "range": { "end": 4, "start": 0 }, "t": "胺值: ", "type": "text" },
+          { "id": "p:647:2", "type": "unknown" },
+          { "id": "p:647:3", "range": { "end": 12, "start": 5 }, "t": "580~630", "type": "text" }
+        ],
+        "id": "p:647:660",
+        "idx": 647,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 647,
+        "para_idx": 10,
+        "preview": "胺值: 580~630",
+        "range": { "end": 660, "start": 647 },
+        "text": "胺值: 580~630",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:660:1", "range": { "end": 4, "start": 0 }, "t": "水分: ", "type": "text" },
+          { "id": "p:660:2", "type": "unknown" },
+          { "id": "p:660:3", "range": { "end": 11, "start": 5 }, "t": "≤0.40 ", "type": "text" }
+        ],
+        "id": "p:660:672",
+        "idx": 660,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 660,
+        "para_idx": 11,
+        "preview": "水分: ≤0.40 ",
+        "range": { "end": 672, "start": 660 },
+        "text": "水分: ≤0.40 ",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:672:1",
+            "range": { "end": 27, "start": 0 },
+            "t": "溶解性：易溶于有机溶剂（如乙醇、丙酮、苯），微溶于水。",
+            "type": "text"
+          }
+        ],
+        "id": "p:672:700",
+        "idx": 672,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 672,
+        "para_idx": 12,
+        "preview": "溶解性：易溶于有机溶剂（如乙醇、丙酮、苯），微溶于水。",
+        "range": { "end": 700, "start": 672 },
+        "text": "溶解性：易溶于有机溶剂（如乙醇、丙酮、苯），微溶于水。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:700:1", "range": { "end": 5, "start": 0 }, "t": "化学特性：", "type": "text" }
+        ],
+        "id": "p:700:706",
+        "idx": 700,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 700,
+        "para_idx": 13,
+        "preview": "化学特性：",
+        "range": { "end": 706, "start": 700 },
+        "text": "化学特性：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:706:1",
+            "range": { "end": 25, "start": 0 },
+            "t": "碱性：叔胺基团使其具有较强碱性，可参与酸中和反应。",
+            "type": "text"
+          }
+        ],
+        "id": "p:706:732",
+        "idx": 706,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 706,
+        "para_idx": 14,
+        "preview": "碱性：叔胺基团使其具有较强碱性，可参与酸中和反应。",
+        "range": { "end": 732, "start": 706 },
+        "text": "碱性：叔胺基团使其具有较强碱性，可参与酸中和反应。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:732:1",
+            "range": { "end": 34, "start": 0 },
+            "t": "催化活性：能加速环氧基团的开环聚合，尤其在常温或低温固化中效果显著。",
+            "type": "text"
+          }
+        ],
+        "id": "p:732:767",
+        "idx": 732,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 732,
+        "para_idx": 15,
+        "preview": "催化活性：能加速环氧基团的开环聚合，尤其在常温或低温固化中效果显著。",
+        "range": { "end": 767, "start": 732 },
+        "text": "催化活性：能加速环氧基团的开环聚合，尤其在常温或低温固化中效果显著。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:767:1",
+            "range": { "end": 21, "start": 0 },
+            "t": "热稳定性：高温下可能分解，需控制固化温度。",
+            "type": "text"
+          }
+        ],
+        "id": "p:767:789",
+        "idx": 767,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 767,
+        "para_idx": 16,
+        "preview": "热稳定性：高温下可能分解，需控制固化温度。",
+        "range": { "end": 789, "start": 767 },
+        "text": "热稳定性：高温下可能分解，需控制固化温度。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:789:1", "range": { "end": 4, "start": 0 }, "t": "反应性：", "type": "text" }
+        ],
+        "id": "p:789:794",
+        "idx": 789,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 789,
+        "para_idx": 17,
+        "preview": "反应性：",
+        "range": { "end": 794, "start": 789 },
+        "text": "反应性：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:794:1",
+            "range": { "end": 50, "start": 0 },
+            "t": "与环氧树脂反应，通过叔胺催化机制促进交联，形成三维网络结构，可与酸酐类固化剂协同使用，调节固化速度。",
+            "type": "text"
+          }
+        ],
+        "id": "p:794:845",
+        "idx": 794,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 794,
+        "para_idx": 18,
+        "preview": "与环氧树脂反应，通过叔胺催化机制促进交联，形成三维网络结构，可与酸酐类固化剂协同使用，调节固化速度。",
+        "range": { "end": 845, "start": 794 },
+        "text": "与环氧树脂反应，通过叔胺催化机制促进交联，形成三维网络结构，可与酸酐类固化剂协同使用，调节固化速度。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:845:1",
+            "range": { "end": 25, "start": 0 },
+            "t": "Technical Specifications：",
+            "type": "text"
+          }
+        ],
+        "id": "p:845:871",
+        "idx": 845,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 845,
+        "para_idx": 19,
+        "preview": "Technical Specifications：",
+        "range": { "end": 871, "start": 845 },
+        "text": "Technical Specifications：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:871:1",
+            "range": { "end": 52, "start": 0 },
+            "t": "Chemical Name: 2,4,6-Tris(dimethylaminomethyl)phenol",
+            "type": "text"
+          }
+        ],
+        "id": "p:871:924",
+        "idx": 871,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 871,
+        "para_idx": 20,
+        "preview": "Chemical Name: 2,4,6-Tris(dimethylaminomethyl)phenol",
+        "range": { "end": 924, "start": 871 },
+        "text": "Chemical Name: 2,4,6-Tris(dimethylaminomethyl)phenol",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:924:1",
+            "range": { "end": 16, "start": 0 },
+            "t": "CAS No.: 90-72-2",
+            "type": "text"
+          }
+        ],
+        "id": "p:924:941",
+        "idx": 924,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 924,
+        "para_idx": 21,
+        "preview": "CAS No.: 90-72-2",
+        "range": { "end": 941, "start": 924 },
+        "text": "CAS No.: 90-72-2",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:941:1",
+            "range": { "end": 28, "start": 0 },
+            "t": "Molecular Formula: C₁₅H₂₇N₃O",
+            "type": "text"
+          }
+        ],
+        "id": "p:941:970",
+        "idx": 941,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 941,
+        "para_idx": 22,
+        "preview": "Molecular Formula: C₁₅H₂₇N₃O",
+        "range": { "end": 970, "start": 941 },
+        "text": "Molecular Formula: C₁₅H₂₇N₃O",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:970:1",
+            "range": { "end": 55, "start": 0 },
+            "t": "Appearance: Colorless to pale yellow transparent liquid",
+            "type": "text"
+          }
+        ],
+        "id": "p:970:1026",
+        "idx": 970,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 970,
+        "para_idx": 23,
+        "preview": "Appearance: Colorless to pale yellow transparent liquid",
+        "range": { "end": 1026, "start": 970 },
+        "text": "Appearance: Colorless to pale yellow transparent liquid",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1026:1",
+            "range": { "end": 42, "start": 0 },
+            "t": "Boiling Point: Approx. 250 °C (decomposes)",
+            "type": "text"
+          }
+        ],
+        "id": "p:1026:1069",
+        "idx": 1026,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1026,
+        "para_idx": 24,
+        "preview": "Boiling Point: Approx. 250 °C (decomposes)",
+        "range": { "end": 1069, "start": 1026 },
+        "text": "Boiling Point: Approx. 250 °C (decomposes)",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1069:1",
+            "range": { "end": 35, "start": 0 },
+            "t": "Viscosity: 160~260 mPa·s (at 25 °C)",
+            "type": "text"
+          }
+        ],
+        "id": "p:1069:1105",
+        "idx": 1069,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1069,
+        "para_idx": 25,
+        "preview": "Viscosity: 160~260 mPa·s (at 25 °C)",
+        "range": { "end": 1105, "start": 1069 },
+        "text": "Viscosity: 160~260 mPa·s (at 25 °C)",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1105:1",
+            "range": { "end": 29, "start": 0 },
+            "t": "Amine Value: 580~630 mg KOH/g",
+            "type": "text"
+          }
+        ],
+        "id": "p:1105:1135",
+        "idx": 1105,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1105,
+        "para_idx": 26,
+        "preview": "Amine Value: 580~630 mg KOH/g",
+        "range": { "end": 1135, "start": 1105 },
+        "text": "Amine Value: 580~630 mg KOH/g",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1135:1",
+            "range": { "end": 25, "start": 0 },
+            "t": "Moisture Content: ≤0.40 %",
+            "type": "text"
+          }
+        ],
+        "id": "p:1135:1161",
+        "idx": 1135,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1135,
+        "para_idx": 27,
+        "preview": "Moisture Content: ≤0.40 %",
+        "range": { "end": 1161, "start": 1135 },
+        "text": "Moisture Content: ≤0.40 %",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1161:1",
+            "range": { "end": 100, "start": 0 },
+            "t": "Solubility: Soluble in organic solvents (e.g., ethanol, acetone, benzene); slightly soluble in water",
+            "type": "text"
+          }
+        ],
+        "id": "p:1161:1262",
+        "idx": 1161,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1161,
+        "para_idx": 28,
+        "preview": "Solubility: Soluble in organic solvents (e.g., ethanol, acetone, benzene); slightly soluble in water",
+        "range": { "end": 1262, "start": 1161 },
+        "text": "Solubility: Soluble in organic solvents (e.g., ethanol, acetone, benzene); slightly soluble in water",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1262:1",
+            "range": { "end": 19, "start": 0 },
+            "t": "Chemical Properties",
+            "type": "text"
+          }
+        ],
+        "id": "p:1262:1282",
+        "idx": 1262,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1262,
+        "para_idx": 29,
+        "preview": "Chemical Properties",
+        "range": { "end": 1282, "start": 1262 },
+        "text": "Chemical Properties",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1282:1",
+            "range": { "end": 121, "start": 0 },
+            "t": "Alkalinity: The tertiary amine groups provide strong alkalinity, enabling participation in acid neutralization reactions.",
+            "type": "text"
+          }
+        ],
+        "id": "p:1282:1404",
+        "idx": 1282,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1282,
+        "para_idx": 30,
+        "preview": "Alkalinity: The tertiary amine groups provide strong alkalinity, enabling participation in acid neutralization reactions.",
+        "range": { "end": 1404, "start": 1282 },
+        "text": "Alkalinity: The tertiary amine groups provide strong alkalinity, enabling participation in acid neutralization reactions.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1404:1",
+            "range": { "end": 136, "start": 0 },
+            "t": "Catalytic Activity: Accelerates the ring-opening polymerization of epoxy groups, especially effective at room or low temperature curing.",
+            "type": "text"
+          }
+        ],
+        "id": "p:1404:1541",
+        "idx": 1404,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1404,
+        "para_idx": 31,
+        "preview": "Catalytic Activity: Accelerates the ring-opening polymerization of epoxy groups, especially effective at room or low temperature curing.",
+        "range": { "end": 1541, "start": 1404 },
+        "text": "Catalytic Activity: Accelerates the ring-opening polymerization of epoxy groups, especially effective at room or low temperature curing.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1541:1",
+            "range": { "end": 94, "start": 0 },
+            "t": "Thermal Stability: May decompose at high temperatures; curing temperature control is required.",
+            "type": "text"
+          }
+        ],
+        "id": "p:1541:1636",
+        "idx": 1541,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1541,
+        "para_idx": 32,
+        "preview": "Thermal Stability: May decompose at high temperatures; curing temperature control is required.",
+        "range": { "end": 1636, "start": 1541 },
+        "text": "Thermal Stability: May decompose at high temperatures; curing temperature control is required.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1636:1",
+            "range": { "end": 10, "start": 0 },
+            "t": "Reactivity",
+            "type": "text"
+          }
+        ],
+        "id": "p:1636:1647",
+        "idx": 1636,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1636,
+        "para_idx": 33,
+        "preview": "Reactivity",
+        "range": { "end": 1647, "start": 1636 },
+        "text": "Reactivity",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1647:1",
+            "range": { "end": 138, "start": 0 },
+            "t": "Reacts with epoxy resins and promotes crosslinking via a tertiary amine catalytic mechanism to form a three-dimensional network structure.",
+            "type": "text"
+          }
+        ],
+        "id": "p:1647:1786",
+        "idx": 1647,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1647,
+        "para_idx": 34,
+        "preview": "Reacts with epoxy resins and promotes crosslinking via a tertiary amine catalytic mechanism to form a three-dimensional network structure.",
+        "range": { "end": 1786, "start": 1647 },
+        "text": "Reacts with epoxy resins and promotes crosslinking via a tertiary amine catalytic mechanism to form a three-dimensional network structure.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1786:1",
+            "range": { "end": 86, "start": 0 },
+            "t": "It can be used synergistically with anhydride curing agents to adjust the curing rate.",
+            "type": "text"
+          }
+        ],
+        "id": "p:1786:1873",
+        "idx": 1786,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 1786,
+        "para_idx": 35,
+        "preview": "It can be used synergistically with anhydride curing agents to adjust the curing rate.",
+        "range": { "end": 1873, "start": 1786 },
+        "text": "It can be used synergistically with anhydride curing agents to adjust the curing rate.",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:1873:1874",
+        "idx": 1873,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 1873,
+        "para_idx": 36,
+        "preview": "",
+        "range": { "end": 1874, "start": 1873 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1874:1",
+            "range": { "end": 7, "start": 0 },
+            "t": "主要应用领域：",
+            "type": "text"
+          }
+        ],
+        "id": "p:1874:1882",
+        "idx": 1874,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 1874,
+        "para_idx": 37,
+        "preview": "主要应用领域：",
+        "range": { "end": 1882, "start": 1874 },
+        "text": "主要应用领域：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1882:1",
+            "range": { "end": 7, "start": 0 },
+            "t": "1.环氧固化剂",
+            "type": "text"
+          }
+        ],
+        "id": "p:1882:1890",
+        "idx": 1882,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 1882,
+        "para_idx": 38,
+        "preview": "1.环氧固化剂",
+        "range": { "end": 1890, "start": 1882 },
+        "text": "1.环氧固化剂",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1890:1",
+            "range": { "end": 34, "start": 0 },
+            "t": "常温固化剂：广泛用于涂料、胶粘剂和复合材料，如建筑胶、电子封装材料。",
+            "type": "text"
+          }
+        ],
+        "id": "p:1890:1925",
+        "idx": 1890,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 1890,
+        "para_idx": 39,
+        "preview": "常温固化剂：广泛用于涂料、胶粘剂和复合材料，如建筑胶、电子封装材料。",
+        "range": { "end": 1925, "start": 1890 },
+        "text": "常温固化剂：广泛用于涂料、胶粘剂和复合材料，如建筑胶、电子封装材料。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1925:1",
+            "range": { "end": 26, "start": 0 },
+            "t": "改性固化剂：提高固化物的柔韧性和耐化学性，减少脆性。",
+            "type": "text"
+          }
+        ],
+        "id": "p:1925:1952",
+        "idx": 1925,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 1925,
+        "para_idx": 40,
+        "preview": "改性固化剂：提高固化物的柔韧性和耐化学性，减少脆性。",
+        "range": { "end": 1952, "start": 1925 },
+        "text": "改性固化剂：提高固化物的柔韧性和耐化学性，减少脆性。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:1952:1", "range": { "end": 5, "start": 0 }, "t": "2.催化剂", "type": "text" }
+        ],
+        "id": "p:1952:1958",
+        "idx": 1952,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 1952,
+        "para_idx": 41,
+        "preview": "2.催化剂",
+        "range": { "end": 1958, "start": 1952 },
+        "text": "2.催化剂",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1958:1",
+            "range": { "end": 32, "start": 0 },
+            "t": "用于聚氨酯、酚醛树脂等合成中的酸碱催化剂，加速聚酯树脂固化过程。",
+            "type": "text"
+          }
+        ],
+        "id": "p:1958:1991",
+        "idx": 1958,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 1958,
+        "para_idx": 42,
+        "preview": "用于聚氨酯、酚醛树脂等合成中的酸碱催化剂，加速聚酯树脂固化过程。",
+        "range": { "end": 1991, "start": 1958 },
+        "text": "用于聚氨酯、酚醛树脂等合成中的酸碱催化剂，加速聚酯树脂固化过程。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:1991:1",
+            "range": { "end": 25, "start": 0 },
+            "t": "3.防腐涂料：作为添加剂增强涂层附着力及耐腐蚀性。",
+            "type": "text"
+          }
+        ],
+        "id": "p:1991:2017",
+        "idx": 1991,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 1991,
+        "para_idx": 43,
+        "preview": "3.防腐涂料：作为添加剂增强涂层附着力及耐腐蚀性。",
+        "range": { "end": 2017, "start": 1991 },
+        "text": "3.防腐涂料：作为添加剂增强涂层附着力及耐腐蚀性。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2017:1",
+            "range": { "end": 21, "start": 0 },
+            "t": "4.电子行业：用于绝缘材料、电路板封装等。",
+            "type": "text"
+          }
+        ],
+        "id": "p:2017:2039",
+        "idx": 2017,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 2017,
+        "para_idx": 44,
+        "preview": "4.电子行业：用于绝缘材料、电路板封装等。",
+        "range": { "end": 2039, "start": 2017 },
+        "text": "4.电子行业：用于绝缘材料、电路板封装等。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2039:1",
+            "range": { "end": 15, "start": 0 },
+            "t": "5.橡胶工业：作为硫化促进剂。",
+            "type": "text"
+          }
+        ],
+        "id": "p:2039:2055",
+        "idx": 2039,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 2039,
+        "para_idx": 45,
+        "preview": "5.橡胶工业：作为硫化促进剂。",
+        "range": { "end": 2055, "start": 2039 },
+        "text": "5.橡胶工业：作为硫化促进剂。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2055:1",
+            "range": { "end": 18, "start": 0 },
+            "t": "Main Applications：",
+            "type": "text"
+          }
+        ],
+        "id": "p:2055:2074",
+        "idx": 2055,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2055,
+        "para_idx": 46,
+        "preview": "Main Applications：",
+        "range": { "end": 2074, "start": 2055 },
+        "text": "Main Applications：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2074:1",
+            "range": { "end": 24, "start": 0 },
+            "t": "Epoxy Resin Curing Agent",
+            "type": "text"
+          }
+        ],
+        "id": "p:2074:2099",
+        "idx": 2074,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "num_id": 9, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2074,
+        "para_idx": 47,
+        "preview": "Epoxy Resin Curing Agent",
+        "range": { "end": 2099, "start": 2074 },
+        "text": "Epoxy Resin Curing Agent",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2099:1",
+            "range": { "end": 161, "start": 0 },
+            "t": "Room-temperature curing agent: Widely used in coatings, adhesives and composite materials, such as construction adhesives and electronic encapsulation materials.",
+            "type": "text"
+          }
+        ],
+        "id": "p:2099:2261",
+        "idx": 2099,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2099,
+        "para_idx": 48,
+        "preview": "Room-temperature curing agent: Widely used in coatings, adhesives and composite materials, such as construction adhesives and electronic encapsulation materials.",
+        "range": { "end": 2261, "start": 2099 },
+        "text": "Room-temperature curing agent: Widely used in coatings, adhesives and composite materials, such as construction adhesives and electronic encapsulation materials.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2261:1",
+            "range": { "end": 111, "start": 0 },
+            "t": "Modified curing agent: Improves flexibility and chemical resistance of cured products, and reduces brittleness.",
+            "type": "text"
+          }
+        ],
+        "id": "p:2261:2373",
+        "idx": 2261,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2261,
+        "para_idx": 49,
+        "preview": "Modified curing agent: Improves flexibility and chemical resistance of cured products, and reduces brittleness.",
+        "range": { "end": 2373, "start": 2261 },
+        "text": "Modified curing agent: Improves flexibility and chemical resistance of cured products, and reduces brittleness.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:2373:1", "range": { "end": 8, "start": 0 }, "t": "Catalyst", "type": "text" }
+        ],
+        "id": "p:2373:2382",
+        "idx": 2373,
+        "para": {
+          "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+          "is_blank": false,
+          "numbering": { "level": 1, "num_id": 9, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2373,
+        "para_idx": 50,
+        "preview": "Catalyst",
+        "range": { "end": 2382, "start": 2373 },
+        "text": "Catalyst",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2382:1",
+            "range": { "end": 151, "start": 0 },
+            "t": "Used as an acid-base catalyst in the synthesis of polyurethane, phenolic resin and other polymers, accelerating the curing process of polyester resins.",
+            "type": "text"
+          }
+        ],
+        "id": "p:2382:2534",
+        "idx": 2382,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2382,
+        "para_idx": 51,
+        "preview": "Used as an acid-base catalyst in the synthesis of polyurethane, phenolic resin and other polymers, accelerating the curing process of polyester resins.",
+        "range": { "end": 2534, "start": 2382 },
+        "text": "Used as an acid-base catalyst in the synthesis of polyurethane, phenolic resin and other polymers, accelerating the curing process of polyester resins.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2534:1",
+            "range": { "end": 23, "start": 0 },
+            "t": "Anti-corrosion Coatings",
+            "type": "text"
+          }
+        ],
+        "id": "p:2534:2558",
+        "idx": 2534,
+        "para": {
+          "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+          "is_blank": false,
+          "numbering": { "level": 1, "num_id": 9, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2534,
+        "para_idx": 52,
+        "preview": "Anti-corrosion Coatings",
+        "range": { "end": 2558, "start": 2534 },
+        "text": "Anti-corrosion Coatings",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2558:1",
+            "range": { "end": 77, "start": 0 },
+            "t": "Used as an additive to enhance adhesion and corrosion resistance of coatings.",
+            "type": "text"
+          }
+        ],
+        "id": "p:2558:2636",
+        "idx": 2558,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2558,
+        "para_idx": 53,
+        "preview": "Used as an additive to enhance adhesion and corrosion resistance of coatings.",
+        "range": { "end": 2636, "start": 2558 },
+        "text": "Used as an additive to enhance adhesion and corrosion resistance of coatings.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2636:1",
+            "range": { "end": 20, "start": 0 },
+            "t": "Electronics Industry",
+            "type": "text"
+          }
+        ],
+        "id": "p:2636:2657",
+        "idx": 2636,
+        "para": {
+          "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+          "is_blank": false,
+          "numbering": { "level": 1, "num_id": 9, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2636,
+        "para_idx": 54,
+        "preview": "Electronics Industry",
+        "range": { "end": 2657, "start": 2636 },
+        "text": "Electronics Industry",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2657:1",
+            "range": { "end": 63, "start": 0 },
+            "t": "Used in insulating materials, circuit board encapsulation, etc.",
+            "type": "text"
+          }
+        ],
+        "id": "p:2657:2721",
+        "idx": 2657,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2657,
+        "para_idx": 55,
+        "preview": "Used in insulating materials, circuit board encapsulation, etc.",
+        "range": { "end": 2721, "start": 2657 },
+        "text": "Used in insulating materials, circuit board encapsulation, etc.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2721:1",
+            "range": { "end": 15, "start": 0 },
+            "t": "Rubber Industry",
+            "type": "text"
+          }
+        ],
+        "id": "p:2721:2737",
+        "idx": 2721,
+        "para": {
+          "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+          "is_blank": false,
+          "numbering": { "level": 1, "num_id": 9, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2721,
+        "para_idx": 56,
+        "preview": "Rubber Industry",
+        "range": { "end": 2737, "start": 2721 },
+        "text": "Rubber Industry",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2737:1",
+            "range": { "end": 36, "start": 0 },
+            "t": "Used as a vulcanization accelerator.",
+            "type": "text"
+          }
+        ],
+        "id": "p:2737:2774",
+        "idx": 2737,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2737,
+        "para_idx": 57,
+        "preview": "Used as a vulcanization accelerator.",
+        "range": { "end": 2774, "start": 2737 },
+        "text": "Used as a vulcanization accelerator.",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:2774:2775",
+        "idx": 2774,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 2774,
+        "para_idx": 58,
+        "preview": "",
+        "range": { "end": 2775, "start": 2774 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2775:1",
+            "range": { "end": 6, "start": 0 },
+            "t": "安全与操作：",
+            "type": "text"
+          }
+        ],
+        "id": "p:2775:2782",
+        "idx": 2775,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 2775,
+        "para_idx": 59,
+        "preview": "安全与操作：",
+        "range": { "end": 2782, "start": 2775 },
+        "text": "安全与操作：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2782:1",
+            "range": { "end": 21, "start": 0 },
+            "t": "毒性：对人体有刺激性，可能引起过敏或灼伤。",
+            "type": "text"
+          }
+        ],
+        "id": "p:2782:2804",
+        "idx": 2782,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 2782,
+        "para_idx": 60,
+        "preview": "毒性：对人体有刺激性，可能引起过敏或灼伤。",
+        "range": { "end": 2804, "start": 2782 },
+        "text": "毒性：对人体有刺激性，可能引起过敏或灼伤。",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:2804:2805",
+        "idx": 2804,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 2804,
+        "para_idx": 61,
+        "preview": "",
+        "range": { "end": 2805, "start": 2804 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2805:1",
+            "range": { "end": 20, "start": 0 },
+            "t": "操作指南：需佩戴防护装备，确保通风良好。",
+            "type": "text"
+          }
+        ],
+        "id": "p:2805:2826",
+        "idx": 2805,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 2805,
+        "para_idx": 62,
+        "preview": "操作指南：需佩戴防护装备，确保通风良好。",
+        "range": { "end": 2826, "start": 2805 },
+        "text": "操作指南：需佩戴防护装备，确保通风良好。",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:2826:2827",
+        "idx": 2826,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 2826,
+        "para_idx": 63,
+        "preview": "",
+        "range": { "end": 2827, "start": 2826 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2827:1",
+            "range": { "end": 17, "start": 0 },
+            "t": "储存条件：避光、密封保存于阴凉处。",
+            "type": "text"
+          }
+        ],
+        "id": "p:2827:2845",
+        "idx": 2827,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 2827,
+        "para_idx": 64,
+        "preview": "储存条件：避光、密封保存于阴凉处。",
+        "range": { "end": 2845, "start": 2827 },
+        "text": "储存条件：避光、密封保存于阴凉处。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2845:1",
+            "range": { "end": 20, "start": 0 },
+            "t": "Safety and Operation",
+            "type": "text"
+          }
+        ],
+        "id": "p:2845:2866",
+        "idx": 2845,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2845,
+        "para_idx": 65,
+        "preview": "Safety and Operation",
+        "range": { "end": 2866, "start": 2845 },
+        "text": "Safety and Operation",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2866:1",
+            "range": { "end": 70, "start": 0 },
+            "t": "Toxicity: Irritating to humans, may cause allergic reactions or burns.",
+            "type": "text"
+          }
+        ],
+        "id": "p:2866:2937",
+        "idx": 2866,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2866,
+        "para_idx": 66,
+        "preview": "Toxicity: Irritating to humans, may cause allergic reactions or burns.",
+        "range": { "end": 2937, "start": 2866 },
+        "text": "Toxicity: Irritating to humans, may cause allergic reactions or burns.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:2937:1",
+            "range": { "end": 78, "start": 0 },
+            "t": "Operation Instructions: Wear protective equipment and ensure good ventilation.",
+            "type": "text"
+          }
+        ],
+        "id": "p:2937:3016",
+        "idx": 2937,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 2937,
+        "para_idx": 67,
+        "preview": "Operation Instructions: Wear protective equipment and ensure good ventilation.",
+        "range": { "end": 3016, "start": 2937 },
+        "text": "Operation Instructions: Wear protective equipment and ensure good ventilation.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3016:1",
+            "range": { "end": 70, "start": 0 },
+            "t": "Storage Conditions: Stored in a cool, dark place, keep tightly sealed.",
+            "type": "text"
+          }
+        ],
+        "id": "p:3016:3087",
+        "idx": 3016,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "spacing": { "line": 1.3, "line_rule": "auto" },
+          "style": "Normal"
+        },
+        "para_begin": 3016,
+        "para_idx": 68,
+        "preview": "Storage Conditions: Stored in a cool, dark place, keep tightly sealed.",
+        "range": { "end": 3087, "start": 3016 },
+        "text": "Storage Conditions: Stored in a cool, dark place, keep tightly sealed.",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3087:3088",
+        "idx": 3087,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 3087,
+        "para_idx": 69,
+        "preview": "",
+        "range": { "end": 3088, "start": 3087 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3088:3089",
+        "idx": 3088,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 3088,
+        "para_idx": 70,
+        "preview": "",
+        "range": { "end": 3089, "start": 3088 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3089:3090",
+        "idx": 3089,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 3089,
+        "para_idx": 71,
+        "preview": "",
+        "range": { "end": 3090, "start": 3089 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3090:1",
+            "range": { "end": 76, "start": 0 },
+            "t": "苄基二甲胺（N,N-二甲基苄胺）是一种有机化合物，又称N,N-二甲基苯甲胺。主要用作环氧树脂固化剂、有机合成中间体、脱氢催化剂等，具有强腐蚀性和刺激性。",
+            "type": "text"
+          }
+        ],
+        "id": "p:3090:3167",
+        "idx": 3090,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3090,
+        "para_idx": 72,
+        "preview": "苄基二甲胺（N,N-二甲基苄胺）是一种有机化合物，又称N,N-二甲基苯甲胺。主要用作环氧树脂固化剂、有机合成中间体、脱氢催化剂等，具有强腐蚀性和刺激性。",
+        "range": { "end": 3167, "start": 3090 },
+        "text": "苄基二甲胺（N,N-二甲基苄胺）是一种有机化合物，又称N,N-二甲基苯甲胺。主要用作环氧树脂固化剂、有机合成中间体、脱氢催化剂等，具有强腐蚀性和刺激性。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3167:1",
+            "range": { "end": 267, "start": 0 },
+            "t": "Benzyldimethylamine (N,N-Dimethylbenzylamine) is an organic compound, also known as N,N-dimethylphenylmethanamine. It is mainly used as an epoxy resin curing agent, organic synthesis intermediate, dehydrogenation catalyst, etc. It is highly corrosive and irritating.‌",
+            "type": "text"
+          }
+        ],
+        "id": "p:3167:3435",
+        "idx": 3167,
+        "para": { "indent": { "first_line_pt": 24.0 }, "is_blank": false, "style": "Normal" },
+        "para_begin": 3167,
+        "para_idx": 73,
+        "preview": "Benzyldimethylamine (N,N-Dimethylbenzylamine) is an organic compound, also known as N,N-dimethylphenylmethanamine. It is mainly used as an epoxy resin curing agent, organic synthesis intermediate, dehydrogenation catalyst, etc. It is highly corrosive and irritating.‌",
+        "range": { "end": 3435, "start": 3167 },
+        "text": "Benzyldimethylamine (N,N-Dimethylbenzylamine) is an organic compound, also known as N,N-dimethylphenylmethanamine. It is mainly used as an epoxy resin curing agent, organic synthesis intermediate, dehydrogenation catalyst, etc. It is highly corrosive and irritating.‌",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3435:3436",
+        "idx": 3435,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 3435,
+        "para_idx": 74,
+        "preview": "",
+        "range": { "end": 3436, "start": 3435 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:3436:1", "range": { "end": 5, "start": 0 }, "t": "技术指标：", "type": "text" }
+        ],
+        "id": "p:3436:3442",
+        "idx": 3436,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3436,
+        "para_idx": 75,
+        "preview": "技术指标：",
+        "range": { "end": 3442, "start": 3436 },
+        "text": "技术指标：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3442:1",
+            "range": { "end": 13, "start": 0 },
+            "t": "CAS号：103-83-3",
+            "type": "text"
+          }
+        ],
+        "id": "p:3442:3456",
+        "idx": 3442,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3442,
+        "para_idx": 76,
+        "preview": "CAS号：103-83-3",
+        "range": { "end": 3456, "start": 3442 },
+        "text": "CAS号：103-83-3",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3456:1",
+            "range": { "end": 10, "start": 0 },
+            "t": "分子式：C9H13N",
+            "type": "text"
+          }
+        ],
+        "id": "p:3456:3467",
+        "idx": 3456,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3456,
+        "para_idx": 77,
+        "preview": "分子式：C9H13N",
+        "range": { "end": 3467, "start": 3456 },
+        "text": "分子式：C9H13N",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3467:1",
+            "range": { "end": 14, "start": 0 },
+            "t": "外观：无色至淡黄色透明液体。",
+            "type": "text"
+          }
+        ],
+        "id": "p:3467:3482",
+        "idx": 3467,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3467,
+        "para_idx": 78,
+        "preview": "外观：无色至淡黄色透明液体。",
+        "range": { "end": 3482, "start": 3467 },
+        "text": "外观：无色至淡黄色透明液体。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3482:1",
+            "range": { "end": 11, "start": 0 },
+            "t": "沸点：183~184℃",
+            "type": "text"
+          }
+        ],
+        "id": "p:3482:3494",
+        "idx": 3482,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3482,
+        "para_idx": 79,
+        "preview": "沸点：183~184℃",
+        "range": { "end": 3494, "start": 3482 },
+        "text": "沸点：183~184℃",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3494:1",
+            "range": { "end": 17, "start": 0 },
+            "t": "粘度：160~260（25°C）。",
+            "type": "text"
+          }
+        ],
+        "id": "p:3494:3512",
+        "idx": 3494,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3494,
+        "para_idx": 80,
+        "preview": "粘度：160~260（25°C）。",
+        "range": { "end": 3512, "start": 3494 },
+        "text": "粘度：160~260（25°C）。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:3512:1", "range": { "end": 4, "start": 0 }, "t": "胺值: ", "type": "text" },
+          { "id": "p:3512:2", "type": "unknown" },
+          { "id": "p:3512:3", "range": { "end": 12, "start": 5 }, "t": "580~630", "type": "text" }
+        ],
+        "id": "p:3512:3525",
+        "idx": 3512,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3512,
+        "para_idx": 81,
+        "preview": "胺值: 580~630",
+        "range": { "end": 3525, "start": 3512 },
+        "text": "胺值: 580~630",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:3525:1", "range": { "end": 4, "start": 0 }, "t": "水分: ", "type": "text" },
+          { "id": "p:3525:2", "type": "unknown" },
+          { "id": "p:3525:3", "range": { "end": 11, "start": 5 }, "t": "≤0.40 ", "type": "text" }
+        ],
+        "id": "p:3525:3537",
+        "idx": 3525,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3525,
+        "para_idx": 82,
+        "preview": "水分: ≤0.40 ",
+        "range": { "end": 3537, "start": 3525 },
+        "text": "水分: ≤0.40 ",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3537:1",
+            "range": { "end": 23, "start": 0 },
+            "t": "溶解性：微溶于冷水但溶于热水，可混溶于醇、醚。",
+            "type": "text"
+          }
+        ],
+        "id": "p:3537:3561",
+        "idx": 3537,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3537,
+        "para_idx": 83,
+        "preview": "溶解性：微溶于冷水但溶于热水，可混溶于醇、醚。",
+        "range": { "end": 3561, "start": 3537 },
+        "text": "溶解性：微溶于冷水但溶于热水，可混溶于醇、醚。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3561:1",
+            "range": { "end": 24, "start": 0 },
+            "t": "Technical Specifications",
+            "type": "text"
+          }
+        ],
+        "id": "p:3561:3586",
+        "idx": 3561,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3561,
+        "para_idx": 84,
+        "preview": "Technical Specifications",
+        "range": { "end": 3586, "start": 3561 },
+        "text": "Technical Specifications",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3586:1",
+            "range": { "end": 17, "start": 0 },
+            "t": "CAS No.: 103-83-3",
+            "type": "text"
+          }
+        ],
+        "id": "p:3586:3604",
+        "idx": 3586,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3586,
+        "para_idx": 85,
+        "preview": "CAS No.: 103-83-3",
+        "range": { "end": 3604, "start": 3586 },
+        "text": "CAS No.: 103-83-3",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3604:1",
+            "range": { "end": 25, "start": 0 },
+            "t": "Molecular Formula: C₉H₁₃N",
+            "type": "text"
+          }
+        ],
+        "id": "p:3604:3630",
+        "idx": 3604,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3604,
+        "para_idx": 86,
+        "preview": "Molecular Formula: C₉H₁₃N",
+        "range": { "end": 3630, "start": 3604 },
+        "text": "Molecular Formula: C₉H₁₃N",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3630:1",
+            "range": { "end": 55, "start": 0 },
+            "t": "Appearance: Colorless to pale yellow transparent liquid",
+            "type": "text"
+          }
+        ],
+        "id": "p:3630:3686",
+        "idx": 3630,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3630,
+        "para_idx": 87,
+        "preview": "Appearance: Colorless to pale yellow transparent liquid",
+        "range": { "end": 3686, "start": 3630 },
+        "text": "Appearance: Colorless to pale yellow transparent liquid",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3686:1",
+            "range": { "end": 25, "start": 0 },
+            "t": "Boiling Point: 183~184 °C",
+            "type": "text"
+          }
+        ],
+        "id": "p:3686:3712",
+        "idx": 3686,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3686,
+        "para_idx": 88,
+        "preview": "Boiling Point: 183~184 °C",
+        "range": { "end": 3712, "start": 3686 },
+        "text": "Boiling Point: 183~184 °C",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3712:1",
+            "range": { "end": 35, "start": 0 },
+            "t": "Viscosity: 160~260 mPa·s (at 25 °C)",
+            "type": "text"
+          }
+        ],
+        "id": "p:3712:3748",
+        "idx": 3712,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3712,
+        "para_idx": 89,
+        "preview": "Viscosity: 160~260 mPa·s (at 25 °C)",
+        "range": { "end": 3748, "start": 3712 },
+        "text": "Viscosity: 160~260 mPa·s (at 25 °C)",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3748:1",
+            "range": { "end": 29, "start": 0 },
+            "t": "Amine Value: 580~630 mg KOH/g",
+            "type": "text"
+          }
+        ],
+        "id": "p:3748:3778",
+        "idx": 3748,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3748,
+        "para_idx": 90,
+        "preview": "Amine Value: 580~630 mg KOH/g",
+        "range": { "end": 3778, "start": 3748 },
+        "text": "Amine Value: 580~630 mg KOH/g",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3778:1",
+            "range": { "end": 26, "start": 0 },
+            "t": "Moisture Content: ≤ 0.40 %",
+            "type": "text"
+          }
+        ],
+        "id": "p:3778:3805",
+        "idx": 3778,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3778,
+        "para_idx": 91,
+        "preview": "Moisture Content: ≤ 0.40 %",
+        "range": { "end": 3805, "start": 3778 },
+        "text": "Moisture Content: ≤ 0.40 %",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3805:1",
+            "range": { "end": 103, "start": 0 },
+            "t": "Solubility: Slightly soluble in cold water but soluble in hot water; miscible with alcohols and ethers.",
+            "type": "text"
+          }
+        ],
+        "id": "p:3805:3909",
+        "idx": 3805,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3805,
+        "para_idx": 92,
+        "preview": "Solubility: Slightly soluble in cold water but soluble in hot water; miscible with alcohols and ethers.",
+        "range": { "end": 3909, "start": 3805 },
+        "text": "Solubility: Slightly soluble in cold water but soluble in hot water; miscible with alcohols and ethers.",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:3909:3910",
+        "idx": 3909,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 3909,
+        "para_idx": 93,
+        "preview": "",
+        "range": { "end": 3910, "start": 3909 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3910:1",
+            "range": { "end": 7, "start": 0 },
+            "t": "主要应用领域：",
+            "type": "text"
+          }
+        ],
+        "id": "p:3910:3918",
+        "idx": 3910,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3910,
+        "para_idx": 94,
+        "preview": "主要应用领域：",
+        "range": { "end": 3918, "start": 3910 },
+        "text": "主要应用领域：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3918:1",
+            "range": { "end": 7, "start": 0 },
+            "t": "1.环氧固化剂",
+            "type": "text"
+          }
+        ],
+        "id": "p:3918:3926",
+        "idx": 3918,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3918,
+        "para_idx": 95,
+        "preview": "1.环氧固化剂",
+        "range": { "end": 3926, "start": 3918 },
+        "text": "1.环氧固化剂",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3926:1",
+            "range": { "end": 34, "start": 0 },
+            "t": "常温固化剂：广泛用于涂料、胶粘剂和复合材料，如建筑胶、电子封装材料。",
+            "type": "text"
+          }
+        ],
+        "id": "p:3926:3961",
+        "idx": 3926,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3926,
+        "para_idx": 96,
+        "preview": "常温固化剂：广泛用于涂料、胶粘剂和复合材料，如建筑胶、电子封装材料。",
+        "range": { "end": 3961, "start": 3926 },
+        "text": "常温固化剂：广泛用于涂料、胶粘剂和复合材料，如建筑胶、电子封装材料。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3961:1",
+            "range": { "end": 26, "start": 0 },
+            "t": "改性固化剂：提高固化物的柔韧性和耐化学性，减少脆性。",
+            "type": "text"
+          }
+        ],
+        "id": "p:3961:3988",
+        "idx": 3961,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3961,
+        "para_idx": 97,
+        "preview": "改性固化剂：提高固化物的柔韧性和耐化学性，减少脆性。",
+        "range": { "end": 3988, "start": 3961 },
+        "text": "改性固化剂：提高固化物的柔韧性和耐化学性，减少脆性。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:3988:1", "range": { "end": 5, "start": 0 }, "t": "2.催化剂", "type": "text" }
+        ],
+        "id": "p:3988:3994",
+        "idx": 3988,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3988,
+        "para_idx": 98,
+        "preview": "2.催化剂",
+        "range": { "end": 3994, "start": 3988 },
+        "text": "2.催化剂",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:3994:1",
+            "range": { "end": 32, "start": 0 },
+            "t": "用于聚氨酯、酚醛树脂等合成中的酸碱催化剂，加速聚酯树脂固化过程。",
+            "type": "text"
+          }
+        ],
+        "id": "p:3994:4027",
+        "idx": 3994,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 3994,
+        "para_idx": 99,
+        "preview": "用于聚氨酯、酚醛树脂等合成中的酸碱催化剂，加速聚酯树脂固化过程。",
+        "range": { "end": 4027, "start": 3994 },
+        "text": "用于聚氨酯、酚醛树脂等合成中的酸碱催化剂，加速聚酯树脂固化过程。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4027:1",
+            "range": { "end": 25, "start": 0 },
+            "t": "3.防腐涂料：作为添加剂增强涂层附着力及耐腐蚀性。",
+            "type": "text"
+          }
+        ],
+        "id": "p:4027:4053",
+        "idx": 4027,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4027,
+        "para_idx": 100,
+        "preview": "3.防腐涂料：作为添加剂增强涂层附着力及耐腐蚀性。",
+        "range": { "end": 4053, "start": 4027 },
+        "text": "3.防腐涂料：作为添加剂增强涂层附着力及耐腐蚀性。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4053:1",
+            "range": { "end": 21, "start": 0 },
+            "t": "4.电子行业：用于绝缘材料、电路板封装等。",
+            "type": "text"
+          }
+        ],
+        "id": "p:4053:4075",
+        "idx": 4053,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4053,
+        "para_idx": 101,
+        "preview": "4.电子行业：用于绝缘材料、电路板封装等。",
+        "range": { "end": 4075, "start": 4053 },
+        "text": "4.电子行业：用于绝缘材料、电路板封装等。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4075:1",
+            "range": { "end": 15, "start": 0 },
+            "t": "5.橡胶工业：作为硫化促进剂。",
+            "type": "text"
+          }
+        ],
+        "id": "p:4075:4091",
+        "idx": 4075,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4075,
+        "para_idx": 102,
+        "preview": "5.橡胶工业：作为硫化促进剂。",
+        "range": { "end": 4091, "start": 4075 },
+        "text": "5.橡胶工业：作为硫化促进剂。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4091:1",
+            "range": { "end": 17, "start": 0 },
+            "t": "Main Applications",
+            "type": "text"
+          }
+        ],
+        "id": "p:4091:4109",
+        "idx": 4091,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4091,
+        "para_idx": 103,
+        "preview": "Main Applications",
+        "range": { "end": 4109, "start": 4091 },
+        "text": "Main Applications",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4109:1",
+            "range": { "end": 24, "start": 0 },
+            "t": "Epoxy Resin Curing Agent",
+            "type": "text"
+          }
+        ],
+        "id": "p:4109:4134",
+        "idx": 4109,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 4109,
+        "para_idx": 104,
+        "preview": "Epoxy Resin Curing Agent",
+        "range": { "end": 4134, "start": 4109 },
+        "text": "Epoxy Resin Curing Agent",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4134:1",
+            "range": { "end": 161, "start": 0 },
+            "t": "Room-temperature curing agent: Widely used in coatings, adhesives and composite materials, such as construction adhesives and electronic encapsulation materials.",
+            "type": "text"
+          }
+        ],
+        "id": "p:4134:4296",
+        "idx": 4134,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4134,
+        "para_idx": 105,
+        "preview": "Room-temperature curing agent: Widely used in coatings, adhesives and composite materials, such as construction adhesives and electronic encapsulation materials.",
+        "range": { "end": 4296, "start": 4134 },
+        "text": "Room-temperature curing agent: Widely used in coatings, adhesives and composite materials, such as construction adhesives and electronic encapsulation materials.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4296:1",
+            "range": { "end": 111, "start": 0 },
+            "t": "Modified curing agent: Improves flexibility and chemical resistance of cured products, and reduces brittleness.",
+            "type": "text"
+          }
+        ],
+        "id": "p:4296:4408",
+        "idx": 4296,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4296,
+        "para_idx": 106,
+        "preview": "Modified curing agent: Improves flexibility and chemical resistance of cured products, and reduces brittleness.",
+        "range": { "end": 4408, "start": 4296 },
+        "text": "Modified curing agent: Improves flexibility and chemical resistance of cured products, and reduces brittleness.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:4408:1", "range": { "end": 8, "start": 0 }, "t": "Catalyst", "type": "text" }
+        ],
+        "id": "p:4408:4417",
+        "idx": 4408,
+        "para": {
+          "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 4408,
+        "para_idx": 107,
+        "preview": "Catalyst",
+        "range": { "end": 4417, "start": 4408 },
+        "text": "Catalyst",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4417:1",
+            "range": { "end": 151, "start": 0 },
+            "t": "Used as an acid-base catalyst in the synthesis of polyurethane, phenolic resin and other polymers, accelerating the curing process of polyester resins.",
+            "type": "text"
+          }
+        ],
+        "id": "p:4417:4569",
+        "idx": 4417,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4417,
+        "para_idx": 108,
+        "preview": "Used as an acid-base catalyst in the synthesis of polyurethane, phenolic resin and other polymers, accelerating the curing process of polyester resins.",
+        "range": { "end": 4569, "start": 4417 },
+        "text": "Used as an acid-base catalyst in the synthesis of polyurethane, phenolic resin and other polymers, accelerating the curing process of polyester resins.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4569:1",
+            "range": { "end": 23, "start": 0 },
+            "t": "Anti-corrosion Coatings",
+            "type": "text"
+          }
+        ],
+        "id": "p:4569:4593",
+        "idx": 4569,
+        "para": {
+          "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 4569,
+        "para_idx": 109,
+        "preview": "Anti-corrosion Coatings",
+        "range": { "end": 4593, "start": 4569 },
+        "text": "Anti-corrosion Coatings",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4593:1",
+            "range": { "end": 73, "start": 0 },
+            "t": "Used as an additive to enhance coating adhesion and corrosion resistance.",
+            "type": "text"
+          }
+        ],
+        "id": "p:4593:4667",
+        "idx": 4593,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4593,
+        "para_idx": 110,
+        "preview": "Used as an additive to enhance coating adhesion and corrosion resistance.",
+        "range": { "end": 4667, "start": 4593 },
+        "text": "Used as an additive to enhance coating adhesion and corrosion resistance.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4667:1",
+            "range": { "end": 20, "start": 0 },
+            "t": "Electronics Industry",
+            "type": "text"
+          }
+        ],
+        "id": "p:4667:4688",
+        "idx": 4667,
+        "para": {
+          "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 4667,
+        "para_idx": 111,
+        "preview": "Electronics Industry",
+        "range": { "end": 4688, "start": 4667 },
+        "text": "Electronics Industry",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4688:1",
+            "range": { "end": 63, "start": 0 },
+            "t": "Used in insulating materials, circuit board encapsulation, etc.",
+            "type": "text"
+          }
+        ],
+        "id": "p:4688:4752",
+        "idx": 4688,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4688,
+        "para_idx": 112,
+        "preview": "Used in insulating materials, circuit board encapsulation, etc.",
+        "range": { "end": 4752, "start": 4688 },
+        "text": "Used in insulating materials, circuit board encapsulation, etc.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4752:1",
+            "range": { "end": 15, "start": 0 },
+            "t": "Rubber Industry",
+            "type": "text"
+          }
+        ],
+        "id": "p:4752:4768",
+        "idx": 4752,
+        "para": {
+          "indent": { "first_line_pt": 0.0, "left_pt": 0.0 },
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 4752,
+        "para_idx": 113,
+        "preview": "Rubber Industry",
+        "range": { "end": 4768, "start": 4752 },
+        "text": "Rubber Industry",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4768:1",
+            "range": { "end": 36, "start": 0 },
+            "t": "Used as a vulcanization accelerator.",
+            "type": "text"
+          }
+        ],
+        "id": "p:4768:4805",
+        "idx": 4768,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4768,
+        "para_idx": 114,
+        "preview": "Used as a vulcanization accelerator.",
+        "range": { "end": 4805, "start": 4768 },
+        "text": "Used as a vulcanization accelerator.",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:4805:4806",
+        "idx": 4805,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 4805,
+        "para_idx": 115,
+        "preview": "",
+        "range": { "end": 4806, "start": 4805 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4806:1",
+            "range": { "end": 6, "start": 0 },
+            "t": "安全与操作：",
+            "type": "text"
+          }
+        ],
+        "id": "p:4806:4813",
+        "idx": 4806,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4806,
+        "para_idx": 116,
+        "preview": "安全与操作：",
+        "range": { "end": 4813, "start": 4806 },
+        "text": "安全与操作：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4813:1",
+            "range": { "end": 21, "start": 0 },
+            "t": "毒性：对人体有刺激性，可能引起过敏或灼伤。",
+            "type": "text"
+          }
+        ],
+        "id": "p:4813:4835",
+        "idx": 4813,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4813,
+        "para_idx": 117,
+        "preview": "毒性：对人体有刺激性，可能引起过敏或灼伤。",
+        "range": { "end": 4835, "start": 4813 },
+        "text": "毒性：对人体有刺激性，可能引起过敏或灼伤。",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:4835:4836",
+        "idx": 4835,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 4835,
+        "para_idx": 118,
+        "preview": "",
+        "range": { "end": 4836, "start": 4835 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4836:1",
+            "range": { "end": 20, "start": 0 },
+            "t": "操作指南：需佩戴防护装备，确保通风良好。",
+            "type": "text"
+          }
+        ],
+        "id": "p:4836:4857",
+        "idx": 4836,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4836,
+        "para_idx": 119,
+        "preview": "操作指南：需佩戴防护装备，确保通风良好。",
+        "range": { "end": 4857, "start": 4836 },
+        "text": "操作指南：需佩戴防护装备，确保通风良好。",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:4857:4858",
+        "idx": 4857,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 4857,
+        "para_idx": 120,
+        "preview": "",
+        "range": { "end": 4858, "start": 4857 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4858:1",
+            "range": { "end": 17, "start": 0 },
+            "t": "储存条件：避光、密封保存于阴凉处。",
+            "type": "text"
+          }
+        ],
+        "id": "p:4858:4876",
+        "idx": 4858,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 4858,
+        "para_idx": 121,
+        "preview": "储存条件：避光、密封保存于阴凉处。",
+        "range": { "end": 4876, "start": 4858 },
+        "text": "储存条件：避光、密封保存于阴凉处。",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:4876:4877",
+        "idx": 4876,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 4876,
+        "para_idx": 122,
+        "preview": "",
+        "range": { "end": 4877, "start": 4876 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4877:1",
+            "range": { "end": 20, "start": 0 },
+            "t": "Safety and Operation",
+            "type": "text"
+          }
+        ],
+        "id": "p:4877:4898",
+        "idx": 4877,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 4877,
+        "para_idx": 123,
+        "preview": "Safety and Operation",
+        "range": { "end": 4898, "start": 4877 },
+        "text": "Safety and Operation",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4898:1",
+            "range": { "end": 70, "start": 0 },
+            "t": "Toxicity: It is irritating to humans and may cause allergies or burns.",
+            "type": "text"
+          }
+        ],
+        "id": "p:4898:4969",
+        "idx": 4898,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 4898,
+        "para_idx": 124,
+        "preview": "Toxicity: It is irritating to humans and may cause allergies or burns.",
+        "range": { "end": 4969, "start": 4898 },
+        "text": "Toxicity: It is irritating to humans and may cause allergies or burns.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:4969:1",
+            "range": { "end": 78, "start": 0 },
+            "t": "Operation Instructions: Wear protective equipment and ensure good ventilation.",
+            "type": "text"
+          }
+        ],
+        "id": "p:4969:5048",
+        "idx": 4969,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 4969,
+        "para_idx": 125,
+        "preview": "Operation Instructions: Wear protective equipment and ensure good ventilation.",
+        "range": { "end": 5048, "start": 4969 },
+        "text": "Operation Instructions: Wear protective equipment and ensure good ventilation.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5048:1",
+            "range": { "end": 89, "start": 0 },
+            "t": "Storage Conditions: Stored in a cool place, protected from light and kept tightly sealed.",
+            "type": "text"
+          }
+        ],
+        "id": "p:5048:5138",
+        "idx": 5048,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 5048,
+        "para_idx": 126,
+        "preview": "Storage Conditions: Stored in a cool place, protected from light and kept tightly sealed.",
+        "range": { "end": 5138, "start": 5048 },
+        "text": "Storage Conditions: Stored in a cool place, protected from light and kept tightly sealed.",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5138:5139",
+        "idx": 5138,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5138,
+        "para_idx": 127,
+        "preview": "",
+        "range": { "end": 5139, "start": 5138 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5139:5140",
+        "idx": 5139,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5139,
+        "para_idx": 128,
+        "preview": "",
+        "range": { "end": 5140, "start": 5139 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5140:5141",
+        "idx": 5140,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5140,
+        "para_idx": 129,
+        "preview": "",
+        "range": { "end": 5141, "start": 5140 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5141:5142",
+        "idx": 5141,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5141,
+        "para_idx": 130,
+        "preview": "",
+        "range": { "end": 5142, "start": 5141 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5142:5143",
+        "idx": 5142,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5142,
+        "para_idx": 131,
+        "preview": "",
+        "range": { "end": 5143, "start": 5142 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5143:5144",
+        "idx": 5143,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5143,
+        "para_idx": 132,
+        "preview": "",
+        "range": { "end": 5144, "start": 5143 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5144:5145",
+        "idx": 5144,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5144,
+        "para_idx": 133,
+        "preview": "",
+        "range": { "end": 5145, "start": 5144 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5145:5146",
+        "idx": 5145,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5145,
+        "para_idx": 134,
+        "preview": "",
+        "range": { "end": 5146, "start": 5145 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5146:5147",
+        "idx": 5146,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5146,
+        "para_idx": 135,
+        "preview": "",
+        "range": { "end": 5147, "start": 5146 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5147:1",
+            "range": { "end": 83, "start": 0 },
+            "t": "十二烷基酚，也被称为正十二烷基酚，是一种重要的有机化工中间体，其化学结构中包含一个苯环和一个十二烷基侧链。这种物质因其独特的化学性质，在多个工业领域中有着广泛的应用。",
+            "type": "text"
+          }
+        ],
+        "id": "p:5147:5231",
+        "idx": 5147,
+        "para": { "indent": { "first_line_pt": 21.0 }, "is_blank": false, "style": "Normal" },
+        "para_begin": 5147,
+        "para_idx": 136,
+        "preview": "十二烷基酚，也被称为正十二烷基酚，是一种重要的有机化工中间体，其化学结构中包含一个苯环和一个十二烷基侧链。这种物质因其独特的化学性质，在多个工业领域中有着广泛的应用。",
+        "range": { "end": 5231, "start": 5147 },
+        "text": "十二烷基酚，也被称为正十二烷基酚，是一种重要的有机化工中间体，其化学结构中包含一个苯环和一个十二烷基侧链。这种物质因其独特的化学性质，在多个工业领域中有着广泛的应用。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5231:1",
+            "range": { "end": 264, "start": 0 },
+            "t": "Dodecylphenol, also known as n-Dodecylphenol, is an important organic chemical intermediate. Its chemical structure contains a benzene ring and a dodecyl side chain. Due to its unique chemical properties, this substance is widely used in various industrial fields.",
+            "type": "text"
+          }
+        ],
+        "id": "p:5231:5496",
+        "idx": 5231,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 5231,
+        "para_idx": 137,
+        "preview": "Dodecylphenol, also known as n-Dodecylphenol, is an important organic chemical intermediate. Its chemical structure contains a benzene ring and a dodecyl side chain. Due to its unique chemical properties, this substance is widely used in various industrial fields.",
+        "range": { "end": 5496, "start": 5231 },
+        "text": "Dodecylphenol, also known as n-Dodecylphenol, is an important organic chemical intermediate. Its chemical structure contains a benzene ring and a dodecyl side chain. Due to its unique chemical properties, this substance is widely used in various industrial fields.",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5496:5497",
+        "idx": 5496,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5496,
+        "para_idx": 138,
+        "preview": "",
+        "range": { "end": 5497, "start": 5496 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:5497:1", "range": { "end": 5, "start": 0 }, "t": "技术指标：", "type": "text" }
+        ],
+        "id": "p:5497:5503",
+        "idx": 5497,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 5497,
+        "para_idx": 139,
+        "preview": "技术指标：",
+        "range": { "end": 5503, "start": 5497 },
+        "text": "技术指标：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5503:1",
+            "range": { "end": 15, "start": 0 },
+            "t": "CAS号：27193-86-8",
+            "type": "text"
+          }
+        ],
+        "id": "p:5503:5519",
+        "idx": 5503,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 5503,
+        "para_idx": 140,
+        "preview": "CAS号：27193-86-8",
+        "range": { "end": 5519, "start": 5503 },
+        "text": "CAS号：27193-86-8",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5519:1",
+            "range": { "end": 11, "start": 0 },
+            "t": "分子式：C18H30O",
+            "type": "text"
+          }
+        ],
+        "id": "p:5519:5531",
+        "idx": 5519,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 5519,
+        "para_idx": 141,
+        "preview": "分子式：C18H30O",
+        "range": { "end": 5531, "start": 5519 },
+        "text": "分子式：C18H30O",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5531:1",
+            "range": { "end": 9, "start": 0 },
+            "t": "分子量：262.4",
+            "type": "text"
+          }
+        ],
+        "id": "p:5531:5541",
+        "idx": 5531,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 5531,
+        "para_idx": 142,
+        "preview": "分子量：262.4",
+        "range": { "end": 5541, "start": 5531 },
+        "text": "分子量：262.4",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5541:1",
+            "range": { "end": 13, "start": 0 },
+            "t": "外观：无色至淡黄色透明液体",
+            "type": "text"
+          }
+        ],
+        "id": "p:5541:5555",
+        "idx": 5541,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 5541,
+        "para_idx": 143,
+        "preview": "外观：无色至淡黄色透明液体",
+        "range": { "end": 5555, "start": 5541 },
+        "text": "外观：无色至淡黄色透明液体",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5555:1",
+            "range": { "end": 13, "start": 0 },
+            "t": "沸点：约310~350°C",
+            "type": "text"
+          }
+        ],
+        "id": "p:5555:5569",
+        "idx": 5555,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 5555,
+        "para_idx": 144,
+        "preview": "沸点：约310~350°C",
+        "range": { "end": 5569, "start": 5555 },
+        "text": "沸点：约310~350°C",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5569:1",
+            "range": { "end": 12, "start": 0 },
+            "t": "密度：0.90-0.95",
+            "type": "text"
+          }
+        ],
+        "id": "p:5569:5582",
+        "idx": 5569,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 5569,
+        "para_idx": 145,
+        "preview": "密度：0.90-0.95",
+        "range": { "end": 5582, "start": 5569 },
+        "text": "密度：0.90-0.95",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:5582:1", "range": { "end": 3, "start": 0 }, "t": "水分：", "type": "text" },
+          { "id": "p:5582:2", "type": "unknown" },
+          { "id": "p:5582:3", "range": { "end": 10, "start": 4 }, "t": "≤0.50 ", "type": "text" }
+        ],
+        "id": "p:5582:5593",
+        "idx": 5582,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 5582,
+        "para_idx": 146,
+        "preview": "水分：≤0.50 ",
+        "range": { "end": 5593, "start": 5582 },
+        "text": "水分：≤0.50 ",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5593:1",
+            "range": { "end": 8, "start": 0 },
+            "t": "含量：99.9%",
+            "type": "text"
+          }
+        ],
+        "id": "p:5593:5602",
+        "idx": 5593,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 5593,
+        "para_idx": 147,
+        "preview": "含量：99.9%",
+        "range": { "end": 5602, "start": 5593 },
+        "text": "含量：99.9%",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5602:1",
+            "range": { "end": 24, "start": 0 },
+            "t": "Technical Specifications",
+            "type": "text"
+          }
+        ],
+        "id": "p:5602:5627",
+        "idx": 5602,
+        "para": {
+          "alignment": "left",
+          "heading_level": 1,
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "heading 1"
+        },
+        "para_begin": 5602,
+        "para_idx": 148,
+        "preview": "Technical Specifications",
+        "range": { "end": 5627, "start": 5602 },
+        "text": "Technical Specifications",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5627:1",
+            "range": { "end": 19, "start": 0 },
+            "t": "CAS No.: 27193-86-8",
+            "type": "text"
+          }
+        ],
+        "id": "p:5627:5647",
+        "idx": 5627,
+        "para": {
+          "alignment": "left",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 5627,
+        "para_idx": 149,
+        "preview": "CAS No.: 27193-86-8",
+        "range": { "end": 5647, "start": 5627 },
+        "text": "CAS No.: 27193-86-8",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5647:1",
+            "range": { "end": 26, "start": 0 },
+            "t": "Molecular Formula: C18H30O",
+            "type": "text"
+          }
+        ],
+        "id": "p:5647:5674",
+        "idx": 5647,
+        "para": {
+          "alignment": "left",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 5647,
+        "para_idx": 150,
+        "preview": "Molecular Formula: C18H30O",
+        "range": { "end": 5674, "start": 5647 },
+        "text": "Molecular Formula: C18H30O",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5674:1",
+            "range": { "end": 23, "start": 0 },
+            "t": "Molecular Weight: 262.4",
+            "type": "text"
+          }
+        ],
+        "id": "p:5674:5698",
+        "idx": 5674,
+        "para": {
+          "alignment": "left",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 5674,
+        "para_idx": 151,
+        "preview": "Molecular Weight: 262.4",
+        "range": { "end": 5698, "start": 5674 },
+        "text": "Molecular Weight: 262.4",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5698:1",
+            "range": { "end": 55, "start": 0 },
+            "t": "Appearance: Colorless to pale yellow transparent liquid",
+            "type": "text"
+          }
+        ],
+        "id": "p:5698:5754",
+        "idx": 5698,
+        "para": {
+          "alignment": "left",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 5698,
+        "para_idx": 152,
+        "preview": "Appearance: Colorless to pale yellow transparent liquid",
+        "range": { "end": 5754, "start": 5698 },
+        "text": "Appearance: Colorless to pale yellow transparent liquid",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5754:1",
+            "range": { "end": 33, "start": 0 },
+            "t": "Boiling Point: Approx. 310~350 °C",
+            "type": "text"
+          }
+        ],
+        "id": "p:5754:5788",
+        "idx": 5754,
+        "para": {
+          "alignment": "left",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 5754,
+        "para_idx": 153,
+        "preview": "Boiling Point: Approx. 310~350 °C",
+        "range": { "end": 5788, "start": 5754 },
+        "text": "Boiling Point: Approx. 310~350 °C",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5788:1",
+            "range": { "end": 18, "start": 0 },
+            "t": "Density: 0.90~0.95",
+            "type": "text"
+          }
+        ],
+        "id": "p:5788:5807",
+        "idx": 5788,
+        "para": {
+          "alignment": "left",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 5788,
+        "para_idx": 154,
+        "preview": "Density: 0.90~0.95",
+        "range": { "end": 5807, "start": 5788 },
+        "text": "Density: 0.90~0.95",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5807:1",
+            "range": { "end": 40, "start": 0 },
+            "t": "Moisture Content: ≤ 0.50 %Purity: 99.9 %",
+            "type": "text"
+          }
+        ],
+        "id": "p:5807:5848",
+        "idx": 5807,
+        "para": {
+          "alignment": "left",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 5807,
+        "para_idx": 155,
+        "preview": "Moisture Content: ≤ 0.50 %Purity: 99.9 %",
+        "range": { "end": 5848, "start": 5807 },
+        "text": "Moisture Content: ≤ 0.50 %Purity: 99.9 %",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5848:5849",
+        "idx": 5848,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5848,
+        "para_idx": 156,
+        "preview": "",
+        "range": { "end": 5849, "start": 5848 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:5849:5850",
+        "idx": 5849,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 5849,
+        "para_idx": 157,
+        "preview": "",
+        "range": { "end": 5850, "start": 5849 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          { "id": "p:5850:1", "range": { "end": 5, "start": 0 }, "t": "化学特性：", "type": "text" }
+        ],
+        "id": "p:5850:5856",
+        "idx": 5850,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 5850,
+        "para_idx": 158,
+        "preview": "化学特性：",
+        "range": { "end": 5856, "start": 5850 },
+        "text": "化学特性：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5856:1",
+            "range": { "end": 116, "start": 0 },
+            "t": "十二烷基酚具有酚类化合物的典型特征，即苯环上的羟基（-OH）赋予其一定的酸性和反应活性。同时，由于十二烷基侧链的引入，使得十二烷基酚在非极性溶剂中具有较好的溶解性，这一特性使其在许多需要非极性环境的化学反应中成为理想的原料或中间体。",
+            "type": "text"
+          }
+        ],
+        "id": "p:5856:5973",
+        "idx": 5856,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 5856,
+        "para_idx": 159,
+        "preview": "十二烷基酚具有酚类化合物的典型特征，即苯环上的羟基（-OH）赋予其一定的酸性和反应活性。同时，由于十二烷基侧链的引入，使得十二烷基酚在非极性溶剂中具有较好的溶解性，这一特性使其在许多需要非极性环境的化学反应中成为理想的原料或中间体。",
+        "range": { "end": 5973, "start": 5856 },
+        "text": "十二烷基酚具有酚类化合物的典型特征，即苯环上的羟基（-OH）赋予其一定的酸性和反应活性。同时，由于十二烷基侧链的引入，使得十二烷基酚在非极性溶剂中具有较好的溶解性，这一特性使其在许多需要非极性环境的化学反应中成为理想的原料或中间体。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5973:1",
+            "range": { "end": 19, "start": 0 },
+            "t": "Chemical Properties",
+            "type": "text"
+          }
+        ],
+        "id": "p:5973:5993",
+        "idx": 5973,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 5973,
+        "para_idx": 160,
+        "preview": "Chemical Properties",
+        "range": { "end": 5993, "start": 5973 },
+        "text": "Chemical Properties",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:5993:1",
+            "range": { "end": 385, "start": 0 },
+            "t": "Dodecylphenol has the typical characteristics of phenolic compounds. The hydroxyl group (-OH) on the benzene ring provides it with certain acidity and reactivity. Meanwhile, the introduction of the dodecyl side chain gives dodecylphenol good solubility in non-polar solvents, making it an ideal raw material or intermediate in many chemical reactions requiring a non-polar environment.",
+            "type": "text"
+          }
+        ],
+        "id": "p:5993:6379",
+        "idx": 5993,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 5993,
+        "para_idx": 161,
+        "preview": "Dodecylphenol has the typical characteristics of phenolic compounds. The hydroxyl group (-OH) on the benzene ring provides it with certain acidity and reactivity. Meanwhile, the introduction of the dodecyl side chain gives dodecylphenol good solubility in non-polar solvents, making it an ideal raw material or intermediate in many chemical reactions requiring a non-polar environment.",
+        "range": { "end": 6379, "start": 5993 },
+        "text": "Dodecylphenol has the typical characteristics of phenolic compounds. The hydroxyl group (-OH) on the benzene ring provides it with certain acidity and reactivity. Meanwhile, the introduction of the dodecyl side chain gives dodecylphenol good solubility in non-polar solvents, making it an ideal raw material or intermediate in many chemical reactions requiring a non-polar environment.",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:6379:6380",
+        "idx": 6379,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 6379,
+        "para_idx": 162,
+        "preview": "",
+        "range": { "end": 6380, "start": 6379 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6380:1",
+            "range": { "end": 7, "start": 0 },
+            "t": "主要应用领域：",
+            "type": "text"
+          }
+        ],
+        "id": "p:6380:6388",
+        "idx": 6380,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 6380,
+        "para_idx": 163,
+        "preview": "主要应用领域：",
+        "range": { "end": 6388, "start": 6380 },
+        "text": "主要应用领域：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6388:1",
+            "range": { "end": 28, "start": 0 },
+            "t": "橡胶工业：它可以用作防老剂，有效延长橡胶制品的使用寿命。",
+            "type": "text"
+          }
+        ],
+        "id": "p:6388:6417",
+        "idx": 6388,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 6388,
+        "para_idx": 164,
+        "preview": "橡胶工业：它可以用作防老剂，有效延长橡胶制品的使用寿命。",
+        "range": { "end": 6417, "start": 6388 },
+        "text": "橡胶工业：它可以用作防老剂，有效延长橡胶制品的使用寿命。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6417:1",
+            "range": { "end": 45, "start": 0 },
+            "t": "塑料工业：十二烷基酚及其衍生物可以作为稳定剂、增塑剂或抗氧剂，提高塑料制品的性能和稳定性。",
+            "type": "text"
+          }
+        ],
+        "id": "p:6417:6463",
+        "idx": 6417,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 6417,
+        "para_idx": 165,
+        "preview": "塑料工业：十二烷基酚及其衍生物可以作为稳定剂、增塑剂或抗氧剂，提高塑料制品的性能和稳定性。",
+        "range": { "end": 6463, "start": 6417 },
+        "text": "塑料工业：十二烷基酚及其衍生物可以作为稳定剂、增塑剂或抗氧剂，提高塑料制品的性能和稳定性。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6463:1",
+            "range": { "end": 36, "start": 0 },
+            "t": "十二烷基酚还是合成表面活性剂、润滑油添加剂、油漆和涂料成分等的重要原料。",
+            "type": "text"
+          }
+        ],
+        "id": "p:6463:6500",
+        "idx": 6463,
+        "para": {
+          "is_blank": false,
+          "numbering": { "level": 1, "numbering_type": "decimal" },
+          "style": "Normal"
+        },
+        "para_begin": 6463,
+        "para_idx": 166,
+        "preview": "十二烷基酚还是合成表面活性剂、润滑油添加剂、油漆和涂料成分等的重要原料。",
+        "range": { "end": 6500, "start": 6463 },
+        "text": "十二烷基酚还是合成表面活性剂、润滑油添加剂、油漆和涂料成分等的重要原料。",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:6500:6501",
+        "idx": 6500,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": true,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 6500,
+        "para_idx": 167,
+        "preview": "",
+        "range": { "end": 6501, "start": 6500 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6501:1",
+            "range": { "end": 17, "start": 0 },
+            "t": "Main Applications",
+            "type": "text"
+          }
+        ],
+        "id": "p:6501:6519",
+        "idx": 6501,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 6501,
+        "para_idx": 168,
+        "preview": "Main Applications",
+        "range": { "end": 6519, "start": 6501 },
+        "text": "Main Applications",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6519:1",
+            "range": { "end": 16, "start": 0 },
+            "t": "Rubber Industry:",
+            "type": "text"
+          }
+        ],
+        "id": "p:6519:6536",
+        "idx": 6519,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 6519,
+        "para_idx": 169,
+        "preview": "Rubber Industry:",
+        "range": { "end": 6536, "start": 6519 },
+        "text": "Rubber Industry:",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6536:1",
+            "range": { "end": 91, "start": 0 },
+            "t": "It can be used as an antioxidant to effectively extend the service life of rubber products.",
+            "type": "text"
+          }
+        ],
+        "id": "p:6536:6628",
+        "idx": 6536,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 6536,
+        "para_idx": 170,
+        "preview": "It can be used as an antioxidant to effectively extend the service life of rubber products.",
+        "range": { "end": 6628, "start": 6536 },
+        "text": "It can be used as an antioxidant to effectively extend the service life of rubber products.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6628:1",
+            "range": { "end": 18, "start": 0 },
+            "t": "Plastics Industry:",
+            "type": "text"
+          }
+        ],
+        "id": "p:6628:6647",
+        "idx": 6628,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 6628,
+        "para_idx": 171,
+        "preview": "Plastics Industry:",
+        "range": { "end": 6647, "start": 6628 },
+        "text": "Plastics Industry:",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6647:1",
+            "range": { "end": 150, "start": 0 },
+            "t": "Dodecylphenol and its derivatives can serve as stabilizers, plasticizers or antioxidants, improving the performance and stability of plastic products.",
+            "type": "text"
+          }
+        ],
+        "id": "p:6647:6798",
+        "idx": 6647,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 6647,
+        "para_idx": 172,
+        "preview": "Dodecylphenol and its derivatives can serve as stabilizers, plasticizers or antioxidants, improving the performance and stability of plastic products.",
+        "range": { "end": 6798, "start": 6647 },
+        "text": "Dodecylphenol and its derivatives can serve as stabilizers, plasticizers or antioxidants, improving the performance and stability of plastic products.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6798:1",
+            "range": { "end": 143, "start": 0 },
+            "t": "Dodecylphenol is also an important raw material for the synthesis of surfactants, lubricating oil additives, paint and coating components, etc.",
+            "type": "text"
+          }
+        ],
+        "id": "p:6798:6942",
+        "idx": 6798,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 6798,
+        "para_idx": 173,
+        "preview": "Dodecylphenol is also an important raw material for the synthesis of surfactants, lubricating oil additives, paint and coating components, etc.",
+        "range": { "end": 6942, "start": 6798 },
+        "text": "Dodecylphenol is also an important raw material for the synthesis of surfactants, lubricating oil additives, paint and coating components, etc.",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:6942:6943",
+        "idx": 6942,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 6942,
+        "para_idx": 174,
+        "preview": "",
+        "range": { "end": 6943, "start": 6942 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6943:1",
+            "range": { "end": 6, "start": 0 },
+            "t": "安全与操作：",
+            "type": "text"
+          }
+        ],
+        "id": "p:6943:6950",
+        "idx": 6943,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 6943,
+        "para_idx": 175,
+        "preview": "安全与操作：",
+        "range": { "end": 6950, "start": 6943 },
+        "text": "安全与操作：",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6950:1",
+            "range": { "end": 21, "start": 0 },
+            "t": "毒性：对人体有刺激性，可能引起过敏或中毒。",
+            "type": "text"
+          }
+        ],
+        "id": "p:6950:6972",
+        "idx": 6950,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 6950,
+        "para_idx": 176,
+        "preview": "毒性：对人体有刺激性，可能引起过敏或中毒。",
+        "range": { "end": 6972, "start": 6950 },
+        "text": "毒性：对人体有刺激性，可能引起过敏或中毒。",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:6972:6973",
+        "idx": 6972,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 6972,
+        "para_idx": 177,
+        "preview": "",
+        "range": { "end": 6973, "start": 6972 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6973:1",
+            "range": { "end": 20, "start": 0 },
+            "t": "操作指南：需佩戴防护装备，确保通风良好。",
+            "type": "text"
+          }
+        ],
+        "id": "p:6973:6994",
+        "idx": 6973,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 6973,
+        "para_idx": 178,
+        "preview": "操作指南：需佩戴防护装备，确保通风良好。",
+        "range": { "end": 6994, "start": 6973 },
+        "text": "操作指南：需佩戴防护装备，确保通风良好。",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:6994:6995",
+        "idx": 6994,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 6994,
+        "para_idx": 179,
+        "preview": "",
+        "range": { "end": 6995, "start": 6994 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:6995:1",
+            "range": { "end": 17, "start": 0 },
+            "t": "储存条件：避光、密封保存于阴凉处。",
+            "type": "text"
+          }
+        ],
+        "id": "p:6995:7013",
+        "idx": 6995,
+        "para": { "is_blank": false, "style": "Normal" },
+        "para_begin": 6995,
+        "para_idx": 180,
+        "preview": "储存条件：避光、密封保存于阴凉处。",
+        "range": { "end": 7013, "start": 6995 },
+        "text": "储存条件：避光、密封保存于阴凉处。",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:7013:1",
+            "range": { "end": 20, "start": 0 },
+            "t": "Safety and Operation",
+            "type": "text"
+          }
+        ],
+        "id": "p:7013:7034",
+        "idx": 7013,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 7013,
+        "para_idx": 181,
+        "preview": "Safety and Operation",
+        "range": { "end": 7034, "start": 7013 },
+        "text": "Safety and Operation",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:7034:1",
+            "range": { "end": 65, "start": 0 },
+            "t": "Toxicity: Irritating to humans, may cause allergies or poisoning.",
+            "type": "text"
+          }
+        ],
+        "id": "p:7034:7100",
+        "idx": 7034,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 7034,
+        "para_idx": 182,
+        "preview": "Toxicity: Irritating to humans, may cause allergies or poisoning.",
+        "range": { "end": 7100, "start": 7034 },
+        "text": "Toxicity: Irritating to humans, may cause allergies or poisoning.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:7100:1",
+            "range": { "end": 78, "start": 0 },
+            "t": "Operation Instructions: Wear protective equipment and ensure good ventilation.",
+            "type": "text"
+          }
+        ],
+        "id": "p:7100:7179",
+        "idx": 7100,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 7100,
+        "para_idx": 183,
+        "preview": "Operation Instructions: Wear protective equipment and ensure good ventilation.",
+        "range": { "end": 7179, "start": 7100 },
+        "text": "Operation Instructions: Wear protective equipment and ensure good ventilation.",
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "id": "p:7179:1",
+            "range": { "end": 73, "start": 0 },
+            "t": "Storage Conditions: Stored in a cool, dark place and keep tightly sealed.",
+            "type": "text"
+          }
+        ],
+        "id": "p:7179:7253",
+        "idx": 7179,
+        "para": {
+          "alignment": "both",
+          "indent": { "left_pt": 0.0, "right_pt": 0.0 },
+          "is_blank": false,
+          "spacing": { "after_pt": 0.0, "before_pt": 0.0, "line": 9.0, "line_rule": "atLeast" },
+          "style": "Normal"
+        },
+        "para_begin": 7179,
+        "para_idx": 184,
+        "preview": "Storage Conditions: Stored in a cool, dark place and keep tightly sealed.",
+        "range": { "end": 7253, "start": 7179 },
+        "text": "Storage Conditions: Stored in a cool, dark place and keep tightly sealed.",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7253:7254",
+        "idx": 7253,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7253,
+        "para_idx": 185,
+        "preview": "",
+        "range": { "end": 7254, "start": 7253 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7254:7255",
+        "idx": 7254,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7254,
+        "para_idx": 186,
+        "preview": "",
+        "range": { "end": 7255, "start": 7254 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7255:7256",
+        "idx": 7255,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7255,
+        "para_idx": 187,
+        "preview": "",
+        "range": { "end": 7256, "start": 7255 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7256:7257",
+        "idx": 7256,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7256,
+        "para_idx": 188,
+        "preview": "",
+        "range": { "end": 7257, "start": 7256 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7257:7258",
+        "idx": 7257,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7257,
+        "para_idx": 189,
+        "preview": "",
+        "range": { "end": 7258, "start": 7257 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7258:7259",
+        "idx": 7258,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7258,
+        "para_idx": 190,
+        "preview": "",
+        "range": { "end": 7259, "start": 7258 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7259:7260",
+        "idx": 7259,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7259,
+        "para_idx": 191,
+        "preview": "",
+        "range": { "end": 7260, "start": 7259 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7260:7261",
+        "idx": 7260,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7260,
+        "para_idx": 192,
+        "preview": "",
+        "range": { "end": 7261, "start": 7260 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7261:7262",
+        "idx": 7261,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7261,
+        "para_idx": 193,
+        "preview": "",
+        "range": { "end": 7262, "start": 7261 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7262:7263",
+        "idx": 7262,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7262,
+        "para_idx": 194,
+        "preview": "",
+        "range": { "end": 7263, "start": 7262 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7263:7264",
+        "idx": 7263,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7263,
+        "para_idx": 195,
+        "preview": "",
+        "range": { "end": 7264, "start": 7263 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7264:7265",
+        "idx": 7264,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7264,
+        "para_idx": 196,
+        "preview": "",
+        "range": { "end": 7265, "start": 7264 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7265:7266",
+        "idx": 7265,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7265,
+        "para_idx": 197,
+        "preview": "",
+        "range": { "end": 7266, "start": 7265 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7266:7267",
+        "idx": 7266,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7266,
+        "para_idx": 198,
+        "preview": "",
+        "range": { "end": 7267, "start": 7266 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7267:7268",
+        "idx": 7267,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7267,
+        "para_idx": 199,
+        "preview": "",
+        "range": { "end": 7268, "start": 7267 },
+        "text": "",
+        "type": "paragraph"
+      },
+      {
+        "content": [],
+        "id": "p:7268:7269",
+        "idx": 7268,
+        "para": { "is_blank": true, "style": "Normal" },
+        "para_begin": 7268,
+        "para_idx": 200,
+        "preview": "",
+        "range": { "end": 7269, "start": 7268 },
+        "text": "",
+        "type": "paragraph"
+      }
+    ]
+  },
+  "file_id": "/Users/jindy/about-project/about-HongmengNewMaterialsTechnology/2.催化剂与助剂.doc",
+  "header_footer": { "footers": [], "headers": [] },
+  "page_breaks": [0, 7270],
+  "page_layout": {
+    "page_breaks": [0, 7270],
+    "page_breaks_source": "explicit_page_or_section_breaks_only",
+    "sections": [
+      {
+        "page_margin": {
+          "bottom_dxa": 1440.0,
+          "footer_dxa": 992.0,
+          "gutter_dxa": 0.0,
+          "header_dxa": 851.0,
+          "left_dxa": 1800.0,
+          "right_dxa": 1800.0,
+          "top_dxa": 1440.0
+        },
+        "page_size": { "h_dxa": 16838.0, "orient": 0, "w_dxa": 11906.0 },
+        "range": { "end": 7270, "start": 0 }
+      }
+    ]
+  },
+  "styles": {
+    "Normal": {
+      "name": "Normal",
+      "paragraph_property": { "alignment": 4 },
+      "style_id": "000001",
+      "text_property": {
+        "font_family": { "ascii": "Calibri", "east_asia": "宋体", "h_ansi": "Calibri" },
+        "font_size_twips": 210.0
+      }
+    },
+    "document_default": {
+      "text_property": {
+        "font_family": {
+          "ascii": "Times New Roman",
+          "east_asia": "宋体",
+          "h_ansi": "Times New Roman"
+        }
+      }
+    },
+    "heading 1": {
+      "based_on": "000001",
+      "name": "heading 1",
+      "paragraph_property": {
+        "alignment": 11,
+        "spacing": { "after": 100.0, "before": 100.0, "line_rule": 0 }
+      },
+      "style_id": "000002",
+      "text_property": {
+        "bold": true,
+        "font_family": { "ascii": "宋体", "east_asia": "宋体", "h_ansi": "宋体" },
+        "font_size_twips": 480.0
+      }
+    }
+  },
+  "substories": [],
+  "substories_included": false,
+  "version": 0
+}

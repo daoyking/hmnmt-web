@@ -1,0 +1,5686 @@
+{
+  "_meta": {
+    "generatedBy": "QA read-only extraction from original-site chunks (/tmp/orig_all) + i18n (M8e/x8e)",
+    "verbatimGuarantee": "All text copied character-for-character from original site. NO normalization: subscripts (C₇H₈O), unit case (Ppm), en-dash vs hyphen (0.98–1.06 vs 285-333), temperature (117°C), terms (水解氯 not 可水解氯, 固形份 not 固含量), terminal punctuation and spaces are preserved exactly.",
+    "suspectRule": "Values that look garbled in the original itself (e.g. hm207 C3N+6H8N+8ON+3, hm215 C4N+4H8N+8O2N+3, hmAGE C12~ 14OCH2(CHCH2)O) are exported verbatim and flagged suspect:true; they are NOT corrected.",
+    "locale": "zh",
+    "collapseFix": "FIXED by QA round 2, in two steps. (1) extract.mjs incremented stats.collapsePanels for EVERY node (line 154, before the isProduct branch at line 169) but only PERSISTED collapse[] for products (line 185); the parent-node and series branches dropped it, so 45 panels on 7 series pages were counted-but-never-exported. They are recovered. (2) extract.mjs also FLATTENED each panel to a single string via body += (t+v) + '\\n' and then applied .replace(/\\n+$/,'') - this destroyed paragraph boundaries and the bold-subtitle/gray-body distinction, and the .replace violated the zero-normalization rule. Panels are now exported structurally. NOTE: the stripped newlines were artifacts synthesized by extract.mjs itself - a census of all 345 original segments found ZERO whose value ends in a newline, so no original character was ever lost by that .replace; it is nonetheless gone now.",
+    "nodeContentKeyRule": "title = <一级分类命名空间>.<原站节点名> ; description = <页面文案命名空间>.<原站节点名>[Content] ; 命名空间映射 功能性树脂→functionalResin, 环氧稀释剂→epoxyDiluents, 固化剂→crossLinkingAgents, 顶级→productCenter, 树脂系正文→generalPurposeEpoxyResin",
+    "patch": [
+      "PATCH-A 2026-08-07T09:36:11.558Z: seriesTables[*].collapse 补导，逐字照抄，零规范化；products=166 + series=45 = 211",
+      "PATCH-B 2026-08-07T09:36:11.558Z: nodeContent title/description 由原站 i18n 反查回填，title 18/18，description 12 有值 / 6 原站本就无 intro"
+    ],
+    "nodeContentGap": "RESOLVED by QA round 2. Key rule: titleKey = <routeCategoryNamespace>.<Key>, where routeCategoryNamespace is the directory in the original route path views/officialwebsite/productCenter/<ns>/<slug>.vue (functionalResin | epoxyDiluents | crossLinkingAgents | aminoAcids), and <Key> is NOT reliably PascalCase(slug) - the original uses ad-hoc suffixes and casing (CycloaliphaticAmineCuringAgent, Lowhalogenreactivediluent, Monodiandmultifunctionalspecialreactivediluents, Polyetheraminecuringagent, HMEpoxyResin). descriptionKey is the long intro literal the page chunk actually references, usually generalPurposeEpoxyResin.<Pascal>[+AcrylicResin] or <ns>.<Pascal>Content or <ns>.EP_1. Each node now carries explicit titleKey/descriptionKey for audit. descriptionKey=null means the original page genuinely renders NO intro paragraph (pure table/list page) - it is NOT a missing extraction.",
+    "acrylicResinTitleFix": "extract.mjs previously stored the INTRO PARAGRAPH in nodeContent.acrylicResin.title (its r(t)(\"NS.KEY\") fallback matched the intro literal, not the heading). title is now functionalResin.AcrylicResin; the paragraph stays in description.",
+    "collapseSchema": "collapse[] = {title, name, content:[{title, value}]}. This mirrors the ORIGINAL HmCollapse component 1:1 (chunk HmCollapse-CDM7nYJR.js): it renders <span style=\"font-weight:500\">{panel.title}</span> then v-for over panel.content emitting ONE <p> PER SEGMENT containing <span style=\"font-weight:bold\">{seg.title}</span><span style=\"color:#666\">{seg.value}</span>. Therefore segments are separate paragraphs and seg.title is visually BOLD while seg.value is GRAY - they are NOT interchangeable and must not be concatenated. panel.name is the el-collapse-item key (\"1\"..\"13\") and drives default-expanded state (activeNames = every panel having name && content), so it is preserved verbatim."
+  },
+  "products": {
+    "benzylAlcohol": {
+      "title": null,
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "100-51-6"
+        },
+        {
+          "label": "分子式",
+          "content": "C₇H₈O"
+        },
+        {
+          "label": "分子量",
+          "content": "108.14"
+        },
+        {
+          "label": "沸点",
+          "content": "205.4℃"
+        },
+        {
+          "label": "凝固点",
+          "content": "-15.3℃"
+        },
+        {
+          "label": "闪点",
+          "content": "100℃"
+        },
+        {
+          "label": "密度",
+          "content": "1.0455（D20℃）"
+        },
+        {
+          "label": "含量",
+          "content": "99.9%"
+        },
+        {
+          "label": "溶解性",
+          "content": "按特殊比例可溶解于水中，易溶于醇、醚。"
+        },
+        {
+          "label": "关键特性",
+          "content": "它不参与环氧树脂的固化反应。"
+        },
+        {
+          "label": "独特的 “潜溶剂” 效应",
+          "content": "虽然苯甲醇沸点很高（205℃），理论上挥发很慢，但在环氧 - 胺固化体系中，苯甲醇会与胺类固化剂发生反应（生成苄基胺或被胺吸收），或者被固化的树脂网络 “包裹”。因此，在环氧地坪或涂料中，加入苯甲醇后，涂膜表面不易出现由于溶剂挥发造成的针孔或火山口，光泽度高，流平性好。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.涂料与高分子材料‌：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "调节涂料粘度、干燥速度，作为助溶剂提升成分相容性（如改善流平性与涂布性能）；在电子工业中清洗元器件（去油污且无腐蚀性）；生产聚酯树脂、聚碳酸酯等高分子材料，或作为环氧树脂稀释剂。"
+            }
+          ]
+        },
+        {
+          "title": "2.溶剂与合成中间体‌：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "作为溶剂用于油漆、涂料、油墨、树脂生产（利用溶解性能与低挥发性）；是有机合成反应（如生产苯甲醛、苯甲酸酯类）的重要中间体。"
+            }
+          ]
+        },
+        {
+          "title": "3.染料与特殊领域‌：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "制备染料时使颜色更均匀、抑菌；用于农药、肉食品打印油、圆珠笔油等场景。"
+            }
+          ]
+        },
+        {
+          "title": "包装规格：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "210kg/桶或1000kg/桶或ISOTANK"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套，确保通风良好。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "benzyldimethylamine": {
+      "title": "1.环氧固化剂",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "103-83-3"
+        },
+        {
+          "label": "分子式",
+          "content": "C₉H₁₃N"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "沸点",
+          "content": "183~184℃"
+        },
+        {
+          "label": "粘度",
+          "content": "160~260（25°C）"
+        },
+        {
+          "label": "胺值",
+          "content": "580~630 mg KOH/g"
+        },
+        {
+          "label": "水分",
+          "content": "≤ 0.40 %"
+        },
+        {
+          "label": "溶解性",
+          "content": "微溶于冷水但溶于热水，可混溶于醇、醚。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.环氧固化剂",
+          "name": "1",
+          "content": [
+            {
+              "title": "常温固化剂：",
+              "value": "广泛用于涂料、胶粘剂和复合材料，如建筑胶、电子封装材料。"
+            },
+            {
+              "title": "改性固化剂：",
+              "value": "提高固化物的柔韧性和耐化学性，减少脆性。"
+            }
+          ]
+        },
+        {
+          "title": "2.催化剂",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "用于聚氨酯、酚醛树脂等合成中的酸碱催化剂，加速聚酯树脂固化过程。"
+            }
+          ]
+        },
+        {
+          "title": "3.防腐涂料",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "作为添加剂增强涂层附着力及耐腐蚀性。"
+            }
+          ]
+        },
+        {
+          "title": "4.电子行业",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于绝缘材料、电路板封装等。"
+            }
+          ]
+        },
+        {
+          "title": "5.橡胶工业",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "作为硫化促进剂。"
+            }
+          ]
+        },
+        {
+          "title": "安全与操作:",
+          "name": "1",
+          "content": [
+            {
+              "title": "毒性：",
+              "value": "对人体有刺激性，可能引起过敏或灼伤。"
+            },
+            {
+              "title": "操作指南：",
+              "value": "需佩戴防护装备，确保通风良好。"
+            },
+            {
+              "title": "储存条件：",
+              "value": "避光、密封保存于阴凉处。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "dmp30": {
+      "title": "1.环氧固化剂",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "化学名",
+          "content": "2,4,6-三(二甲氨基甲基)苯酚"
+        },
+        {
+          "label": "CAS 号",
+          "content": "90-72-2"
+        },
+        {
+          "label": "分子式",
+          "content": "C₁₅H₂₇N₃O"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "沸点",
+          "content": "约250°C（分解）"
+        },
+        {
+          "label": "粘度",
+          "content": "160~260（25°C）"
+        },
+        {
+          "label": "胺值",
+          "content": "580~630 mg KOH/g"
+        },
+        {
+          "label": "水分",
+          "content": "≤0.40 %"
+        },
+        {
+          "label": "溶解性",
+          "content": "易溶于有机溶剂（如乙醇、丙酮、苯），微溶于水。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.环氧固化剂",
+          "name": "1",
+          "content": [
+            {
+              "title": "常温固化剂：",
+              "value": "广泛用于涂料、胶粘剂和复合材料，如建筑胶、电子封装材料。"
+            },
+            {
+              "title": "改性固化剂：",
+              "value": "提高固化物的柔韧性和耐化学性，减少脆性。"
+            }
+          ]
+        },
+        {
+          "title": "2.催化剂",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "用于聚氨酯、酚醛树脂等合成中的酸碱催化剂，加速聚酯树脂固化过程。"
+            }
+          ]
+        },
+        {
+          "title": "3.防腐涂料",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "作为添加剂增强涂层附着力及耐腐蚀性。"
+            }
+          ]
+        },
+        {
+          "title": "4.电子行业",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于绝缘材料、电路板封装等。"
+            }
+          ]
+        },
+        {
+          "title": "5.橡胶工业",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "作为硫化促进剂。"
+            }
+          ]
+        },
+        {
+          "title": "安全与操作:",
+          "name": "1",
+          "content": [
+            {
+              "title": "毒性：",
+              "value": "对人体有刺激性，可能引起过敏或灼伤。"
+            },
+            {
+              "title": "操作指南：",
+              "value": "对人体有刺激性，可能引起过敏或灼伤。"
+            },
+            {
+              "title": "储存条件：",
+              "value": "应存放在阴凉、干燥处，远离火源和热源。"
+            }
+          ]
+        },
+        {
+          "title": "化学特性:",
+          "name": "1",
+          "content": [
+            {
+              "title": "碱性",
+              "value": "叔胺基团使其具有较强碱性，可参与酸中和反应。"
+            },
+            {
+              "title": "催化活性：",
+              "value": "能加速环氧基团的开环聚合，尤其在常温或低温固化中效果显著。"
+            },
+            {
+              "title": "热稳定性：",
+              "value": "高温下可能分解，需控制固化温度。"
+            }
+          ]
+        },
+        {
+          "title": "反应性:",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "与环氧树脂反应，通过叔胺催化机制促进交联，形成三维网络结构，可与酸酐类固化剂协同使用，调节固化速度。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "dodecylphenol": {
+      "title": "1.橡胶工业",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "27193-86-8"
+        },
+        {
+          "label": "分子式",
+          "content": "C18H30O"
+        },
+        {
+          "label": "分子量",
+          "content": "262.4"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "沸点",
+          "content": "约310~350°C"
+        },
+        {
+          "label": "密度",
+          "content": "0.90-0.95"
+        },
+        {
+          "label": "水分",
+          "content": "≤ 0.50 %"
+        },
+        {
+          "label": "含量",
+          "content": "99.9 %"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.橡胶工业",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "它可以用作防老剂，有效延长橡胶制品的使用寿命。"
+            }
+          ]
+        },
+        {
+          "title": "2.塑料工业",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "十二烷基酚及其衍生物可以作为稳定剂、增塑剂或抗氧剂，提高塑料制品的性能和稳定性。"
+            }
+          ]
+        },
+        {
+          "title": "3.十二烷基酚还是合成表面活性剂、润滑油添加剂、油漆和涂料成分等的重要原料。",
+          "name": "3",
+          "content": []
+        },
+        {
+          "title": "安全与操作:",
+          "name": "1",
+          "content": [
+            {
+              "title": "毒性：",
+              "value": "对人体有刺激性，可能引起过敏或灼伤。"
+            },
+            {
+              "title": "操作指南：",
+              "value": "需佩戴防护装备，确保通风良好。"
+            },
+            {
+              "title": "储存条件：",
+              "value": "避光、密封保存于阴凉处。"
+            }
+          ]
+        },
+        {
+          "title": "化学特性:",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "十二烷基酚具有酚类化合物的典型特征，即苯环上的羟基（-OH）赋予其一定的酸性和反应活性。同时，由于十二烷基侧链的引入，使得十二烷基酚在非极性溶剂中具有较好的溶解性，这一特性使其在许多需要非极性环境的化学反应中成为理想的原料或中间体。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hexamethylenediamine": {
+      "title": "化学式",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "化学式",
+          "content": "C₆H₁₆N₂"
+        },
+        {
+          "label": "分子量",
+          "content": "116.21"
+        },
+        {
+          "label": "结构式",
+          "content": "H₂N(CH₂)₆NH₂"
+        },
+        {
+          "label": "外观",
+          "content": "白色晶体或无色液体（常温）"
+        },
+        {
+          "label": "熔点",
+          "content": "42–43°C"
+        },
+        {
+          "label": "沸点",
+          "content": "204–205°C"
+        },
+        {
+          "label": "物理性质",
+          "content": "易溶于水、乙醇等极性溶剂，有氨味。"
+        },
+        {
+          "label": "化学性质:",
+          "content": ""
+        },
+        {
+          "label": "碱性",
+          "content": "由于含有两个氨基（-NH₂），显较强碱性，可与酸反应生成盐。"
+        },
+        {
+          "label": "反应性",
+          "content": "能与二元酸（如己二酸）缩聚形成聚酰胺（尼龙66）。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "尼龙-6,6的合成：",
+              "value": "与己二酸缩聚生成聚己二酰己二胺（尼龙-6,6），用于纺织、工程塑料等。"
+            },
+            {
+              "title": "其他聚合物：",
+              "value": "如聚氨酯、环氧树脂固化剂。"
+            },
+            {
+              "title": "化学中间体：",
+              "value": "用于合成染料、药物等。"
+            }
+          ]
+        },
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "毒性：",
+              "value": "对皮肤、眼睛有刺激性。"
+            },
+            {
+              "title": "操作指南：",
+              "value": "需佩戴手套、护目镜等防护装备。"
+            },
+            {
+              "title": "储存条件：",
+              "value": "避光、密封保存于阴凉处，远离火源。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm126": {
+      "title": "HM126(E44)",
+      "detailComponent": "HmTable",
+      "descriptions": [
+        {
+          "label": "英文名",
+          "content": "Bisphenol A epoxy resin"
+        },
+        {
+          "label": "化学名",
+          "content": "Diglycidyl ether of Bisphenol A (缩写: DGEBP A)"
+        },
+        {
+          "label": "分子式",
+          "content": "(C₁₁H₁₂O₃)ₙ"
+        },
+        {
+          "label": "CAS 号",
+          "content": "61788-97-4"
+        }
+      ],
+      "table": {
+        "columns": ["项目", "单位", "规格"],
+        "rows": [
+          ["外观", "--", "无色透明液体"],
+          ["色度", "APHA", "20-30"],
+          ["环氧当量", "g/eq", "210-240"],
+          ["总氯", "ppm", "Max2000"],
+          ["无机氯", "Ppm", "Max5"],
+          ["水解氯", "Ppm", "Max500"],
+          ["水份", "%", "Max0.1"]
+        ]
+      },
+      "collapse": [
+        {
+          "title": "1.地坪涂料：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "最经典的应用。用于制作环氧树脂地坪、自流平地坪。"
+            },
+            {
+              "title": "优势：",
+              "value": "硬度高、耐磨性好、易清洁。"
+            }
+          ]
+        },
+        {
+          "title": "2.防腐涂料：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "用于管道内外壁防腐、储罐防腐、船舶底漆。"
+            },
+            {
+              "title": "优势：",
+              "value": "抗渗透性好，保护基材不被腐蚀。"
+            }
+          ]
+        },
+        {
+          "title": "3.胶粘剂（AB 胶）：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "用于金属结构胶、石材干挂胶、混凝土修补胶。"
+            },
+            {
+              "title": "优势：",
+              "value": "粘接强度极高，固化后刚性强。"
+            }
+          ]
+        },
+        {
+          "title": "4.复合材料（FRP）：",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于手糊玻璃钢制品、模具制作。"
+            },
+            {
+              "title": "优势：",
+              "value": "浸润性适中，制品表面光洁度好。"
+            }
+          ]
+        },
+        {
+          "title": "5.电子封装：",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "用于变压器、互感器的浇注（通常需配合活性稀释剂降粘）。"
+            }
+          ]
+        }
+      ],
+      "packaging": "包装规格：240kg/铁桶 或者900kg/吨桶或30000kg槽车",
+      "intro": [
+        {
+          "key": "generalPurposeEpoxyResin.HM126",
+          "value": "HM126又称作E44 树脂（Epoxy Resin E44），化学名称为双酚 A 型环氧树脂，是目前应用最广泛、通用性最强的中等黏度液态环氧树脂。"
+        },
+        {
+          "key": "generalPurposeEpoxyResin.TechnicalSpecifications",
+          "value": "技术指标"
+        },
+        {
+          "key": "generalPurposeEpoxyResin.MainApplicationFields",
+          "value": "主要应用领域:"
+        },
+        {
+          "key": "generalPurposeEpoxyResin.HM126MainApplicationFieldsContent",
+          "value": "E44 是名副其实的 “万能胶” 原料和基础树脂，主要用于:"
+        }
+      ]
+    },
+    "hm127": {
+      "title": "HM127",
+      "detailComponent": "HmTable",
+      "descriptions": null,
+      "table": {
+        "columns": ["项目", "单位", "规格"],
+        "rows": [
+          ["外观", "--", "无色至淡黄色液体"],
+          ["色度", "APHA", "10-30"],
+          ["环氧当量", "g/eq", "176-184"],
+          ["粘度", "Cp.s", "7000-10000"],
+          ["总氯", "ppm", "Max2000"],
+          ["无机氯", "Ppm", "Max5"],
+          ["水解氯", "Ppm", "Max500"],
+          ["水份", "%", "Max0.1"]
+        ]
+      },
+      "collapse": [
+        {
+          "title": "1.电子电气封装与灌封",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "127 因为其 “低粘度” 和 “高纯度” 特性。"
+            },
+            {
+              "title": "互感器与变压器：",
+              "value": "低粘度使其能在真空下快速流满复杂的线圈缝隙，且气泡少；高纯度（低氯）保证了长期的电气绝缘稳定性。"
+            },
+            {
+              "title": "电子元器件灌封：",
+              "value": "用于继电器、电容器、点火器的灌封保护。"
+            },
+            {
+              "title": "LED 封装：",
+              "value": "部分高透明、低黄变要求的 LED 封装胶会选用 127 作为基体。"
+            }
+          ]
+        },
+        {
+          "title": "2.高性能复合材料（碳纤维 / 玻璃钢）",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "127 树脂的粘度比 128 更低，对增强纤维的浸润能力更强。"
+            },
+            {
+              "title": "碳纤维预浸料：",
+              "value": "用于航空航天部件、高端体育器材（如碳纤维自行车架、钓鱼竿、羽毛球拍）。低粘度有助于树脂快速渗透进致密的碳纤维束中。"
+            },
+            {
+              "title": "真空导入工艺（VIP/RTM）：",
+              "value": "在制造大型风电叶片、游艇船体或储罐时，127 树脂的低流变性使其能在低压下长距离流动，充分浸润纤维。"
+            },
+            {
+              "title": "耐高温复合材料：",
+              "value": "由于其环氧值高，固化后交联密度大，耐热性比普通 128 树脂略好。"
+            }
+          ]
+        },
+        {
+          "title": "3.无溶剂重防腐涂料",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "利用其低粘度特性，可以减少或不使用活性稀释剂（如环氧丙烷丁基醚），从而减少 VOC 排放并提高涂层性能。"
+            },
+            {
+              "title": "储罐与管道内壁：",
+              "value": "用于化工储罐、输油输气管道的内壁防腐。127 树脂固化后的涂层更致密，抗渗透性更强，耐酸碱腐蚀能力优于普通涂料。"
+            },
+            {
+              "title": "食品级涂料：",
+              "value": "由于纯度高、杂质少，可用于食品罐头、饮料设备内壁的防腐涂层。"
+            }
+          ]
+        },
+        {
+          "title": "4.高端胶粘剂",
+          "name": "4",
+          "content": [
+            {
+              "title": "结构胶：",
+              "value": "用于金属与金属、金属与复合材料的高强度粘接。"
+            },
+            {
+              "title": "碳纤维粘接 / 修补胶：",
+              "value": "在碳纤维制品的成型或修补中，需要胶水具有极佳的渗透性，127 树脂是理想的选择。"
+            },
+            {
+              "title": "植筋胶 / 锚固胶：",
+              "value": "建筑加固用的植筋胶通常要求触变性好且易操作，127 树脂的低粘度有利于与填料混合均匀。"
+            }
+          ]
+        },
+        {
+          "title": "5.地坪与装饰材料",
+          "name": "5",
+          "content": [
+            {
+              "title": "自流平地坪：",
+              "value": "低粘度使得地坪漆在施工后能自动流平，形成镜面效果，表面更光滑平整。"
+            },
+            {
+              "title": "水晶滴胶 / 工艺品：",
+              "value": "用于高透明要求的标牌、徽章滴胶，成品透明度高、光泽度好。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm128": {
+      "title": "HM128",
+      "detailComponent": "HmTable",
+      "descriptions": null,
+      "table": {
+        "columns": ["项目", "单位", "规格"],
+        "rows": [
+          ["外观", "--", "无色粘稠液体"],
+          ["色度", "APHA", "10-20"],
+          ["环氧当量", "g/eq", "184-190"],
+          ["粘度", "Cp.s", "12000-15000"],
+          ["总氯", "ppm", "Max1000"],
+          ["无机氯", "Ppm", "Max5"],
+          ["水解氯", "Ppm", "Max500"],
+          ["水份", "%", "Max0.1"]
+        ]
+      },
+      "collapse": [
+        {
+          "title": "1.涂料及防腐领域",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "128 树脂固化后形成的三维网状结构致密，耐酸碱盐腐蚀，耐水防潮，是工业重防腐的首选。"
+            },
+            {
+              "title": "地坪漆: ",
+              "value": "无溶剂自流平地坪、防静电地坪、砂浆耐磨地坪。"
+            },
+            {
+              "title": "管道与储罐防腐：",
+              "value": "输油管道、自来水管道的内外壁防腐涂层，化工厂储罐的防腐内衬。"
+            },
+            {
+              "title": "船舶与海洋工程：",
+              "value": "船舶外壳、海上风电塔筒、港口机械，耐盐雾与海洋大气腐蚀，可替代氧化橡胶涂料。"
+            },
+            {
+              "title": "粉末涂料：",
+              "value": "虽然 128 是液态，但它可与固态树脂拼用或作为固化剂组分，用于家电外壳、散热器的高光泽涂层。"
+            }
+          ]
+        },
+        {
+          "title": "2.胶粘剂与密封剂",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "128 树脂是各类环氧胶的基体，因为它对金属、陶瓷、玻璃、木材、混凝土等几乎所有材料都有极强的粘接力。"
+            },
+            {
+              "title": "建筑结构胶: ",
+              "value": "用于混凝土裂缝修补、植筋胶、碳纤维布浸渍胶。"
+            },
+            {
+              "title": "工业结构胶: ",
+              "value": "用于金属部件的粘接、电机磁钢粘接、汽车刹车片粘接。"
+            },
+            {
+              "title": "电子灌封与密封：",
+              "value": "用于变压器、互感器、电容器的灌封，保护电子元器件免受湿气和冲击。"
+            },
+            {
+              "title": "美缝剂：",
+              "value": "高端瓷砖美缝剂的主要成分，利用其固化后坚硬、光亮、不收缩的特性。"
+            }
+          ]
+        },
+        {
+          "title": "3.复合材料",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "128 树脂粘度适中，浸润性好，能很好地包裹玻璃纤维或碳纤维，固化后强度极高。"
+            },
+            {
+              "title": "风电叶片：",
+              "value": "树脂粘度适中，浸润性好，能很好地包裹玻璃纤维或碳纤维，固化后强度极高。"
+            },
+            {
+              "title": "运动器材：",
+              "value": "碳纤维自行车架、钓鱼竿、滑雪板、冲浪板。"
+            },
+            {
+              "title": "交通运输：",
+              "value": "游艇船体、汽车车身部件（如导流罩）、高铁绝缘件。"
+            },
+            {
+              "title": "绝缘件：",
+              "value": "高压开关柜的绝缘隔板、绝缘子。"
+            }
+          ]
+        },
+        {
+          "title": "4.工艺品与饰品",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "利用 128 树脂透明度高、固化后像水晶一样的特性。"
+            },
+            {
+              "title": "水晶滴胶：",
+              "value": "徽章、标牌、钥匙扣的表面披覆。"
+            },
+            {
+              "title": "仿真水：",
+              "value": "工艺品中模拟水面、鱼缸造景。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm170": {
+      "title": "HM170",
+      "detailComponent": "HmTable",
+      "descriptions": null,
+      "table": {
+        "columns": ["项目", "单位", "规格"],
+        "rows": [
+          ["外观", "--", "淡黄色液体"],
+          ["色度", "APHA", "20-30"],
+          ["环氧当量", "g/eq", "170-180"],
+          ["粘度", "Cp.s", "3000-4000"],
+          ["总氯", "ppm", "Max1800"],
+          ["无机氯", "Ppm", "Max4"],
+          ["水解氯", "Ppm", "Max200"],
+          ["水份", "%", "Max0.1"]
+        ]
+      },
+      "collapse": [
+        {
+          "title": "1. 重防腐涂料与无溶剂涂料",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "船舶底漆、储罐内壁防腐、管道防腐、地坪涂料。"
+            },
+            {
+              "title": "核心优势：",
+              "value": ""
+            },
+            {
+              "title": "低黏度：",
+              "value": "可以配制无溶剂或高固体分涂料，大幅降低 VOC（挥发性有机化合物）排放，符合环保法规。"
+            },
+            {
+              "title": "高固含施工：",
+              "value": "在保持良好流平性的同时，一次涂装可以达到更厚的干膜厚度。"
+            },
+            {
+              "title": "耐水性与耐腐蚀性：",
+              "value": "固化后吸水率比双酚 A 树脂低，耐盐雾和耐化学品性能更优异。"
+            }
+          ]
+        },
+        {
+          "title": "2. 电子电气封装与灌封",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "由于其低黏度和良好的工艺性，在电子精密制造中非常关键。"
+            },
+            {
+              "title": "半导体封装：",
+              "value": "IC、LSI 的塑封料（EMC），特别是高集成度芯片的封装。"
+            },
+            {
+              "title": "变压器与互感器：",
+              "value": "干式变压器的真空浇注，互感器的灌封。"
+            },
+            {
+              "title": "电容器：",
+              "value": "粉末包封料。"
+            },
+            {
+              "title": "核心优势：",
+              "value": ""
+            },
+            {
+              "title": "高流动性：",
+              "value": "能够渗透到微小的缝隙和密集的引脚之间，填充性极好。"
+            },
+            {
+              "title": "低内应力：",
+              "value": "固化收缩率小，能保护脆弱的芯片和引线框架。"
+            },
+            {
+              "title": "电气性能：",
+              "value": "介电常数和介质损耗因数较低，高频性能好。"
+            }
+          ]
+        },
+        {
+          "title": "3. 复合材料（FRP）",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "在需要高浸润性和高性能的复合材料领域表现出色。"
+            },
+            {
+              "title": "应用场景：",
+              "value": " 碳纤维增强复合材料（CFRP）、玻璃纤维缠绕制品（如高压气瓶）、风力发电机叶片、体育用品（高尔夫球杆、钓鱼竿）。"
+            },
+            {
+              "title": "核心优势：",
+              "value": ""
+            },
+            {
+              "title": "优异的浸润性：",
+              "value": "低黏度使得树脂能迅速浸透碳纤维束，减少孔隙率。"
+            },
+            {
+              "title": "力学性能：",
+              "value": "固化物的交联密度高，赋予复合材料更高的韧性和耐冲击性。"
+            }
+          ]
+        },
+        {
+          "title": "4. 胶粘剂",
+          "name": "4",
+          "content": [
+            {
+              "title": "应用场景：",
+              "value": "建筑结构胶、金属结构胶、汽车用胶。"
+            },
+            {
+              "title": "核心优势：",
+              "value": ""
+            },
+            {
+              "title": "高粘接强度：",
+              "value": "对金属、玻璃等基材的附着力强。"
+            },
+            {
+              "title": "耐湿热老化：",
+              "value": "在高温高湿环境下仍能保持较好的粘接性能。"
+            },
+            {
+              "title": "工艺窗口宽：",
+              "value": "低黏度便于涂胶，且固化速度相对较快。"
+            }
+          ]
+        },
+        {
+          "title": "5. 半导体光刻胶（特殊高端应用）",
+          "name": "5",
+          "content": [
+            {
+              "title": "应用场景：",
+              "value": "半导体光刻工艺中的化学增幅型光刻胶。"
+            },
+            {
+              "title": "核心优势：",
+              "value": "其衍生的酚醛树脂具有高透光性（特别是在深紫外区）和高分辨率，是高端光刻胶的关键原料。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm2000": {
+      "title": null,
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "分子量",
+          "content": "约 2000"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "活泼氢当量",
+          "content": "约115 g/eq（每个分子含2个活泼氢）。"
+        },
+        {
+          "label": "官能度",
+          "content": "~3"
+        },
+        {
+          "label": "总胺值",
+          "content": "0.98–1.06"
+        },
+        {
+          "label": "伯胺率",
+          "content": "≥ 97.0%"
+        },
+        {
+          "label": "色值",
+          "content": "≤ 20"
+        },
+        {
+          "label": "水分",
+          "content": "≤ 0.20%"
+        },
+        {
+          "label": "粘度",
+          "content": "约12 mPa·s（25°C）"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "聚醚胺HM2000 主要用于喷涂聚脲和RIM的关键组份、阴极电泳漆固化剂；环氧树脂固化剂、饰品胶 (软胶) 固化剂；聚醚胺类改性固化剂等。"
+            }
+          ]
+        },
+        {
+          "title": "包装规格：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "195公斤/铁桶 或 950公斤/吨桶"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm207": {
+      "title": "CAS 号",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "26142-30-3"
+        },
+        {
+          "label": "分子式",
+          "content": "C3N+6H8N+8ON+3",
+          "suspect": true
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "粘度(CPS/25℃)",
+          "content": "30-50"
+        },
+        {
+          "label": "环氧值(Eq/100g)",
+          "content": "0.30-0.35"
+        },
+        {
+          "label": "Organochlorine(Eq/100g)",
+          "content": "≤0.02"
+        },
+        {
+          "label": "无机氯(mg/kg)",
+          "content": "≤0.003"
+        },
+        {
+          "label": "环氧当量(g/Equivalent)",
+          "content": "285-333"
+        },
+        {
+          "label": "色度(APHA)",
+          "content": "≤30"
+        },
+        {
+          "label": "溶解性",
+          "content": "不溶于水，可溶于醇、醚、酮等有机溶剂，与环氧树脂相容性极好。"
+        },
+        {
+          "label": "优异的疏水性（耐水性）",
+          "content": "由于分子链上含有甲基侧基（-CH3），它具有疏水性。"
+        },
+        {
+          "label": "对比",
+          "content": "PEGDGE（聚乙二醇型）吸水性强，耐水性差；而 PPGDGE 固化后，能显著提高环氧树脂体系的耐水性、耐湿气性和耐化学腐蚀性。"
+        },
+        {
+          "label": "极佳的增韧效果",
+          "content": "长链聚醚结构赋予了固化物极高的柔韧性。它能像 “弹簧” 一样分散应力，显著提高断裂伸长率，防止固化物因内应力而开裂。"
+        },
+        {
+          "label": "内增塑作用",
+          "content": "它能有效降低环氧树脂的脆性，但会显著降低固化物的玻璃化转变温度（Tg），因此不适合耐高温的应用场景。"
+        },
+        {
+          "label": "反应活性",
+          "content": "双官能团参与交联，不会像单官能稀释剂那样导致表面发粘或力学强度大幅下降。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.高韧性环氧胶粘剂与密封胶",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "用于需要抗冲击、抗剥离、高弹性的环氧结构胶。柔性密封剂（如灌缝胶），因为它耐水性好，不会像 PEGDGE 那样吸水发白或软化。"
+            }
+          ]
+        },
+        {
+          "title": "2.防腐涂料",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "用于地坪涂料、船舶防腐涂料。在降低粘度的同时，保持甚至提升涂层的耐水性和耐盐雾性能。"
+            }
+          ]
+        },
+        {
+          "title": "3.电子灌封料",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "用于变压器、电容器等的灌封。由于其疏水性，能保护电子元件免受湿气侵蚀。"
+            }
+          ]
+        },
+        {
+          "title": "4.改性环氧树脂",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于制备柔性环氧树脂，或作为聚氨酯改性环氧的中间体。"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处，避免阳光直射和高温环境。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm215": {
+      "title": null,
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "26403-72-5"
+        },
+        {
+          "label": "分子式",
+          "content": "C4N+4H8N+8O2N+3",
+          "suspect": true
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "粘度(CPS/25℃)",
+          "content": "40-70"
+        },
+        {
+          "label": "环氧值(Eq/100g)",
+          "content": "0.35-0.40"
+        },
+        {
+          "label": "Organochlorine(Eq/100g)",
+          "content": "≤0.02"
+        },
+        {
+          "label": "无机氯(mg/kg)",
+          "content": "≤0.002"
+        },
+        {
+          "label": "环氧当量(g/Equivalent)",
+          "content": "250– 285"
+        },
+        {
+          "label": "色度(APHA)",
+          "content": "≤30"
+        },
+        {
+          "label": "溶解性",
+          "content": "水溶性极好。它是所有环氧稀释剂中亲水性最强的一类，能与水以任意比例混溶。"
+        },
+        {
+          "label": "超强增韧（内增塑作用）",
+          "content": "分子中间含有较长的聚醚柔性链（-CH2-CH2-O-）n，固化后像 “弹簧” 一样存在于交联网络中。"
+        },
+        {
+          "label": "增韧效果",
+          "content": "优于 EGDE、BDDE 和 HDGE，能显著提高固化物的断裂伸长率，降低内应力，防止涂层或胶粘剂开裂。"
+        },
+        {
+          "label": "高亲水性",
+          "content": "由于分子中含有大量的醚键和羟基结构，它极易吸水。这既是优点（用于水性体系），也是缺点（影响耐水性）。"
+        },
+        {
+          "label": "反应性",
+          "content": "作为双官能团稀释剂，它参与交联反应，不会像单官能稀释剂那样降低太多的交联密度，但会显著降低固化物的玻璃化转变温度（Tg）。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.水性环氧树脂体系（核心用途）:",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "用于制备水性环氧树脂乳液。作为水性环氧固化剂的改性中间体（接枝到胺类固化剂上，提供水溶性）。"
+            }
+          ]
+        },
+        {
+          "title": "2.高韧性胶粘剂与密封胶:",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "用于需要高弹性、抗冲击的环氧胶（如灌缝胶、柔性密封胶）。用于降低硬质环氧树脂的脆性。"
+            }
+          ]
+        },
+        {
+          "title": "5.纺织与造纸助剂：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "作交联剂用于纺织品抗皱整理、纸张湿强剂，提升耐久性。"
+            }
+          ]
+        },
+        {
+          "title": "4.用于纸张增强剂（湿强剂）。",
+          "name": "4",
+          "content": []
+        },
+        {
+          "title": "5.离子交换树脂：",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "用于合成大孔型阴离子交换树脂的致孔剂或交联剂。"
+            }
+          ]
+        },
+        {
+          "title": "6.油田化学品：",
+          "name": "6",
+          "content": [
+            {
+              "title": "",
+              "value": "用于压裂液的交联剂等"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处，避免阳光直射和高温环境。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm216": {
+      "title": "CAS 号",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "1954-28-5"
+        },
+        {
+          "label": "分子式",
+          "content": "C₁₂H₂₂O₆"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "粘度(CPS/25℃)",
+          "content": "10-25"
+        },
+        {
+          "label": "环氧值(Eq/100g)",
+          "content": "0.65-0.70"
+        },
+        {
+          "label": "Organochlorine(Eq/100g)",
+          "content": "≤0.02"
+        },
+        {
+          "label": "无机氯(mg/kg)",
+          "content": "≤0.002"
+        },
+        {
+          "label": "环氧当量(g/Equivalent)",
+          "content": "142-153"
+        },
+        {
+          "label": "色度(APHA)",
+          "content": "≤30"
+        },
+        {
+          "label": "溶解性",
+          "content": "与水、乙醇、丙酮等混溶，亲水性强，易分散于水性体系。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.环氧树脂稀释剂：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "降低高粘度环氧体系粘度，改善施工性，用于地坪、防腐涂料、胶粘剂等，兼顾韧性与交联密度。"
+            }
+          ]
+        },
+        {
+          "title": "2.水性环氧体系：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "作为水性环氧固化剂或树脂的改性剂，增强分散性与稳定性，适配水性工业漆、水性胶黏剂。"
+            }
+          ]
+        },
+        {
+          "title": "3.电子电气灌封：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "低粘度利于深层灌注，固化物韧性与绝缘性好，适合精密电子元件灌封。"
+            }
+          ]
+        },
+        {
+          "title": "4.复合材料：",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于碳纤维、玻璃纤维等复合材料的树脂基体改性，提升层间韧性与抗冲击性。"
+            }
+          ]
+        },
+        {
+          "title": "5.纺织与造纸助剂：",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "作交联剂用于纺织品抗皱整理、纸张湿强剂，提升耐久性。"
+            }
+          ]
+        },
+        {
+          "title": "6.化学中间体：",
+          "name": "6",
+          "content": [
+            {
+              "title": "",
+              "value": "用于合成改性环氧树脂、离子交换树脂，或有机合成中的环氧官能化试剂。"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处，避免阳光直射和高温环境。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm230": {
+      "title": "分子量",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "分子量",
+          "content": "约 230"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "活泼氢当量",
+          "content": "约115 g/eq（每个分子含2个活泼氢）。"
+        },
+        {
+          "label": "官能度",
+          "content": "≤ 50 max"
+        },
+        {
+          "label": "总胺值",
+          "content": "8.10–8.70"
+        },
+        {
+          "label": "伯胺率",
+          "content": "≥ 97.0%"
+        },
+        {
+          "label": "色值",
+          "content": "≤ 20"
+        },
+        {
+          "label": "水分",
+          "content": "≤ 0.20%"
+        },
+        {
+          "label": "粘度",
+          "content": "约12 mPa·s（25°C）。"
+        },
+        {
+          "label": "溶解性",
+          "content": "易溶于水、醇、酮等极性溶剂，与许多树脂相容性好。"
+        },
+        {
+          "label": "反应活性：",
+          "content": "伯氨基（-NH₂）活性高，可与环氧基、异氰酸酯基等发生反应。"
+        },
+        {
+          "label": "柔性链段",
+          "content": "聚醚结构赋予制品柔韧性和抗冲击性。"
+        },
+        {
+          "label": "低毒性",
+          "content": "相对其他胺类固化剂毒性较低。"
+        },
+        {
+          "label": "耐水解性",
+          "content": "聚醚链段化学稳定性较好。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "(1) 固化剂",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "用于涂料（环氧树脂固化剂）、胶粘剂（饰品胶固化剂，电子封口胶固化剂，电子灌封料固化剂）、复合材料（风电叶片胶固化剂，建筑结构胶固化剂，重防腐涂料固化剂）等，提供中等反应速度和高韧性，也可以与其他固化剂（如HM400、HM403）复配调节性能。"
+            }
+          ]
+        },
+        {
+          "title": "(2) 聚氨酯改性",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "作为端氨基聚醚（ATPE），用于弹性体（鱼竿，高尔夫球杆）、胶粘剂（聚醚胺类改性固化剂），改善柔顺性和耐候性。"
+            }
+          ]
+        },
+        {
+          "title": "(3) 其他用途",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "纺织助剂、燃油添加剂、表面活性剂等。"
+            }
+          ]
+        },
+        {
+          "title": "包装规格：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "195公斤/铁桶 或 950公斤/吨桶"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm400": {
+      "title": "分子量",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "分子量",
+          "content": "约 430"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "活泼氢当量",
+          "content": "约115 g/eq（每个分子含2个活泼氢）。"
+        },
+        {
+          "label": "官能度",
+          "content": "~3"
+        },
+        {
+          "label": "总胺值",
+          "content": "4.10–4.70"
+        },
+        {
+          "label": "伯胺率",
+          "content": "≥ 97.0%"
+        },
+        {
+          "label": "色值",
+          "content": "≤ 25"
+        },
+        {
+          "label": "水分",
+          "content": "≤ 0.22%"
+        },
+        {
+          "label": "粘度",
+          "content": "约12 mPa·s（25°C）"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "聚醚胺HM400主要用于环氧树脂固化剂、阴极电泳漆固化剂、聚脲固化剂、饰品胶 (软胶) 固化剂；热塑性聚酰胺胶粘剂；电子封口胶固化剂、电子灌封料固化剂；RIM 聚氨酯、聚脲、喷涂聚脲；聚醚胺类改性固化剂等。"
+            }
+          ]
+        },
+        {
+          "title": "包装规格：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "195公斤/铁桶 或 950公斤/吨桶"
+            }
+          ]
+        },
+        {
+          "title": "毒性：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "对皮肤、眼睛有刺激性。"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处，远离火源。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm403": {
+      "title": "分子量",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "分子量",
+          "content": "约 440"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "官能度",
+          "content": "~3"
+        },
+        {
+          "label": "总胺值",
+          "content": "6.10–6.60"
+        },
+        {
+          "label": "伯胺率",
+          "content": "≥ 90.0%"
+        },
+        {
+          "label": "色值",
+          "content": "≤ 50"
+        },
+        {
+          "label": "水分",
+          "content": "≤ 0.22%"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "聚醚胺HM403（Polyetheramine HM403）主要用于喷涂聚脲和RIM的关键组份、阴极电泳漆固化剂；环氧树脂固化剂、饰品胶 (软胶) 固化剂；聚醚胺类改性固化剂等。"
+            }
+          ]
+        },
+        {
+          "title": "包装规格：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "195公斤/铁桶 或 950公斤/吨桶"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm5000": {
+      "title": null,
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "分子量",
+          "content": "约 5000"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "活泼氢当量",
+          "content": "约115 g/eq（每个分子含2个活泼氢）"
+        },
+        {
+          "label": "官能度",
+          "content": "~3"
+        },
+        {
+          "label": "总胺值",
+          "content": "0.50–0.58"
+        },
+        {
+          "label": "伯胺率",
+          "content": "≥ 98.0%"
+        },
+        {
+          "label": "色值",
+          "content": "≤ 40"
+        },
+        {
+          "label": "水分",
+          "content": "≤ 0.20%"
+        },
+        {
+          "label": "粘度",
+          "content": "约12 mPa·s（25°C）"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "聚醚胺HM5000 主要用于喷涂聚脲交联，环氧树脂固化剂、聚醚胺类改性固化剂、表面活性剂、腐蚀抑制剂，胺类管固化剂；鱼竿 高尔夫球杆。"
+            }
+          ]
+        },
+        {
+          "title": "包装规格：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "195公斤/铁桶 或 950公斤/吨桶"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm600": {
+      "title": "分子量",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "分子量",
+          "content": "约 600"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "活泼氢当量",
+          "content": "约115 g/eq（每个分子含2个活泼氢）"
+        },
+        {
+          "label": "总胺值",
+          "content": "3.01–3.45"
+        },
+        {
+          "label": "伯胺率",
+          "content": "≥ 95.0%"
+        },
+        {
+          "label": "色值",
+          "content": "≤ 70"
+        },
+        {
+          "label": "水分",
+          "content": "≤ 0.30%"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "聚醚胺HM600主要用于聚酰胺改性，增强亲水性；制备无生物排斥性的物品或涂料；与异氰酸酯反应制备 水凝胶等。"
+            }
+          ]
+        },
+        {
+          "title": "包装规格：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "195公斤/铁桶 或 950公斤/吨桶"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm622": {
+      "title": null,
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "2425-79-8"
+        },
+        {
+          "label": "分子式",
+          "content": "C₁₀H₁₈O₄"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "粘度(CPS/25℃)",
+          "content": "10-20"
+        },
+        {
+          "label": "环氧值(Eq/100g)",
+          "content": "0.74-0.78"
+        },
+        {
+          "label": "Organochlorine(Eq/100g)",
+          "content": "≤0.02"
+        },
+        {
+          "label": "无机氯(mg/kg)",
+          "content": "≤0.002"
+        },
+        {
+          "label": "环氧当量(g/Equivalent)",
+          "content": "128-135"
+        },
+        {
+          "label": "色度(APHA)",
+          "content": "≤20"
+        },
+        {
+          "label": "1.环氧活性稀释与增韧",
+          "content": "高效降粘：可将 E51/E44 等体系粘度降至 1000 mPa・s 以下，降幅超 90%，改善浸润与施工性，适配无溶剂 / 高固体分工艺。"
+        },
+        {
+          "label": "2.交联增韧",
+          "content": "双环氧基团接入固化网络，不终止链增长，柔性丁基链显著提升固化物韧性、断裂伸长率与抗冲击性，同时保持粘接强度与耐化性。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.无溶剂防腐和地坪涂料：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "适配管道、桥梁、储罐重防腐，降低 VOC，提升流平、耐盐雾与柔韧性，也用于弹性地坪与卷材涂料。"
+            }
+          ]
+        },
+        {
+          "title": "2.风电与复合材料涂料:",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "改善树脂对纤维浸润，提升叶片、机舱罩涂层的抗老化与抗风沙冲击性能。"
+            }
+          ]
+        },
+        {
+          "title": "3.结构胶与弹性胶：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "降低环氧结构胶粘度，提升对金属、复合材料的粘接强度与耐疲劳性，适配汽车、轨道交通等需要柔性的结构粘接。"
+            }
+          ]
+        },
+        {
+          "title": "4.电子密封剂：",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于元器件灌封与精密部件密封，兼顾耐湿热、绝缘与抗震动，适配传感器、小型模块封装。"
+            }
+          ]
+        },
+        {
+          "title": "5.灌封与浸渍：",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "适配电器模块、变压器、电机线圈浸渍，低粘易填充，固化后绝缘性与耐候性优异，降低气泡缺陷。"
+            }
+          ]
+        },
+        {
+          "title": "6.覆铜板与绝缘材料：",
+          "name": "6",
+          "content": [
+            {
+              "title": "",
+              "value": "用于柔性环氧覆铜板，平衡流动性与板材柔韧性、介电性能，适配高频与柔性线路板。"
+            }
+          ]
+        },
+        {
+          "title": "7.纤维增强复合材料：",
+          "name": "7",
+          "content": [
+            {
+              "title": "",
+              "value": "风电叶片树脂灌注、碳纤维预浸料制备，提升层间剪切强度与抗冲击性，适配体育器材、汽车轻量化部件。"
+            }
+          ]
+        },
+        {
+          "title": "8.生物材料交联：",
+          "name": "8",
+          "content": [
+            {
+              "title": "",
+              "value": "用于制备水凝胶、纤维素 / 多糖交联材料，适配医疗敷料、生物传感器等领域。"
+            }
+          ]
+        },
+        {
+          "title": "9.功能树脂改性：",
+          "name": "9",
+          "content": [
+            {
+              "title": "",
+              "value": "合成改性胺固化剂、水性环氧，拓展环氧材料在环保与特殊场景的应用边界。"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处，避免阳光直射和高温环境。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm632": {
+      "title": null,
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "16096-31-4"
+        },
+        {
+          "label": "分子式",
+          "content": "C₁₂H₂₂O₄"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "粘度(CPS/25℃)",
+          "content": "10-25"
+        },
+        {
+          "label": "环氧值(Eq/100g)",
+          "content": "0.65-0.70"
+        },
+        {
+          "label": "Organochlorine(Eq/100g)",
+          "content": "≤0.02"
+        },
+        {
+          "label": "无机氯(mg/kg)",
+          "content": "≤0.002"
+        },
+        {
+          "label": "环氧当量(g/Equivalent)",
+          "content": "142-153"
+        },
+        {
+          "label": "色度(APHA)",
+          "content": "≤25"
+        },
+        {
+          "label": "1.降粘与交联",
+          "content": "显著降低 E51/E44 等高粘度环氧体系粘度（降幅超 70%），双环氧基团参与固化接入网络，不终止分子链，相比单官能稀释剂更能保证交联密度与力学性能。"
+        },
+        {
+          "label": "2.性能增益",
+          "content": "新戊基结构赋予固化物高 Tg（145-155℃）、热分解温度约 320℃，同时提升抗冲击性、耐化学性与电绝缘性。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.无溶剂 / 高固体分涂料：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "用于防腐、地坪、弹性涂料，改善流平性与施工性，降低 VOC，提升涂层耐盐雾、耐化学品与柔韧性，适配桥梁、管道、卷材等场景。"
+            }
+          ]
+        },
+        {
+          "title": "2.特种涂料：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "适配风电叶片、汽车底盘等重防腐涂料，以及弹性绝缘涂料，平衡工艺性与性能。"
+            }
+          ]
+        },
+        {
+          "title": "3.电子密封剂：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "用于电子元器件灌封与密封，保障耐湿热、耐化学性与电绝缘保护，适配精密部件填充与柔性封装。"
+            }
+          ]
+        },
+        {
+          "title": "4.环氧灌封料：",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "适配电器模块、传感器灌封，提升填充效率与固化后可靠性，尤其适合需要抗震动的场景。"
+            }
+          ]
+        },
+        {
+          "title": "5.纤维增强复合材料：",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "改善树脂对碳纤维、玻璃纤维的浸润，提升层间剪切强度与抗冲击性，适配风电叶片、体育器材、汽车部件等。"
+            }
+          ]
+        },
+        {
+          "title": "6.SMC/BMC 模塑料：",
+          "name": "6",
+          "content": [
+            {
+              "title": "",
+              "value": "优化成型工艺性，提升制品韧性与表面质量，适用于汽车外饰件、电气外壳等批量生产场景。"
+            }
+          ]
+        },
+        {
+          "title": "7.交联剂 / 单体：",
+          "name": "7",
+          "content": [
+            {
+              "title": "",
+              "value": "用于合成水凝胶、凝胶聚合物电解质、环氧纳米复合材料，适配医疗、锂电、发光设备等领域。"
+            }
+          ]
+        },
+        {
+          "title": "8.改性剂：",
+          "name": "8",
+          "content": [
+            {
+              "title": "",
+              "value": "用于电子元器件灌封与密封，保障耐湿热、耐化学性与电绝缘保护，适配精密部件填充与柔性封装。"
+            },
+            {
+              "title": "推荐用量：",
+              "value": "环氧质量的 5%-20%，过量可能降低 Tg 与耐热性。"
+            },
+            {
+              "title": "固化适配：",
+              "value": "与胺类、酸酐类固化剂相容性好，需根据体系调整用量与固化参数。"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处，避免阳光直射和高温环境。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm669": {
+      "title": "CAS 号",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "2224-15-9"
+        },
+        {
+          "label": "分子式",
+          "content": "C₈H₁₄O₄"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "粘度(CPS/25℃)",
+          "content": "15-30"
+        },
+        {
+          "label": "环氧值(Eq/100g)",
+          "content": "0.74-0.79"
+        },
+        {
+          "label": "Organochlorine(Eq/100g)",
+          "content": "≤0.02"
+        },
+        {
+          "label": "无机氯(mg/kg)",
+          "content": "≤0.005"
+        },
+        {
+          "label": "环氧当量(g/Equivalent)",
+          "content": "126-135"
+        },
+        {
+          "label": "色度(APHA)",
+          "content": "≤20"
+        },
+        {
+          "label": "溶解性",
+          "content": "可溶于乙醇、丙酮、苯等有机溶剂，具有一定的水溶性。"
+        },
+        {
+          "label": "1.双官能团结构",
+          "content": "分子两端均含有环氧基团，固化时能像 “桥梁” 一样连接分子链，而不是像单官能稀释剂那样终止链增长。因此，它对固化物的交联密度、耐热性和硬度的影响比单官能团结构要小。"
+        },
+        {
+          "label": "2.稀释能力强",
+          "content": "由于分子链短且粘度低，对高粘度环氧树脂（如 E-51）有很强的降粘效果。\n\t\t柔韧性与脆性的平衡：虽然它是脂肪族链，理论上能提供一定的柔韧性，但由于其分子链（-CH2-CH2-）非常短，刚性相对较大，因此它提供的增韧效果不如 1,4 - 丁二醇二缩水甘油醚（BDDE）或 1,6 - 己二醇二缩水甘油醚（HDGE）明显。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.环氧树脂活性稀释剂：",
+          "name": "1",
+          "content": [
+            {
+              "title": "通用稀释：",
+              "value": "用于降低环氧树脂粘度，改善施工性能。"
+            },
+            {
+              "title": "水性环氧体系：",
+              "value": "由于其具有一定的亲水性，常被用于水性环氧树脂的改性或作为水性体系的活性稀释剂，帮助分散。"
+            }
+          ]
+        },
+        {
+          "title": "2.电子电气灌封：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "低粘度利于深层灌注，固化物韧性与绝缘性好，适合精密电子元件灌封。"
+            }
+          ]
+        },
+        {
+          "title": "3.纺织整理剂：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "作为交联剂用于纺织品的抗皱、防缩整理（耐久压烫整理）。"
+            }
+          ]
+        },
+        {
+          "title": "4.化学中间体：",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于合成各种改性环氧树脂、离子交换树脂或用于有机合成。"
+            }
+          ]
+        },
+        {
+          "title": "5.造纸助剂：",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "用于纸张的增强剂和湿强剂。"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处，避免阳光直射和高温环境。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm678": {
+      "title": null,
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "17557-23-2"
+        },
+        {
+          "label": "分子式",
+          "content": "C₁₁H₂₀O₄"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "粘度(CPS/25℃)",
+          "content": "10-25"
+        },
+        {
+          "label": "环氧值(Eq/100g)",
+          "content": "0.68-0.73"
+        },
+        {
+          "label": "Organochlorine(Eq/100g)",
+          "content": "≤0.02"
+        },
+        {
+          "label": "无机氯(mg/kg)",
+          "content": "≤0.002"
+        },
+        {
+          "label": "环氧当量(g/Equivalent)",
+          "content": "136-147"
+        },
+        {
+          "label": "色度(APHA)",
+          "content": "≤25"
+        },
+        {
+          "label": "1.降粘与交联",
+          "content": "显著降低 E51/E44 等高粘度环氧体系粘度（降幅超 70%），双环氧基团参与固化接入网络，不终止分子链，相比单官能稀释剂更能保证交联密度与力学性能。"
+        },
+        {
+          "label": "2.性能增益",
+          "content": "新戊基结构赋予固化物高 Tg（145-155℃）、热分解温度约 320℃，同时提升抗冲击性、耐化学性与电绝缘性。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.涂料工业:",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "无溶剂 / 高固体分涂料：用于防腐、地坪、绝缘涂料，改善流平性与施工性，降低 VOC，提升涂层耐盐雾、耐化学品与耐热性。"
+            }
+          ]
+        },
+        {
+          "title": "2.特种涂料：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "适配风电叶片、桥梁等重防腐涂料，以及电机、变压器用绝缘涂料，平衡工艺性与性能。"
+            }
+          ]
+        },
+        {
+          "title": "3.结构胶粘剂：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "降低环氧结构胶粘度，提升浸润性，增强粘接强度与耐老化性，适配金属、复合材料、陶瓷等高强度粘接。"
+            }
+          ]
+        },
+        {
+          "title": "4.电子密封剂：",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于电子元器件灌封，保障耐湿热、耐化学性与电绝缘保护，适配精密部件填充。"
+            }
+          ]
+        },
+        {
+          "title": "5.环氧灌封料：",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "适配电器模块、传感器灌封，提升填充效率与固化后可靠性。"
+            }
+          ]
+        },
+        {
+          "title": "6.覆铜板与绝缘材料：",
+          "name": "6",
+          "content": [
+            {
+              "title": "",
+              "value": "用于环氧覆铜板，平衡流动性与板材耐热性、介电性能，适配多层板与高频板制备。"
+            }
+          ]
+        },
+        {
+          "title": "7.纤维增强复合材料：",
+          "name": "7",
+          "content": [
+            {
+              "title": "",
+              "value": "改善树脂对碳纤维、玻璃纤维的浸润，提升层间剪切强度与抗冲击性，适配风电叶片、航空航天结构件等。"
+            }
+          ]
+        },
+        {
+          "title": "8.改性剂：",
+          "name": "8",
+          "content": [
+            {
+              "title": "",
+              "value": "用于制备改性胺固化剂、功能树脂，拓展环氧材料应用边界。"
+            },
+            {
+              "title": "推荐用量：",
+              "value": "环氧质量的 5%-15%，过量可能降低 Tg 与耐热性。"
+            },
+            {
+              "title": "固化适配：",
+              "value": "与胺类、酸酐类固化剂相容性好，需根据体系调整用量与固化参数。"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处，避免阳光直射和高温环境。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm691": {
+      "title": null,
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "26447-14-3"
+        },
+        {
+          "label": "分子式",
+          "content": "C₁₀H₁₂O₂"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "粘度(CPS/25℃)",
+          "content": "4-10"
+        },
+        {
+          "label": "环氧值(Eq/100g)",
+          "content": "0.49 ~ 0.54"
+        },
+        {
+          "label": "Organochlorine(Eq/100g)",
+          "content": "≤0.02"
+        },
+        {
+          "label": "无机氯(mg/kg)",
+          "content": "≤0.001"
+        },
+        {
+          "label": "环氧当量(g/Equivalent)",
+          "content": "185-201"
+        },
+        {
+          "label": "色度(APHA)",
+          "content": "≤50"
+        },
+        {
+          "label": "Water",
+          "content": "≤0.1"
+        },
+        {
+          "label": "溶解性",
+          "content": "可溶于有机溶剂（如丙酮、甲苯），难溶于水。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "1.因分子含苯环刚性链段，固化后产物在耐化学腐蚀（耐酸、耐溶剂）、耐水、电绝缘性和热稳定性上优于普通稀释剂体系。",
+              "value": ""
+            },
+            {
+              "title": "防腐涂料：",
+              "value": "用于重防腐涂料（如船舶、化工设备、桥梁等），提升涂层的耐盐雾、耐化学品与耐候性，同时改善涂料施工时的流平性。"
+            },
+            {
+              "title": "耐高温涂料：",
+              "value": "在耐高温环氧涂料中，可平衡体系粘度与耐热性，适配高温工况下的设备防护（如锅炉、烟囱等）。"
+            },
+            {
+              "title": "绝缘涂料：",
+              "value": "用于电机、变压器等电气设备的绝缘涂料，提高涂层的介电性能与耐潮气性，也可用于高电阻防晕漆等特种绝缘涂层的制备。"
+            }
+          ]
+        },
+        {
+          "title": "2.胶粘剂与密封剂",
+          "name": "2",
+          "content": [
+            {
+              "title": "结构胶粘剂：",
+              "value": "在环氧结构胶中降低粘度，提升对基材的浸润性，增强粘接强度与耐老化性，适用于金属、复合材料、陶瓷等的高强度粘接。"
+            },
+            {
+              "title": "电子密封剂：",
+              "value": "用于电子元器件的灌封与密封，在降低体系粘度的同时，保证密封后的耐湿热、耐化学性与电绝缘保护。"
+            }
+          ]
+        },
+        {
+          "title": "3.复合材料",
+          "name": "3",
+          "content": [
+            {
+              "title": "增强复合材料：",
+              "value": "在环氧基碳纤维、玻璃纤维复合材料中，改善树脂对纤维的浸润性，提升复合材料的层间剪切强度与耐环境性能，适配航空航天、风电叶片、体育器材等领域。"
+            }
+          ]
+        },
+        {
+          "title": "4.SMC/BMC 模塑料",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于片状模塑料（SMC）、团状模塑料（BMC），优化成型工艺性，提升制品的力学性能与耐腐蚀性。"
+            }
+          ]
+        },
+        {
+          "title": "5.电子封装材料",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "用于半导体、LED 等电子元件的环氧封装料，降低封装料粘度，提升填充性与固化后的可靠性，保障元件在恶劣环境下的稳定工作。"
+            }
+          ]
+        },
+        {
+          "title": "6.覆铜板",
+          "name": "6",
+          "content": [
+            {
+              "title": "",
+              "value": "在环氧覆铜板生产中，作为稀释剂与改性剂，平衡树脂流动性与固化后板材的耐热性、介电性能。"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处，避免阳光直射和高温环境。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm692": {
+      "title": "CAS 号",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "89616-40-0"
+        },
+        {
+          "label": "分子式",
+          "content": "C₁₀H₁₂O₂"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "粘度(CPS/25℃)",
+          "content": "4-10"
+        },
+        {
+          "label": "环氧值(Eq/100g)",
+          "content": "0.45-0.48"
+        },
+        {
+          "label": "Organochlorine(Eq/100g)",
+          "content": "≤0.02"
+        },
+        {
+          "label": "无机氯(mg/kg)",
+          "content": "≤0.003"
+        },
+        {
+          "label": "环氧当量(g/Equivalent)",
+          "content": "208-222"
+        },
+        {
+          "label": "色度(APHA)",
+          "content": "≤10"
+        },
+        {
+          "label": "溶解性",
+          "content": "溶于乙醇、丙酮、苯等有机溶剂，不溶于水。"
+        },
+        {
+          "label": "强稀释性",
+          "content": "由于其分子结构相对较小且含有苯环，它对双酚 A 型环氧树脂（如 E-51）具有极佳的稀释能力，少量添加即可显著降低体系粘度，比 AGE（C12-14 烷基缩水甘油醚）降粘效果更好，固化后产物的耐化学药品性和耐水性通常优于长链脂肪族稀释剂（如 AGE）。"
+        },
+        {
+          "label": "相溶性好",
+          "content": "分子中的苄基（苯甲基）结构使其与双酚 A 环氧树脂的结构相似，因此具有极好的相溶性，不易出现分层或析出。"
+        },
+        {
+          "label": "单官能团",
+          "content": "作为单官能度稀释剂，它在固化过程中会终止分子链的增长（链终止型），因此会降低固化物的交联密度。"
+        },
+        {
+          "label": "脆性增加",
+          "content": "由于是单官能团，加入量过大（通常超过 15-20%）会导致固化物交联密度下降，变脆，耐热性（Tg）和机械强度降低。"
+        },
+        {
+          "label": "毒性",
+          "content": "具有一定的皮肤刺激性和毒性，操作时需注意防护。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.环氧树脂活性稀释剂：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "主要用于无溶剂环氧涂料、地坪涂料、防腐涂料。"
+            }
+          ]
+        },
+        {
+          "title": "2.环氧灌封料和胶粘剂：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "改善浸润性和流平性。"
+            }
+          ]
+        },
+        {
+          "title": "3.有机合成中间体：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "合成药物、农药、改性树脂等。"
+            }
+          ]
+        },
+        {
+          "title": "4.用于制备苄基醚衍生物。",
+          "name": "4",
+          "content": []
+        },
+        {
+          "title": "5.改性剂：",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "合成药物、农药、改性树脂等。"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处，避免阳光直射和高温环境。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hm901": {
+      "title": "HM901",
+      "detailComponent": "HmTable",
+      "descriptions": [
+        {
+          "label": "英文名",
+          "content": "«UNPARSED»"
+        },
+        {
+          "label": "化学名",
+          "content": "«UNPARSED»"
+        },
+        {
+          "label": "分子式",
+          "content": "«UNPARSED»"
+        },
+        {
+          "label": "CAS 号",
+          "content": "«UNPARSED»"
+        }
+      ],
+      "table": {
+        "columns": ["项目", "单位", "规格"],
+        "rows": [
+          ["环氧当量", "g/eq", "184-190"],
+          ["色度", "APHA", "100"],
+          ["软化点", "℃", "64-74"],
+          ["挥发份", "%", "Max1"]
+        ]
+      },
+      "collapse": [
+        {
+          "title": "1.卷材涂料（Coil Coating）：",
+          "name": "1",
+          "content": [
+            {
+              "title": "应用：",
+              "value": "彩钢瓦、铝卷的底漆和面漆。"
+            },
+            {
+              "title": "原因：",
+              "value": "需要在高温下快速固化（卷材涂装线速度快），E20 的反应活性和流平性非常匹配。"
+            }
+          ]
+        },
+        {
+          "title": "2.粉末涂料（Powder Coating）：",
+          "name": "2",
+          "content": [
+            {
+              "title": "应用：",
+              "value": "纯环氧粉末或环氧 / 聚酯混合型粉末，用于静电喷涂金属护栏、家电外壳。"
+            },
+            {
+              "title": "原因：",
+              "value": "E20 本身就是固体，是粉末涂料的主要原料。"
+            }
+          ]
+        },
+        {
+          "title": "3.溶剂型防腐涂料：",
+          "name": "3",
+          "content": [
+            {
+              "title": "应用：",
+              "value": "钢结构防腐面漆、罐头内壁涂料。"
+            },
+            {
+              "title": "原因：",
+              "value": "可以用溶剂溶解成高固含量的清漆，漆膜丰满度好，光泽高。"
+            }
+          ]
+        },
+        {
+          "title": "4.胶粘剂与绝缘漆：",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于电机浸渍漆或高温结构胶。"
+            }
+          ]
+        },
+        {
+          "title": "1.固体形态：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "常温下不流动，储存和运输方便，不易挥发。"
+            }
+          ]
+        },
+        {
+          "title": "2.低黏度（加热后）：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "虽然常温是固体，但加热到 80-100℃后，其黏度比液态的 E44、E51 都要低得多，流动性极好。"
+            }
+          ]
+        },
+        {
+          "title": "3.高固含量 / 无溶剂：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "因为加热后黏度低，可以配制无溶剂或超高固含量（如 70%-80%）的涂料，VOC 极低。"
+            }
+          ]
+        },
+        {
+          "title": "4.柔韧性与附着力：",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "固化后分子链较长，韧性比 E51 好，对金属的附着力极强，且表面不易发白（抗泛碱）。"
+            }
+          ]
+        }
+      ],
+      "packaging": null,
+      "intro": [
+        {
+          "key": "generalPurposeEpoxyResin.HM901",
+          "value": "HM901又称作E20 树脂（Epoxy Resin E20），是一种固态的双酚 A 型环氧树脂。它是环氧树脂家族中分子量较大、软化点较高的一个品种。液态树脂（如 E44、E51、双酚 F）不同，E20 在常温下为淡黄色至黄色固体，软化点较低的固体。"
+        },
+        {
+          "key": "generalPurposeEpoxyResin.TechnicalSpecifications",
+          "value": "技术指标"
+        },
+        {
+          "key": "generalPurposeEpoxyResin.PerformanceCharacteristics",
+          "value": "性能特点："
+        },
+        {
+          "key": "generalPurposeEpoxyResin.MainApplicationFields",
+          "value": "主要应用领域:"
+        }
+      ]
+    },
+    "hm90175": {
+      "title": "HM90175",
+      "detailComponent": "HmTable",
+      "descriptions": null,
+      "table": {
+        "columns": ["项目", "单位", "规格"],
+        "rows": [
+          ["外观", "--", "淡黄色透明液体"],
+          ["色度", "APHA", "50-60"],
+          ["环氧当量", "g/eq", "450-500"],
+          ["固形份", "%", "74-76"],
+          ["粘度", "Cp.s", "8000-12000"],
+          ["水解氯", "ppm", "Max700"],
+          ["溶剂", "", "二甲苯"]
+        ]
+      },
+      "collapse": [
+        {
+          "title": "1、 溶剂型防腐涂料",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "主要用于对金属和混凝土进行长效保护。"
+            },
+            {
+              "title": "钢结构防腐面漆",
+              "value": ""
+            },
+            {
+              "title": "应用场景：",
+              "value": "桥梁、厂房钢结构、输电铁塔、港口机械。"
+            },
+            {
+              "title": "作用：",
+              "value": "作为面漆或中间漆，提供优异的保光性、保色性和抗大气老化能力。"
+            },
+            {
+              "title": "优势：",
+              "value": "由于使用了 E20 为基材，漆膜的韧性好，当钢结构发生微小形变时，漆膜不易开裂。"
+            },
+            {
+              "title": "储罐与管道防腐",
+              "value": ""
+            },
+            {
+              "title": "应用场景：",
+              "value": "石油储罐内壁、化工管道外壁。"
+            },
+            {
+              "title": "作用：",
+              "value": "耐油、耐水、耐化学品渗透。"
+            },
+            {
+              "title": "优势：",
+              "value": "75% 的高固含量意味着一次涂装可以形成较厚的干膜，减少施工道数。"
+            },
+            {
+              "title": "混凝土封闭底漆",
+              "value": ""
+            },
+            {
+              "title": "应用场景：",
+              "value": "工业地坪底漆、地下室墙面防水。"
+            },
+            {
+              "title": "作用：",
+              "value": "渗透进混凝土毛细孔，封闭碱性，增强后续涂层的附着力。"
+            }
+          ]
+        },
+        {
+          "title": "2、 罐头及食品包装涂料（特定高端应用）",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "由于 901-75 通常采用高品质的低氯、低挥发份原料生产，它常被用于食品接触级涂料。"
+            },
+            {
+              "title": "应用场景：",
+              "value": "两片罐（易拉罐）、三片罐（奶粉罐、饮料罐）的内壁涂层。"
+            },
+            {
+              "title": "作用：",
+              "value": "防止金属罐身与食品发生化学反应，保证食品安全。"
+            },
+            {
+              "title": "要求：",
+              "value": "必须配合特定的酚醛树脂固化剂，并经过严格的食品卫生认证。"
+            }
+          ]
+        },
+        {
+          "title": "3、 胶粘剂与油改性涂料",
+          "name": "3",
+          "content": [
+            {
+              "title": "溶剂型环氧胶",
+              "value": ""
+            },
+            {
+              "title": "",
+              "value": "用于金属铭牌粘接、工业修补胶。溶剂挥发后，树脂与固化剂交联形成高强度粘接。"
+            },
+            {
+              "title": "环氧酯涂料",
+              "value": ""
+            },
+            {
+              "title": "",
+              "value": "901-75 可以与植物油脂肪酸反应，制成环氧酯树脂。这种改性后的树脂可以像醇酸树脂一样用醇酸漆的固化剂（如氨基树脂）固化，或者做成自干型涂料，用于农机、家具等低成本防腐领域。"
+            }
+          ]
+        }
+      ],
+      "packaging": null,
+      "intro": [
+        {
+          "key": "generalPurposeEpoxyResin.HM90175",
+          "value": "HM901-75 树脂（又称901X75）是将固态E20 环氧树脂用二甲苯稀释成75% 固含量的溶剂型双酚 A 型环氧树脂溶液，常温下为淡黄色透明液体，核心用于防腐涂料，兼顾施工便捷性与性能稳定性。"
+        },
+        {
+          "key": "generalPurposeEpoxyResin.TechnicalSpecifications",
+          "value": "技术指标"
+        },
+        {
+          "key": "generalPurposeEpoxyResin.MainApplicationFields",
+          "value": "主要应用领域:"
+        }
+      ],
+      "titleNote": {
+        "detailPageTitle": "HM90175",
+        "treeLabel": "HM901-75",
+        "introParagraphFirstSentence": "HM901-75 树脂（又称901X75）是将固态E20 环氧树脂用二甲苯稀释成75% 固含量的溶剂型双酚 A 型环氧树脂溶液，常温下为淡黄色透明液体，核心用于防腐涂料，兼顾施工便捷性与性能稳定性。",
+        "verified": true,
+        "note": "VERIFIED against original-site useBaseData: catalogue-tree label is \"HM901-75\" (with hyphen) while the detail-page title is \"HM90175\" (no hyphen). The ORIGINAL SITE IS ITSELF INCONSISTENT between these two locations. Reproduce both as-is; do NOT unify."
+      }
+    },
+    "hmAGE": {
+      "title": null,
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "CAS 号",
+          "content": "68609-97-2"
+        },
+        {
+          "label": "分子式",
+          "content": "C12~ 14OCH2(CHCH2)O",
+          "suspect": true
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色透明液体"
+        },
+        {
+          "label": "粘度(CPS/25℃)",
+          "content": "4-10"
+        },
+        {
+          "label": "环氧值(Eq/100g)",
+          "content": "0.32-0.35"
+        },
+        {
+          "label": "Organochlorine(Eq/100g)",
+          "content": "≤0.02"
+        },
+        {
+          "label": "无机氯(mg/kg)",
+          "content": "≤0.004"
+        },
+        {
+          "label": "环氧当量(g/Equivalent)",
+          "content": "285-312"
+        },
+        {
+          "label": "色度(APHA)",
+          "content": "≤15"
+        },
+        {
+          "label": "溶解性",
+          "content": "可溶于有机溶剂（如丙酮、甲苯），难溶于水。"
+        },
+        {
+          "label": "1.低粘度与高相容性",
+          "content": "粘度远低于双官能长链稀释剂（如 PPGDGE），与环氧树脂混溶性极佳，不析出、不影响固化进程。"
+        },
+        {
+          "label": "2.强疏水性与耐候性",
+          "content": "长烷基链赋予优异耐水性、耐盐雾与耐化学品性，适合户外 / 潮湿环境应用。"
+        },
+        {
+          "label": "3.温和增韧与低 Tg 效应",
+          "content": "单官能团参与交联，适度降低交联密度，提升固化物韧性与抗冲击性，但 Tg 下降幅度较双官能稀释剂更小。"
+        },
+        {
+          "label": "4.低表面张力",
+          "content": "改善涂料 / 胶粘剂的润湿性与流平性，减少缩孔与针孔。"
+        },
+        {
+          "label": "5.低毒与高闪点",
+          "content": "操作安全性优于小分子环氧稀释剂（如 BGE），适合食品接触级涂料等场景。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "1.高品质地坪涂料、食品级环氧涂料、防腐与绝缘涂料",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "用于船舶、化工设备的重防腐涂料，提升耐盐雾与耐溶剂性；也用于电机、变压器等电气绝缘涂料，增强介电性能与耐潮性。"
+            }
+          ]
+        },
+        {
+          "title": "2.胶粘剂与密封剂",
+          "name": "2",
+          "content": [
+            {
+              "title": "结构胶粘剂: ",
+              "value": "在环氧结构胶中降低粘度、提升浸润性，增强对金属、复合材料、陶瓷等基材的粘接强度与耐老化性、电子密封性。"
+            }
+          ]
+        },
+        {
+          "title": "3.电子电气领域",
+          "name": "3",
+          "content": [
+            {
+              "title": "表面活性剂与中间体: ",
+              "value": "可用于合成非离子表面活性剂、乳化剂，或作为精细化工中间体用于改性胺固化剂、功能树脂的制备。"
+            }
+          ]
+        },
+        {
+          "title": "4.特殊环氧体系",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于无溶剂环氧体系、低温固化环氧配方，平衡工艺性与固化物性能，拓展环氧材料的应用边界。"
+            }
+          ]
+        },
+        {
+          "title": "操作指南：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            }
+          ]
+        },
+        {
+          "title": "储存条件：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "避光、密封保存于阴凉处，避免阳光直射和高温环境。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "hmda": {
+      "title": "分子式",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "分子式",
+          "content": "C₁₃H₂₆N₂"
+        },
+        {
+          "label": "外观",
+          "content": "白色至淡黄色结晶或粉末"
+        },
+        {
+          "label": "沸点",
+          "content": "约120°C（0.1 mmHg下）"
+        },
+        {
+          "label": "熔点",
+          "content": "35~50°C （取决于异构体比例）"
+        },
+        {
+          "label": "溶解性",
+          "content": "易溶于有机溶剂（如乙醇、丙酮），微溶于水。"
+        },
+        {
+          "label": "碱性",
+          "content": "氨基具有碱性，可与酸反应生成盐。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "(1) 固化剂: ",
+              "value": "HMDI、环氧固化剂、聚酰胺材料、电子封装材料、高性能涂料；"
+            },
+            {
+              "title": "(2)聚氨酯: ",
+              "value": "作为扩链剂或交联剂，提升制品硬度、耐热性。"
+            },
+            {
+              "title": "",
+              "value": "(3)光学材料、液晶显示材料、光纤通讯材料、复合材料（如航空航天部件）；"
+            },
+            {
+              "title": "",
+              "value": "(4)透明装甲防弹玻璃、高速列车前挡玻璃、光学镜片、高档氨纶的关键单体。"
+            }
+          ]
+        },
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "(1)与异氰酸酯反应生成聚氨酯；"
+            },
+            {
+              "title": "",
+              "value": "(2)与环氧树脂固化，形成高交联网络；"
+            },
+            {
+              "title": "",
+              "value": "(3)脂环结构赋予其抗UV降解能力，适合户外应用；"
+            }
+          ]
+        },
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "与传统的芳香族二胺化合物相比，HMDA拥有脂环结构，因此具有优异的特殊性能，如耐氧化性好介电常数低、溶解性好、折光指数小、光损耗小、柔韧性较好等。"
+            }
+          ]
+        },
+        {
+          "title": "包装与储存",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "180公斤/铁桶 密封避光，保持阴凉干燥，远离氧化剂和酸类。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "ipda": {
+      "title": "分子式",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "分子式",
+          "content": "C₁₀H₂₂N₂"
+        },
+        {
+          "label": "分子量",
+          "content": "170.29"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色液体，有氨味"
+        },
+        {
+          "label": "沸点",
+          "content": "约247°C"
+        },
+        {
+          "label": "闪点",
+          "content": "117°C"
+        },
+        {
+          "label": "密度",
+          "content": "0.924 g/cm³ (20°C)"
+        },
+        {
+          "label": "粘度",
+          "content": "中等（约18 mPa·s，25°C）"
+        },
+        {
+          "label": "低挥发性",
+          "content": "微溶于水和有机溶剂（如乙醇、丙酮）"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "(1) 固化剂: ",
+              "value": "环氧固化剂、电子封装材料、高性能涂料，特别适用于高耐候性（如船舶、汽车涂料）和高耐化学性（如地坪、管道防腐）的领域。"
+            },
+            {
+              "title": "(2)聚氨酯: ",
+              "value": "作为扩链剂或交联剂，提升制品硬度、耐热性。"
+            },
+            {
+              "title": "(3)特种聚合物、复合材料、医药或农药中间体。",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "title": "包装与储存",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "180公斤/铁桶 密封避光，保持阴凉干燥。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "mxda": {
+      "title": "分子式",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "分子式",
+          "content": "C₈H₁₂N₂"
+        },
+        {
+          "label": "含量",
+          "content": "≥ 99.5%"
+        },
+        {
+          "label": "外观",
+          "content": "无色至淡黄色液体，胺类刺激性气味"
+        },
+        {
+          "label": "沸点",
+          "content": "约247°C"
+        },
+        {
+          "label": "色度(APHA)",
+          "content": "≤ 30 max"
+        },
+        {
+          "label": "闪点",
+          "content": "139°C"
+        },
+        {
+          "label": "密度",
+          "content": "1.048–1.056 (20°C)"
+        },
+        {
+          "label": "水分",
+          "content": "≤ 0.3%"
+        },
+        {
+          "label": "AHEW活泼氢当量",
+          "content": "34 g/eq"
+        },
+        {
+          "label": "胺值(mgKOH/g)",
+          "content": "824"
+        },
+        {
+          "label": "粘度",
+          "content": "6.8（约18 mPa·s，25°C）"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "环氧固化剂: ",
+              "value": "MXDA作为高性能固化剂，粘度低，常温可固化，分子结构中的苯环赋予固化物优于乙烯胺更好的耐热性能，化学稳定性和机械强度，广泛应用于涂料、胶粘剂、复合材料（如风电叶片、汽车部件）等领域。"
+            },
+            {
+              "title": "聚酰胺合成: ",
+              "value": "用于生产耐高温聚酰胺（如PA-MXD6），适用于食品包装薄膜、电子元件等。"
+            },
+            {
+              "title": "医药与农药中间体: ",
+              "value": "合成药物或农用化学品的关键原料。"
+            },
+            {
+              "title": "其他领域: ",
+              "value": "橡胶助剂、染料、表面活性剂等。"
+            }
+          ]
+        },
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "毒性：",
+              "value": "对人体有刺激性，可能引起过敏或灼伤。"
+            },
+            {
+              "title": "操作指南：",
+              "value": "需佩戴手套、护目镜和防毒面具，确保通风良好。"
+            },
+            {
+              "title": "储存条件：",
+              "value": "避光、密封保存于阴凉处。"
+            }
+          ]
+        },
+        {
+          "title": "包装与储存",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "180公斤/铁桶 密封避光，保持阴凉干燥。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    },
+    "pentamethylenediamine": {
+      "title": "化学式",
+      "detailComponent": "HmDescriptions",
+      "descriptions": [
+        {
+          "label": "化学式",
+          "content": "C₅H₁₂N₂"
+        },
+        {
+          "label": "外观",
+          "content": "无色粘稠液体或低熔点固体（取决于异构体）"
+        },
+        {
+          "label": "熔点",
+          "content": "42–43°C"
+        },
+        {
+          "label": "沸点",
+          "content": "178–180°C"
+        },
+        {
+          "label": "物理性质",
+          "content": "易溶于水、乙醇等极性溶剂"
+        },
+        {
+          "label": "化学性质:",
+          "content": ""
+        },
+        {
+          "label": "1,5-戊二胺（尸胺，Cadaverine）",
+          "content": "NH₂-(CH₂)₅-NH₂，由赖氨酸脱羧生成，存在于腐败有机物中，有腐臭味。其他位置异构体（如1,2-、1,3-戊二胺等），但1,5-戊二胺最常见。"
+        },
+        {
+          "label": "碱性",
+          "content": "氨基显碱性，可与酸反应生成盐。"
+        },
+        {
+          "label": "反应性",
+          "content": "参与缩聚反应（如与二羧酸生成聚酰胺）、 Schiff碱形成等。"
+        }
+      ],
+      "table": null,
+      "collapse": [
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "1.生产尼龙54等聚酰胺材料的单体；",
+              "value": ""
+            },
+            {
+              "title": "2.与己二酸缩聚生成聚己二酰己二胺（尼龙-6,6），用于纺织、工程塑料等；",
+              "value": ""
+            },
+            {
+              "title": "3.其他聚合物：如聚氨酯、环氧树脂固化剂；",
+              "value": ""
+            },
+            {
+              "title": "4.化学中间体：用于合成染料、药物等",
+              "value": ""
+            },
+            {
+              "title": "5.作为前体合成生物碱或其他药物分子。",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "title": "",
+          "name": "1",
+          "content": [
+            {
+              "title": "毒性：",
+              "value": "对皮肤、眼睛有刺激性。"
+            },
+            {
+              "title": "操作指南：",
+              "value": "需佩戴手套、护目镜等防护装备，保持通风。"
+            },
+            {
+              "title": "储存条件：",
+              "value": "避光、密封保存于阴凉处，远离火源。"
+            }
+          ]
+        }
+      ],
+      "packaging": null
+    }
+  },
+  "seriesTables": {
+    "chloroetherResin": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "HM型号",
+            "通用型号",
+            "外观",
+            "粘度",
+            "氯含量\n        (%)",
+            "表观密度",
+            "挥发份\n        (%)"
+          ],
+          "rows": [
+            ["HM15", "MP15", "白色粉末", "15±3", "42-46", "0.40±0.05", "MAX0.5"],
+            ["HM25", "MP25", "白色粉末", "25±3", "42-46", "0.40±0.05", "MAX0.5"],
+            ["HM35", "MP35", "白色粉末", "35±3", "42-46", "0.40±0.05", "MAX0.5"],
+            ["HM45", "MP45", "白色粉末", "45±3", "42-46", "0.40±0.05", "MAX0.5"],
+            ["HM60", "MP60", "白色粉末", "60±3", "42-46", "0.40±0.05", "MAX0.5"]
+          ]
+        }
+      ],
+      "collapse": [
+        {
+          "title": "内增塑性：",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "异丁基醚侧链提供内增塑，涂膜柔韧不易因增塑剂迁移变脆。"
+            }
+          ]
+        },
+        {
+          "title": "耐候耐腐：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "双键不易氧化降解，耐光耐候、不易泛黄粉化；耐水、耐酸碱盐、耐化学品渗透。"
+            }
+          ]
+        },
+        {
+          "title": "附着力强：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "醚键易与基材形成氢键，对钢、铝、锌、混凝土等附着力优异。"
+            }
+          ]
+        },
+        {
+          "title": "溶解性佳：",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "易溶于芳烃、酯、酮、乙二醇醚及酯类溶剂，施工便捷。"
+            }
+          ]
+        },
+        {
+          "title": "混容性好：",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "可与醇酸、环氧、沥青等树脂兼容，用于改性提升性能。"
+            }
+          ]
+        },
+        {
+          "title": "1.工业重防腐涂料",
+          "name": "1",
+          "content": [
+            {
+              "title": "海洋工程：",
+              "value": "异丁基醚侧链提供内增塑，涂膜柔韧不易因增塑剂迁移变脆。"
+            }
+          ]
+        },
+        {
+          "title": "2.钢结构防护：",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "桥梁、厂房钢构、输电铁塔，做底漆 / 中间漆 / 面漆，兼顾防腐与装饰，长效防护。"
+            }
+          ]
+        },
+        {
+          "title": "3.化工防腐：",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "储罐、管道、反应釜内衬，耐酸碱盐及有机溶剂，适配苛刻工况。"
+            }
+          ]
+        },
+        {
+          "title": "4.混凝土防护：",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "工业地坪、污水池、地下室，封闭基材、耐化学侵蚀，提升耐久性。"
+            }
+          ]
+        },
+        {
+          "title": "5.高端油墨与印刷：",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "作高档油墨粘结剂（含量 60% - 90%），用于包装、金属、塑料等油墨，色牢度高、附着强、耐候好。"
+            }
+          ]
+        },
+        {
+          "title": "6.道路标线涂料：",
+          "name": "6",
+          "content": [
+            {
+              "title": "",
+              "value": "用于道路标线，要求高耐磨性、高反光性、耐候性好。"
+            }
+          ]
+        },
+        {
+          "title": "7.其他应用：",
+          "name": "7",
+          "content": [
+            {
+              "title": "",
+              "value": "图像接收材料：涂覆于纸张或 PET 膜，制备高端复印 / 打印介质，图像耐热保色性佳。"
+            }
+          ]
+        },
+        {
+          "title": "8.树脂改性：",
+          "name": "8",
+          "content": [
+            {
+              "title": "",
+              "value": "用于醇酸、沥青等树脂改性，提升其附着力、耐候性与防腐能力。"
+            }
+          ]
+        }
+      ]
+    },
+    "cycloaliphaticAmine": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "类型",
+            "色号\n\t\t(G/H)",
+            "粘度\n\t\t(CPS/25℃)",
+            "胺值\n\t\t(mgKOH/g)",
+            "A.H.E.W(AHEW)",
+            "比例\n\t\t(EEW=190)",
+            "凝胶时间\n\t\t(100g/25℃)",
+            "特性",
+            "应用"
+          ],
+          "rows": [
+            [
+              "HM6701",
+              "1",
+              "50-150",
+              "380",
+              "98",
+              "100:51",
+              "25min",
+              "色浅、高光泽、前期操作时间长、后期固化快。",
+              "胺类促进剂、人造植物的雨露"
+            ],
+            [
+              "HM6611",
+              "1",
+              "3000-5000",
+              "300",
+              "185",
+              "100:98",
+              "35min",
+              "气味小、色泽浅、韧性好、操作时间长",
+              "室内装修填缝剂、陶瓷木材粘接。"
+            ],
+            [
+              "HM6613",
+              "2",
+              "30-60",
+              "310-320",
+              "76",
+              "100:40",
+              "85-90min",
+              "85-90min",
+              "Composite materials; Pipe winding; Tank winding; "
+            ],
+            [
+              "HM6614",
+              "2",
+              "30-60",
+              "310-320",
+              "76",
+              "100:40",
+              "85-90min",
+              "85-90min",
+              "Composite materials; Pipe winding; Tank winding; "
+            ],
+            [
+              "HM6615",
+              "3",
+              "300-500",
+              "260-265",
+              "95",
+              "100:50",
+              "30-35min",
+              "30-35min",
+              "Epoxy topcoat for flooring  Electronic potting adhesive "
+            ],
+            [
+              "HM6616",
+              "3",
+              "250-400",
+              "270-280",
+              "190",
+              "100:100",
+              "3-4h",
+              "3-4h",
+              "Jewelry adhesive  Flexible LED strip"
+            ],
+            [
+              "HM6617",
+              "1",
+              "50-150",
+              "320-330",
+              "96",
+              "100:50",
+              "3-4h",
+              "3-4h",
+              "Jewelry adhesive; Electronic potting compound; (FRP) products"
+            ],
+            [
+              "HM6618",
+              "1",
+              "50-150",
+              "320-330",
+              "96",
+              "100:50",
+              "7-8h",
+              "7-8h",
+              "Epoxy topcoat for flooring  Electronic potting adhesive "
+            ],
+            [
+              "HM6619",
+              "2",
+              "300-500",
+              "280-290",
+              "96",
+              "100:50",
+              "60-70min",
+              "60-70min",
+              "Self-leveling epoxy floor topcoat  Epoxy casting material"
+            ],
+            [
+              "HM6620",
+              "1",
+              "5-15",
+              "450-470",
+              "47",
+              "100:25",
+              "6-7h",
+              "6-7h",
+              "Composite materials; Pipe winding; Tank winding; "
+            ]
+          ]
+        }
+      ],
+      "collapse": []
+    },
+    "highPurity": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "HM型号",
+            "化学名",
+            "色号\n\t\t(APHA)",
+            "粘度\n\t\t(mPa.s/25℃)",
+            "纯度\n\t\t(%)",
+            "总氯(ppm)",
+            "备注"
+          ],
+          "rows": [
+            [
+              "HM501",
+              "丁基缩水甘油醚",
+              "MAX15",
+              "MAX3",
+              "Min99.6",
+              "MAX200",
+              "用于绝缘材料、电子灌封、电工浇注等领域。"
+            ],
+            [
+              "HM620",
+              "1,4-丁二醇单缩水甘油醚",
+              "MAX30",
+              "MAX20",
+              "Min99.5",
+              "MAX200",
+              "用于绝缘材料、电子灌封、电工浇注、汽车漆。"
+            ],
+            [
+              "HM621",
+              "1,4-丁二醇二缩水甘油醚",
+              "MAX20",
+              "-----",
+              "Min99.0",
+              "MAX800",
+              "无溶剂涂料、层压、胶粘剂、复合材料等环氧体系"
+            ],
+            [
+              "HM710",
+              "烯丙基缩水甘油醚",
+              "MAX20",
+              "-----",
+              "Min99.5",
+              "MAX200",
+              "分子内含有碳碳双键和环氧键 主要用于合成硅烷偶联剂，\n还可用作纤维改性剂、氯化有机物的稳定剂"
+            ],
+            [
+              "HM712",
+              "异丙基缩水甘油醚",
+              "MAX20",
+              "MAX5",
+              "Min99.0",
+              "-----",
+              "用作环氧树脂的稀释剂，有机化合物的稳定剂，以及合成醚、酯的中间体。"
+            ],
+            [
+              "HM715",
+              "苯基缩水甘油醚",
+              "MAX50",
+              "MAX6",
+              "Min98.0",
+              "MAX2000",
+              "用于涂料、电子电器、胶粘剂，还可用于制备改性胺固化剂"
+            ],
+            [
+              "HM716",
+              "辛基缩水甘油醚",
+              "MAX20",
+              "MAX5",
+              "Min99.5",
+              "MAX200",
+              "用于涂料、电子灌封和湿式浸渍积层等"
+            ]
+          ]
+        }
+      ],
+      "collapse": []
+    },
+    "hmEpoxyResin": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "HM型号",
+            "通用型号",
+            "外观",
+            "色号",
+            "环氧当量\n        (g/eq)",
+            "粘度\n        (mPa.s/25℃)",
+            "水解氯\n        (ppm)",
+            "无机氯\n        (ppm)",
+            "主要特性",
+            "主要用途"
+          ],
+          "rows": [
+            [
+              "HM128E",
+              "E51",
+              "无色透明液体",
+              "MAX10",
+              "184-190",
+              "12000-14000",
+              "MAX500",
+              "MAX5",
+              "电子级别树脂",
+              "电子灌封胶"
+            ],
+            [
+              "HM128R",
+              "E51",
+              "无色透明液体",
+              "MAX10",
+              "184-194",
+              "12000-16000",
+              "MAX500",
+              "MAX5",
+              "低结晶树脂",
+              "涂料 胶粘剂"
+            ],
+            [
+              "HM128S",
+              "E51",
+              "无色透明液体",
+              "MAX10",
+              "200-220",
+              "20000-25000",
+              "MAX500",
+              "MAX5",
+              "不结晶树脂",
+              "涂料 胶粘剂"
+            ],
+            [
+              "HM127E",
+              "E51",
+              "无色透明液体",
+              "MAX10",
+              "176-185",
+              "8000-10000",
+              "MAX100",
+              "MAX3",
+              "电子级别树脂",
+              "电子灌封胶"
+            ],
+            [
+              "HM134",
+              "E42",
+              "半固 态",
+              "",
+              "230-260",
+              "-----",
+              "MAX500",
+              "MAX50",
+              "半固态，粘接强度好",
+              "浇铸料 涂料 胶粘剂"
+            ],
+            [
+              "HM136",
+              "E42",
+              "半固 态",
+              "",
+              "230-260",
+              "-----",
+              "MAX500",
+              "MAX50",
+              "半固态，粘度更高",
+              "浇铸料 涂料 胶粘剂"
+            ],
+            [
+              "HM104",
+              "E12",
+              "固态",
+              "",
+              "750-950",
+              "-----",
+              "MAX200",
+              "MAX100",
+              "粘接强度高、韧性好",
+              "防腐涂料、 涂料、粉末涂料"
+            ],
+            [
+              "HM104R",
+              "E12",
+              "固态",
+              "",
+              "900-1000",
+              "-----",
+              "MAX1000",
+              "MAX100",
+              "粘接强度高、韧性好",
+              "防腐涂料、 涂料、粉末涂料"
+            ],
+            [
+              "HM104E",
+              "E12",
+              "固态",
+              "",
+              "750-950",
+              "-----",
+              "MAX200",
+              "MAX800",
+              "纯度高 分子量分布窄",
+              "电泳涂料 粉末涂料"
+            ],
+            [
+              "HM109",
+              "E03",
+              "固态",
+              "",
+              "2500-4000",
+              "-----",
+              "MAX500",
+              "-----",
+              "粘接强度更高，韧性更好",
+              "电泳涂料 粉末涂料"
+            ],
+            [
+              "HM106",
+              "E06",
+              "固态",
+              "",
+              "1700-2500",
+              "-----",
+              "MAX800",
+              "MAX10",
+              "分子量大、纯度 高",
+              "防腐涂料 电泳 粉末涂料"
+            ]
+          ]
+        },
+        {
+          "columns": [
+            "HM型号",
+            "溶剂",
+            "粘度\n        (mPa.s/25℃)",
+            "色号",
+            "环氧当量\n        (g/eq)",
+            "主要用途"
+          ],
+          "rows": [
+            ["HM126-90", "丙酮", "------", "MAX10", "200-240", "电子、复合材料"],
+            ["HM901-60", "二甲苯、丁醇", "------", "MAX10", "450-550", "涂料"]
+          ]
+        }
+      ],
+      "collapse": []
+    },
+    "lowhalogen": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "HM型号",
+            "化学名",
+            "色号\n\t\t(APHA)",
+            "粘度\n\t\t(mPa.s/25℃)",
+            "环氧值\n\t\t(eq/100g)",
+            "无机氯\n\t\t(mg/kg)",
+            "易皂化氯\n\t\t(%)",
+            "总氯\n\t\t(ppm)",
+            "备注"
+          ],
+          "rows": [
+            [
+              "HM201",
+              "聚丙二醇二缩水甘油醚",
+              "MAX70",
+              "25-40",
+              "0.28-0.35",
+              "MAX50",
+              "MAX0.3",
+              "MAX4000",
+              "适用于电子电器等绝缘材料，也可用于电子化学品和汽车电泳漆。"
+            ],
+            [
+              "HM202",
+              "对叔丁基苯基缩水甘油醚",
+              "MAX1G",
+              "15~30",
+              "0.44-0.48",
+              "MAX20",
+              "-----",
+              "MAX200",
+              "涂料、层压、电子封装、形成较硬的固化产品，提高胶粘剂等环氧体系。"
+            ],
+            [
+              "HM621",
+              "1,6- 己二醇二缩水甘油醚",
+              "MAX20",
+              "10~15",
+              "Min0.85",
+              "MAX5",
+              "MAX0.1",
+              "MAX2500",
+              "无溶剂涂料、层压、胶粘剂、复合材料等环氧体系"
+            ],
+            [
+              "HM635",
+              "聚丙二醇二缩水甘油醚",
+              "MAX60",
+              "15~25",
+              "0.74-0.85",
+              "MAX20",
+              "MAX0.2",
+              "MAX3000",
+              "增韧性活性稀释剂，可用泛用于无溶剂涂料、胶黏剂"
+            ],
+            [
+              "HM661",
+              "三羟甲基丙烷三缩水甘油醚",
+              "MAX40",
+              "100~150",
+              "0.71-0.78",
+              "MAX20",
+              "MAX0.3",
+              "MAX3000",
+              "航空黏胶剂 水性薄膜环 氧涂料固化剂"
+            ],
+            [
+              "HM810",
+              "叔碳酸缩水甘油酯",
+              "MAX30",
+              "10~40",
+              "0.67-0.83",
+              "MAX20",
+              "-----",
+              "MAX1000",
+              "用于涂料、油漆、染料等面漆和修补漆等产品。"
+            ],
+            [
+              "HM819",
+              "新戊二醇二缩水甘油醚",
+              "MAX20",
+              "MAX5",
+              "Min99.5",
+              "MAX20",
+              "-----",
+              "MAX3000",
+              "用于复合材料、防压、胶粘剂、透明环氧体系LED 及电工浇注成型的环氧体系。"
+            ],
+            [
+              "HM820",
+              "1,4- 环己烷二甲醇二缩水甘油醚",
+              "MAX50",
+              "MAX80",
+              "0.61-0.71",
+              "-----",
+              "-----",
+              "MAX1000",
+              "高固相涂层、高性能环氧胶浆、电气及电子粘合剂、灌封剂、光刻胶以及结构胶粘剂等领域"
+            ]
+          ]
+        }
+      ],
+      "collapse": []
+    },
+    "monodiandmulti": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "HM型号",
+            "化学名",
+            "色号\n\t\t(APHA)",
+            "粘度\n\t\t(mPa.s/25℃)",
+            "环氧值\n\t\t(eq/100g)",
+            "无机氯\n\t\t(mg/kg)",
+            "主要特性"
+          ],
+          "rows": [
+            [
+              "HM501",
+              "丁基缩水甘油醚",
+              "MAX20",
+              "Max2",
+              "0.63-0.68",
+              "MAX20",
+              "用于绝缘材料、浸渍料、无溶剂型涂料、胶粘剂、电子灌封、电工浇注等领域。"
+            ],
+            [
+              "HM694",
+              "对叔丁基苯基缩水甘油醚",
+              "MAX60",
+              "15-35",
+              "0.4-0.45",
+              "MAX20",
+              "用于 涂 料、层 压、电子封装、胶粘剂等环氧体系。提高固化物的介电性能。"
+            ],
+            [
+              "HM746",
+              "辛基缩水甘油醚",
+              "MAX20",
+              "2-10",
+              "0.4-0.45",
+              "MAX20",
+              "用于涂料、电子灌封和湿式浸渍积层，提高柔韧性 ; 用于浇注缠绕成型的电器产品。"
+            ],
+            [
+              "HM747",
+              "癸基缩水甘油醚",
+              "MAX20",
+              "2-10",
+              "0.36-0.41",
+              "MAX20",
+              "用于地坪涂料、灌封和湿式浸渍积层，提高柔韧性"
+            ],
+            [
+              "HM749",
+              "碳十二烷基缩水甘油醚",
+              "MAX30",
+              "4-10",
+              "0.32-0.37",
+              "MAX20",
+              "食品级环氧涂料的稀释，用作环氧灌封料、浇注料、胶粘剂、绝缘 浸渍、地坪涂料等"
+            ],
+            [
+              "HM754",
+              "碳八至十烷基缩水甘油醚",
+              "MAX20",
+              "3-8",
+              "0.4-0.45",
+              "MAX20",
+              "用作环氧灌封料、浇注料、胶粘剂、绝缘浸渍、地坪涂料等"
+            ],
+            [
+              "HM755",
+              "碳十二至十三烷基缩水甘油醚",
+              "MAX25",
+              "6-10",
+              "0.34-0.37",
+              "MAX20",
+              "用作环氧灌封料、浇注料、胶粘剂、绝缘浸渍、地坪涂料等"
+            ],
+            [
+              "HM756",
+              "腰果酚缩水甘油醚",
+              "-------",
+              "40-60",
+              "0.25-0.29",
+              "MAX200",
+              "脂肪族和芳香族环氧树脂相容性好，有效改善涂料的性能，降低涂料成本 ; 适合于高固体份涂料、电子灌封材料等环氧体系。"
+            ],
+            [
+              "HM305",
+              "聚乙二醇二缩水甘油醚",
+              "MAX40",
+              "25-45",
+              "0.50-0.55",
+              "MAX50",
+              "环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂，还可用于水性环氧"
+            ],
+            [
+              "HM316",
+              "三乙二醇二缩水甘油醚",
+              "MAX40",
+              "25-45",
+              "0.57-0.62",
+              "MAX50",
+              "可用于配制各种环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂"
+            ],
+            [
+              "HM308",
+              "二丙二醇二缩水甘油醚",
+              "MAX50",
+              "25-45",
+              "0.52-0.57",
+              "MAX20",
+              "用于配制各种环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂"
+            ],
+            [
+              "HM330",
+              "1,4- 环己烷二甲醇二缩水甘油醚",
+              "MAX50",
+              "45-70",
+              "0.60-0.64",
+              "MAX20",
+              "是一种双官能团、耐候型环氧树脂活性稀释剂，与环氧树脂混合使用，降低收缩率，还可以提高环氧树脂的耐候性。"
+            ],
+            [
+              "HM394",
+              "间苯二酚二缩水甘油醚",
+              "-------",
+              "40~100",
+              "0.78-0.85",
+              "MAX100",
+              "反应活性较高，固化快，交联密度高，比用其他稀释剂具有更好的性能。"
+            ],
+            [
+              "HM333",
+              "丙三醇三缩水甘油醚",
+              "MAX50",
+              "100~350",
+              "0.64-0.69",
+              "MAX20",
+              "用作环氧树脂的反应性稀释剂、纤维防皱处理剂等。适用于电子灌封、涂料、建筑 胶 及 胶粘剂等"
+            ],
+            [
+              "HM370",
+              "丙氧基甘油三缩水甘油醚",
+              "-------",
+              "250~450",
+              "0.15-0.18",
+              "MAX50",
+              "用于复合材料、防腐涂料、涂料、胶粘剂等对于韧性要求高的环氧体系"
+            ],
+            [
+              "HM336",
+              "三羟甲基丙烷三缩水甘油醚",
+              "MAX40",
+              "100~200",
+              "0.69-0.75",
+              "MAX20",
+              "适 用于电子灌封、涂料、建筑结构胶、人造大理石等"
+            ],
+            [
+              "HM371",
+              "季戊四醇四缩水甘油醚",
+              "MAX300",
+              "200-700",
+              "0.58-0.80",
+              "MAX50",
+              "用于配制各种环氧树脂浇注料、无溶剂涂料、浸渍胶、滴浸胶及胶粘剂"
+            ]
+          ]
+        }
+      ],
+      "collapse": []
+    },
+    "novolacEpoxyResin": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "HM型号",
+            "通用型号",
+            "外观",
+            "色号",
+            "环氧当量\n        (g/eq)",
+            "软化点\n        (℃)",
+            "水解氯\n        (ppm)",
+            "无机氯\n        (ppm)",
+            "挥发份\n        (%)"
+          ],
+          "rows": [
+            [
+              "HM51",
+              "F51",
+              "淡黄色透明液体",
+              "MAX5",
+              "170-190",
+              "25-30",
+              "MAX30",
+              "MAX5",
+              "MAX1.0"
+            ],
+            ["HM44", "F44", "淡黄色透明液体", "MAX5", "175-190", "30-35", "MAX50", "MAX5", "MAX1.0"]
+          ]
+        }
+      ],
+      "collapse": [
+        {
+          "title": "1. 半导体封装（最主要应用）",
+          "name": "1",
+          "content": [
+            {
+              "title": "应用场景：",
+              "value": "集成电路（IC）、芯片的塑封料（EMC）。"
+            },
+            {
+              "title": "作用：",
+              "value": "CNE（邻甲酚醛）是主流材料，提供高耐热性以应对芯片发热，同时具有优良的电气绝缘性和低吸水率，保护芯片不受潮。"
+            }
+          ]
+        },
+        {
+          "title": "2. 覆铜板与 PCB 板（电子级）",
+          "name": "2",
+          "content": [
+            {
+              "title": "应用场景：",
+              "value": "高性能印刷电路板（特别是高频板、高Tg板）。"
+            },
+            {
+              "title": "作用：",
+              "value": "作为覆铜板的基体树脂，保证电路板在高温焊接（无铅焊锡）时不爆板、不分层。"
+            }
+          ]
+        },
+        {
+          "title": "3. 航空航天复合材料",
+          "name": "3",
+          "content": [
+            {
+              "title": "应用场景：",
+              "value": "飞机机翼、机身结构件、火箭发动机外壳。"
+            },
+            {
+              "title": "作用：",
+              "value": "碳纤维增强复合材料的基体。需要在高温下保持极高的强度和模量。"
+            }
+          ]
+        },
+        {
+          "title": "4. 耐温防腐涂料",
+          "name": "4",
+          "content": [
+            {
+              "title": "应用场景：",
+              "value": "烟囱内壁、高温管道、化工反应釜内衬。"
+            },
+            {
+              "title": "作用：",
+              "value": "特别是 F-51，常与煤焦油或其他树脂混合，用于耐强酸、强碱和高温的重防腐环境。"
+            }
+          ]
+        },
+        {
+          "title": "5. 金刚石砂轮 / 磨具",
+          "name": "5",
+          "content": [
+            {
+              "title": "应用场景：",
+              "value": "超硬材料磨具。"
+            },
+            {
+              "title": "作用：",
+              "value": "酚醛环氧作为结合剂，能牢固把持金刚石颗粒，且耐热性好，磨削时不易软化脱落。"
+            }
+          ]
+        }
+      ]
+    },
+    "phenalkamine": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "类型",
+            "外观",
+            "粘度\n\t\t(CPS/25℃)",
+            "胺值\n\t\t(mgKOH/g)",
+            "A.H.E.W(AHEW)",
+            "比例\n\t\t(EEW=190)",
+            "凝胶时间\n\t\t(100g/25℃)",
+            "应用"
+          ],
+          "rows": [
+            [
+              "HM6501",
+              "Yellow transparent liquid",
+              "3000-4000",
+              "270-290",
+              "144",
+              "100:75",
+              "30-50min",
+              "Multiple epoxy anti-corrosion coatings"
+            ],
+            [
+              "HM6502",
+              "Orange transparent liquid",
+              "20000-30000",
+              "300-320",
+              "130",
+              "100:65",
+              "70-80min",
+              "Multiple epoxy anti-corrosion coatings"
+            ],
+            [
+              "HM6503",
+              "Red transparent liquid",
+              "10000-20000",
+              "220-300",
+              "196",
+              "100:100",
+              "20-40min",
+              "Epoxy flooring, Adhesives"
+            ],
+            [
+              "HM6504",
+              "Dark brown liquid",
+              "1000-2000",
+              "282-320",
+              "198",
+              "100:100",
+              "20-40min",
+              "Epoxy flooring, Adhesives"
+            ],
+            [
+              "HM6505",
+              "Dark brown liquid",
+              "8000-15000",
+              "250-320",
+              "174",
+              "100:100",
+              "30-40min",
+              "Epoxy flooring, Adhesives"
+            ],
+            [
+              "HM6506",
+              "Black liquid",
+              "5000-1500",
+              "270-280",
+              "196",
+              "100:100",
+              "15-25min",
+              "Epoxy flooring, Electronic potting adhesive"
+            ],
+            [
+              "HM6507",
+              "Brown liquid",
+              "2000-4000",
+              "250-280",
+              "195",
+              "100:100",
+              "15-25min",
+              "Stone casting, Epoxy flooring"
+            ],
+            [
+              "HM6508",
+              "Orange-red liquid",
+              "10000-15000",
+              "180-230",
+              "151",
+              "100:80",
+              "40-50min",
+              "Multiple epoxy anti-corrosion coatings"
+            ]
+          ]
+        }
+      ],
+      "collapse": []
+    },
+    "polyetheramine": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "类型",
+            "色号\n\t\t(G/H)",
+            "粘度\n\t\t(CPS/25℃)",
+            "胺值\n\t\t(mgKOH/g)",
+            "A.H.E.W(AHEW)",
+            "比例\n\t\t(EEW=190)",
+            "Relative Density\n\t\t(25℃)",
+            "凝胶时间\n\t\t(100g/25℃)",
+            "应用"
+          ],
+          "rows": [
+            [
+              "HM6610",
+              "2",
+              "100-200",
+              "260-280",
+              "95",
+              "100:50",
+              "1.00",
+              "40-50min",
+              "Epoxy topcoat for flooring  Electronic potting adhesive"
+            ],
+            [
+              "HM6611",
+              "2",
+              "50-100",
+              "295-300",
+              "87",
+              "100:46",
+              "0.95",
+              "75-80min",
+              "Self-leveling epoxy floor topcoat  Epoxy casting material"
+            ],
+            [
+              "HM6613",
+              "2",
+              "30-60",
+              "310-320",
+              "76",
+              "100:40",
+              "0.95",
+              "85-90min",
+              "Composite materials; Pipe winding; Tank winding; "
+            ],
+            [
+              "HM6614",
+              "2",
+              "30-60",
+              "310-320",
+              "76",
+              "100:40",
+              "0.95",
+              "85-90min",
+              "Composite materials; Pipe winding; Tank winding; "
+            ],
+            [
+              "HM6615",
+              "3",
+              "300-500",
+              "260-265",
+              "95",
+              "100:50",
+              "1.03",
+              "30-35min",
+              "Epoxy topcoat for flooring  Electronic potting adhesive"
+            ],
+            [
+              "HM6616",
+              "3",
+              "250-400",
+              "270-280",
+              "190",
+              "100:100",
+              "1.02",
+              "3-4h",
+              "Jewelry adhesive  Flexible LED strip"
+            ],
+            [
+              "HM6617",
+              "1",
+              "50-150",
+              "320-330",
+              "96",
+              "100:50",
+              "0.98",
+              "3-4h",
+              "Jewelry adhesive; Electronic potting compound; (FRP) products"
+            ],
+            [
+              "HM6618",
+              "1",
+              "50-150",
+              "320-330",
+              "96",
+              "100:50",
+              "0.98",
+              "7-8h",
+              "Epoxy topcoat for flooring  Electronic potting adhesive"
+            ],
+            [
+              "HM6619",
+              "2",
+              "300-500",
+              "280-290",
+              "96",
+              "100:50",
+              "1.00",
+              "60-70min",
+              "Self-leveling epoxy floor topcoat  Epoxy casting material"
+            ],
+            [
+              "HM6620",
+              "1",
+              "5-15",
+              "450-470",
+              "47",
+              "100:25",
+              "0.94",
+              "6-7h",
+              "Composite materials; Pipe winding; Tank winding; "
+            ]
+          ]
+        }
+      ],
+      "collapse": []
+    },
+    "solventborne": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "HM型号",
+            "固含量",
+            "色号\n\t\tGardner",
+            "羟值OH\n        value(solids)",
+            "溶剂",
+            "粘度\n        (mPa.s/25℃)",
+            "酸值\n        (mgKOH/g)",
+            "主要特性",
+            "主要用途"
+          ],
+          "rows": [
+            [
+              "HM8150",
+              "50",
+              "MAX1",
+              "MAX50",
+              "XYL",
+              "210-15S",
+              "MAX2",
+              "CAB相容性好、耐候性强",
+              "面漆、汽车漆"
+            ],
+            [
+              "HM8150E",
+              "50",
+              "MAX1",
+              "MAX75",
+              "BAC",
+              "10000-18000",
+              "MAX6",
+              "硬度高、与CAB相容性佳",
+              "双组份塑胶漆"
+            ],
+            [
+              "HM8150S",
+              "50",
+              "MAX1",
+              "MAX50",
+              "XYL",
+              "600-800",
+              "MAX8",
+              "CAB相容性好、耐候性强",
+              "面漆、汽车漆"
+            ],
+            [
+              "HM8160",
+              "60",
+              "MAX1",
+              "MAX110",
+              "XYL",
+              "4000-6000",
+              "MAX8",
+              "高光泽、高丰满度、流平性好",
+              "PU面漆、底漆"
+            ],
+            [
+              "HM8160E",
+              "60",
+              "MAX1",
+              "MAX90",
+              "XYL",
+              "2000-2500",
+              "MAX5",
+              "高光泽、高丰满度、耐化学好",
+              "船舶漆、工业漆"
+            ],
+            [
+              "HM8160S",
+              "60",
+              "MAX1",
+              "MAX65",
+              "XYL",
+              "1000-2000",
+              "MAX5",
+              "附着力、颜色润湿性佳",
+              "PU塑胶、金属漆、实色漆"
+            ],
+            [
+              "HM8160K",
+              "60",
+              "MAX1",
+              "MAX80",
+              "XYL",
+              "1000-2000",
+              "MAX8",
+              "硬度高、干燥快、相容性好",
+              "工业防腐漆、金属、塑胶、木器漆"
+            ],
+            [
+              "HM8170",
+              "70",
+              "MAX1",
+              "MAX110",
+              "XYL",
+              "1000-2000",
+              "MAX8",
+              "高固含、丰满度好、流平性佳",
+              "双组份PU塑胶漆"
+            ],
+            [
+              "HM8170E",
+              "70",
+              "MAX1",
+              "MAX140",
+              "BAC",
+              "6000-7000",
+              "MAX10",
+              "高固含、干燥快、耐化学好",
+              "双组份塑胶漆"
+            ],
+            [
+              "HM8170S",
+              "70",
+              "MAX1",
+              "MAX100",
+              "XYL",
+              "2000-4000",
+              "MAX1",
+              "丰满度高、润湿分散好",
+              "工业漆、集装箱漆"
+            ],
+            [
+              "HM8180",
+              "80",
+              "MAX2",
+              "MAX80",
+              "BAC",
+              "6000-8000",
+              "MAX10",
+              "高光泽、丰满度、润湿分散佳",
+              "双组份聚氨酯涂料"
+            ],
+            [
+              "HM8180E",
+              "80",
+              "MAX2",
+              "MAX120",
+              "BAC",
+              "5000-6000",
+              "MAX6",
+              "耐候性、耐黄变性好、相容性优",
+              "双组份PU塑胶漆"
+            ]
+          ]
+        }
+      ],
+      "collapse": [
+        {
+          "title": "1.汽车涂料 (Automotive Coatings)",
+          "name": "1",
+          "content": [
+            {
+              "title": "原厂漆 (OEM)：",
+              "value": "用于汽车车身的面漆（Basecoat/Clearcoat）。"
+            },
+            {
+              "title": "清漆层：",
+              "value": "要求极高的透明度、耐候性和抗划伤性。羟基丙烯酸树脂与脂肪族异氰酸酯配合，提供优异的保光保色性。"
+            },
+            {
+              "title": "汽车修补漆 (Refinish)：",
+              "value": "由于修补漆通常在常温或低温烘烤下固化，需要树脂具有较好的低温反应活性。"
+            }
+          ]
+        },
+        {
+          "title": "2.汽车零部件涂料 (Automotive Components)",
+          "name": "2",
+          "content": [
+            {
+              "title": "",
+              "value": "除了车身，汽车内部和外部的各种零部件也大量使用此类树脂。"
+            }
+          ]
+        },
+        {
+          "title": "3.工业防腐涂料 (Industrial Anti-corrosion Coatings)",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "用于对耐候性和装饰性都有要求的户外钢结构。"
+            },
+            {
+              "title": "工程机械：",
+              "value": "挖掘机、起重机、农业机械的表面涂装。要求涂层在户外恶劣环境下长期不粉化、不褪色。"
+            }
+          ]
+        },
+        {
+          "title": "4.木器涂料 (Wood Coatings)",
+          "name": "4",
+          "content": [
+            {
+              "title": "高端家具：",
+              "value": "钢琴漆、高档橱柜、实木门。利用其高固含、高丰满度的特点，做出类似镜面的效果。"
+            },
+            {
+              "title": "地坪漆: ",
+              "value": "要求高硬度、高耐磨性和耐酒精、耐烫性能。"
+            },
+            {
+              "title": "乐器：",
+              "value": "吉他、小提琴等乐器的表面涂装，要求极高的透明度和流平性。"
+            }
+          ]
+        },
+        {
+          "title": "5.卷材与预涂金属涂料 (Coil & PPGI Coatings)",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "面漆：应用场景包括建筑外墙板、家电外壳（冰箱、洗衣机外壳）、金属天花板等。要求具有良好的加工成型性（T 弯性能）和抗石击性。"
+            }
+          ]
+        },
+        {
+          "title": "6.塑料涂料 (General Plastic Coatings)",
+          "name": "6",
+          "content": [
+            {
+              "title": "消费电子：",
+              "value": "手机外壳、笔记本电脑外壳、家用电器控制面板。"
+            }
+          ]
+        }
+      ]
+    },
+    "thermoplastic": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "HM型号",
+            "固含量",
+            "色号\n\t\tGardner",
+            "羟值OH\n        value(solids)",
+            "溶剂",
+            "粘度\n        (mPa.s/25℃)",
+            "酸值\n        (mgKOH/g)",
+            "主要特性"
+          ],
+          "rows": [
+            [
+              "HM2140",
+              "40",
+              "MAX1",
+              "Tg:50",
+              "S-100",
+              "800-1000",
+              "MAX4",
+              "分散性好、干燥快、附着力好"
+            ],
+            ["HM2150", "50", "MAX4", "Tg:53", "XYL", "1000-2000", "MAX10", "对PP、OPP附着力好"],
+            [
+              "HM2150E",
+              "50",
+              "MAX1",
+              "Tg:85",
+              "TOL",
+              "3000-4000",
+              "MAX5",
+              "醇溶性好、与NC混溶性好"
+            ],
+            ["HM2150S", "50", "MAX1", "Tg:60", "XYL", "30-40S", "MAX3", "醇溶性好、与NC混溶性好"],
+            ["HM2150K", "50", "MAX1", "Tg:40", "XYL", "10-20S", "MAX3", "高光泽、金属附着力好"],
+            [
+              "HM2150D",
+              "50",
+              "MAX1",
+              "Tg:50",
+              "TOL",
+              "50-60S",
+              "MAX9",
+              "光泽高、硬度好，与NC相容性好"
+            ],
+            [
+              "HM2150L",
+              "50",
+              "MAX1",
+              "Tg:100",
+              "TOL",
+              "15000-20000",
+              "MAX5",
+              "高硬度、耐磨性、耐溶剂"
+            ],
+            ["HM2152", "52", "MAX1", "Tg:60", "TOL", "5000-6000", "MAX6", "密着性佳、耐候性佳"],
+            [
+              "HM2155",
+              "55",
+              "MAX1",
+              "Tg:98",
+              "BAC",
+              "40000-50000",
+              "MAX1",
+              "耐酒精、高Tg，保光性好"
+            ],
+            [
+              "HM2155S",
+              "55",
+              "MAX2",
+              "Tg:62",
+              "TOL",
+              "9000-12000",
+              "MAX6",
+              "光泽高、硬度好，与NC相容性好"
+            ]
+          ]
+        }
+      ],
+      "collapse": [
+        {
+          "title": "1.汽车修补漆 (Automotive Refinish)",
+          "name": "1",
+          "content": [
+            {
+              "title": "中涂底漆 (Surfacer)：",
+              "value": "用于填补原子灰与面漆之间的空隙，提供平整度和附着力。"
+            },
+            {
+              "title": "底色漆 (Basecoat)：",
+              "value": "用于金属闪光漆或素色漆。"
+            },
+            {
+              "title": "单组分面漆：",
+              "value": "用于卡车、巴士或对耐候性要求不极致的车辆。"
+            }
+          ]
+        },
+        {
+          "title": "2.道路标线涂料 (Traffic Road Markings)",
+          "name": "2",
+          "content": [
+            {
+              "title": "溶剂型标线漆：",
+              "value": "在沥青或水泥路面上画车道线。"
+            },
+            {
+              "title": "优势：",
+              "value": "快干性：涂刷后几分钟内即可通车，减少交通拥堵。"
+            }
+          ]
+        },
+        {
+          "title": "3.塑料涂料 (Plastic Coatings)",
+          "name": "3",
+          "content": [
+            {
+              "title": "",
+              "value": "主要用于软质塑料的涂装，PVC 人造革 / 合成革：作为表面处理剂，提供手感、耐磨和耐刮擦性能。ABS/PS 玩具与日用品：如儿童玩具、化妆品包装、圆珠笔杆。"
+            }
+          ]
+        },
+        {
+          "title": "4.建筑外墙涂料 (Architectural Exterior Coatings)",
+          "name": "4",
+          "content": [
+            {
+              "title": "真石漆 / 质感漆的罩面清漆：",
+              "value": "用于真石漆表面，外墙乳胶漆的抗污罩面"
+            }
+          ]
+        },
+        {
+          "title": "5.丝网印刷油墨 (Screen Printing Inks)",
+          "name": "5",
+          "content": [
+            {
+              "title": "塑料丝印油墨：",
+              "value": "用于在 PE、PP、PVC、ABS 等塑料制品上印刷商标和文字。"
+            },
+            {
+              "title": "金属丝印油墨：",
+              "value": "用于铭牌、按键面板的印刷。"
+            }
+          ]
+        },
+        {
+          "title": "6.皮革涂饰剂 (Leather Finishing)",
+          "name": "6",
+          "content": [
+            {
+              "title": "真皮 / 移膜革顶层涂饰：",
+              "value": "7.预涂感光版 (PS 版) 及电子材料"
+            }
+          ]
+        },
+        {
+          "title": "7.预涂感光版 (PS 版) 及电子材料",
+          "name": "7",
+          "content": [
+            {
+              "title": "印刷制版：",
+              "value": "用于平版印刷的感光树脂层的成膜剂。"
+            },
+            {
+              "title": "电子胶粘剂：",
+              "value": "利用其良好的绝缘性和粘接性。"
+            }
+          ]
+        }
+      ]
+    },
+    "thermosetting": {
+      "title": null,
+      "tables": [
+        {
+          "columns": [
+            "HM型号",
+            "固含量",
+            "色号\n\t\tGardner",
+            "羟值OH\n        value(solids)",
+            "溶剂",
+            "粘度\n        (mPa.s/25℃)",
+            "酸值\n        (mgKOH/g)",
+            "主要特性"
+          ],
+          "rows": [
+            [
+              "HM6255",
+              "55",
+              "MAX1",
+              "MAX90",
+              "XYL",
+              "10-15S",
+              "MAX5",
+              "高光泽、丰满度、润湿分散佳"
+            ],
+            ["HM6260", "60", "MAX1", "MAX60", "BSC", "40-70S", "MAX70", "硬度高、附着力强"],
+            ["HM6260E", "60", "MAX1", "MAX100", "XYL", "20-30S", "MAX12", "硬度高、高光泽 粘度低"],
+            [
+              "HM6260S",
+              "60",
+              "MAX1",
+              "MAX100",
+              "XYL",
+              "40-60S",
+              "MAX5",
+              "干燥快、高硬度、颜料润湿性好"
+            ],
+            ["HM6270", "70", "MAX1", "MAX100", "XYL", "20-40S", "MAX10", "高固含、高光泽、低粘度"],
+            ["HM6270E", "70", "MAX1", "MAX90", "XYL", "30-40S", "MAX6", "硬度高，高固含，低粘度"],
+            [
+              "HM6275",
+              "75",
+              "MAX1",
+              "MAX90",
+              "XYL",
+              "2000-3500",
+              "MAX6",
+              "低粘度、高丰满度、高光泽"
+            ],
+            [
+              "HM6280",
+              "80",
+              "MAX1",
+              "MAX100",
+              "BAC",
+              "5000-6000",
+              "MAX10",
+              "高丰满度、颜料润湿性高"
+            ]
+          ]
+        }
+      ],
+      "collapse": [
+        {
+          "title": "1.汽车工业 (Automotive Industry)",
+          "name": "1",
+          "content": [
+            {
+              "title": "",
+              "value": "这是热固性丙烯酸树脂技术含量最高、用量较大的领域。"
+            },
+            {
+              "title": "汽车原厂漆 ：",
+              "value": "底色漆， 金属漆，罩光清漆，汽车修补漆。\n要求在低温或中温下快速固化，同时保持高光泽和丰满度。"
+            },
+            {
+              "title": "汽车零部件：",
+              "value": "保险杠、后视镜、仪表盘等塑料件涂装，要求树脂具有良好的柔韧性和抗冲击性。"
+            }
+          ]
+        },
+        {
+          "title": "2.家用电器与电子产品 (Appliances & Electronics)",
+          "name": "2",
+          "content": [
+            {
+              "title": "家电外壳：",
+              "value": "洗衣机、冰箱、空调、微波炉等外壳，手机外壳、笔记本电脑、智能穿戴设备。"
+            }
+          ]
+        },
+        {
+          "title": "3.卷材与预涂金属涂料 (Coil & PPGI Coatings)",
+          "name": "3",
+          "content": [
+            {
+              "title": "建筑材料：",
+              "value": "彩钢瓦、夹芯板、金属屋面板。"
+            },
+            {
+              "title": "室内装饰：",
+              "value": "金属天花板、卷帘门、防盗门。"
+            }
+          ]
+        },
+        {
+          "title": "4.工程机械与重防腐涂料 (Heavy Machinery & Anti-corrosion)",
+          "name": "4",
+          "content": [
+            {
+              "title": "工程机械：",
+              "value": "挖掘机、推土机、起重机、农业机械。"
+            },
+            {
+              "title": "钢结构防腐：",
+              "value": "桥梁、集装箱、输油管道的面漆。"
+            }
+          ]
+        },
+        {
+          "title": "5.木器家具涂料 (Wood Coatings)",
+          "name": "5",
+          "content": [
+            {
+              "title": "",
+              "value": "UV 固化木器漆，PU 双组分木器漆"
+            }
+          ]
+        },
+        {
+          "title": "6.塑料涂料 (Plastic Coatings)",
+          "name": "6",
+          "content": [
+            {
+              "title": "",
+              "value": "ABS、PS、PC、PP 基材：化妆品瓶盖、玩具、日用品外壳。"
+            }
+          ]
+        }
+      ]
+    },
+    "waterborneAlkydResin": {
+      "title": null,
+      "tables": [
+        {
+          "columns": ["HM型号", "固含量", "外观", "粘度\n\t\tmPa.s/25℃", "PH值 / 酸值", "主要特性"],
+          "rows": [
+            [
+              "HMWA43",
+              "43",
+              "棕色乳液",
+              "4000-15000",
+              "7.0-9.0",
+              "高光泽和丰满度，附着力强，耐水好，防锈性优异"
+            ],
+            [
+              "HMWA43E",
+              "43",
+              "黄色透明乳液",
+              "4000-15000",
+              "7.0-9.0",
+              "水性能好、耐候性好、耐盐雾、适合底面合一漆"
+            ],
+            [
+              "HMWA72",
+              "72",
+              "淡黄色透明乳液",
+              "10000-50000",
+              "酸值 20~24mgKOH/g",
+              "干燥快、硬度强、高光泽、初期耐水好"
+            ],
+            [
+              "HMWA74",
+              "74",
+              "黄色透明乳液",
+              "10000-30000",
+              "7.0-9.0",
+              "高光泽、初期耐水好、降粘快"
+            ],
+            [
+              "HMWA75",
+              "75",
+              "棕红色乳液",
+              "15000-30000",
+              "7.0-9.0",
+              "水性能好、耐候性好、耐盐雾、适合底面合一漆"
+            ],
+            [
+              "HMWA75E",
+              "75",
+              "黄色透明乳液",
+              "15000-40000",
+              "7.0-9.0",
+              "高光泽、丰满度高、防锈性优异"
+            ],
+            ["HMWA75S", "75", "棕红色乳液", "20000-50000", "7.0-9.0", "高光泽、丰满度高 耐候性强"],
+            [
+              "HMWA77",
+              "77",
+              "棕色乳液",
+              "10000-40000",
+              "7.0-9.0",
+              "高颜基比 高光泽 附着力强 耐水好"
+            ]
+          ]
+        }
+      ],
+      "collapse": [
+        {
+          "title": "木器涂料 (Wood Coatings)：",
+          "name": "1",
+          "content": [
+            {
+              "title": "家具漆：",
+              "value": "用于中高端家具的面漆，提供类似钢琴漆的镜面效果。"
+            },
+            {
+              "title": "门窗漆：",
+              "value": "室内木门、护墙板的涂装。"
+            }
+          ]
+        },
+        {
+          "title": "建筑涂料 (Architectural Coatings)：",
+          "name": "2",
+          "content": [
+            {
+              "title": "金属门窗漆：",
+              "value": "铝合金、钢门窗的防锈装饰漆。"
+            },
+            {
+              "title": "护栏与栅栏：",
+              "value": "公园设施、小区围栏的涂装。"
+            }
+          ]
+        },
+        {
+          "title": "工业维护涂料 (Maintenance Coatings)：",
+          "name": "3",
+          "content": [
+            {
+              "title": "农机与工程机械：",
+              "value": "部分农业机械的外观件，要求快干且成本适中。"
+            },
+            {
+              "title": "钢结构：",
+              "value": "厂房梁柱、管道的防锈面漆（通常配套水性防锈底漆）。"
+            },
+            {
+              "title": "五金家电：",
+              "value": "电风扇、电暖器、货架等金属制品的表面涂装。"
+            }
+          ]
+        }
+      ]
+    },
+    "waterborneEpoxyResin": {
+      "title": null,
+      "tables": [
+        {
+          "columns": ["HM型号", "固含量", "外观", "粘度\n\t\tmPa.s/25℃", "环氧当量", "主要特性"],
+          "rows": [
+            [
+              "HMWT40",
+              "40",
+              "白色乳液",
+              "800-1500",
+              "500-550",
+              "稳定性好 漆膜硬度高、附着力优异、良好的柔韧性"
+            ],
+            ["HMWT52", "52", "白色乳液", "1000-4000", "480-520", "快干、硬度高、耐盐雾性能好"],
+            ["HMWT54", "54", "白色乳液", "1000-3000", "500-540", "无VOC 稳定性好、快干、硬度高"],
+            ["HMWT56", "56", "白色乳液", "200-2000", "500-550", "快干、硬度高、易打磨"],
+            ["HMWT64", "64", "白色乳液", "200-2000", "190-210", "无VOC 稳定性好、快干、硬度高"],
+            [
+              "HMWT75",
+              "75",
+              "淡黄色乳液",
+              "8000-15000",
+              "450-540",
+              "高稳定性、漆膜硬度高、附着力优异、光泽度高"
+            ],
+            [
+              "HMWT100",
+              "100",
+              "淡黄色乳液",
+              "28000-14000",
+              "180-210",
+              "无VOC 稳定性好、快干、硬度高"
+            ]
+          ]
+        }
+      ],
+      "collapse": [
+        {
+          "title": "A.地坪涂料 (Floor Coatings)",
+          "name": "1",
+          "content": [
+            {
+              "title": "混凝土密封固化剂：",
+              "value": "用于工厂车间、地下车库，防尘、耐磨。"
+            },
+            {
+              "title": "水性环氧地坪漆：",
+              "value": "相比溶剂型，无溶剂气味，适合通风不良的室内环境。"
+            }
+          ]
+        },
+        {
+          "title": "B.工业防腐涂料 (Industrial Anti-corrosion)",
+          "name": "2",
+          "content": [
+            {
+              "title": "底漆：",
+              "value": "用于钢结构、船舶、管道的防腐底漆。它能渗透进金属表面的微孔，提供 “湿附着力”。"
+            },
+            {
+              "title": "面漆：",
+              "value": "配合颜填料，用于化工设备外壁的防护。"
+            }
+          ]
+        },
+        {
+          "title": "C.建筑涂料与胶粘剂",
+          "name": "3",
+          "content": [
+            {
+              "title": "防水涂料：",
+              "value": "用于桥面防水、屋面防水。"
+            },
+            {
+              "title": "界面剂：",
+              "value": "用于旧墙翻新或混凝土表面处理，增强新老涂层的结合力。"
+            },
+            {
+              "title": "灌浆料：",
+              "value": "用于裂缝修补。"
+            }
+          ]
+        },
+        {
+          "title": "D.木器涂料 (Wood Coatings)",
+          "name": "4",
+          "content": [
+            {
+              "title": "",
+              "value": "用于高端实木家具的底漆和面漆。"
+            }
+          ]
+        },
+        {
+          "title": "E. 复合材料",
+          "name": "5",
+          "content": [
+            {
+              "title": "风电叶片：",
+              "value": "用于叶片的灌注和手糊工艺。"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "nodeContent": {
+    "acrylicResin": {
+      "title": "丙烯酸树脂",
+      "description": "丙烯酸树脂是以丙烯酸酯、甲基丙烯酸酯及苯乙烯等乙烯类单体为主要原料合成的共聚物的总称，是一种重要的高分子材料。丙烯酸树脂透明柔韧，保光、保色性优良，耐候性、耐化学腐蚀、 耐温性优异。是目前涂料、油墨和胶粘剂行业中应用最广泛的树脂之一。",
+      "titleKey": "functionalResin.AcrylicResin",
+      "descriptionKey": "generalPurposeEpoxyResin.AcrylicResin"
+    },
+    "chloroetherResin": {
+      "title": "氯醚树脂",
+      "description": "氯醚树脂全称氯乙烯 - 乙烯基异丁基醚共聚物，通常为 75% 氯乙烯与 25% 乙烯基异丁基醚共聚的白色粉末，核心优势是内增塑、高附着力、耐候耐腐，无需外增塑剂即可兼顾柔韧与稳定，是高性能防腐涂料的优选基料。我公司氯醚树脂采用乳液聚合连续破乳的合成工艺，聚合转化率可达99%以上，聚合结束后体系内残留单体量少。在生产过程中，采用特殊技术进行破乳成粒，降低了树脂中粘附的助剂、杂质。保证成品树脂的纯净度、白度高；流动性、易溶性、耐候性、耐水性、耐碱性好。",
+      "titleKey": "functionalResin.ChloroetherResin",
+      "descriptionKey": "generalPurposeEpoxyResin.ChloroetherResin"
+    },
+    "cycloaliphaticAmine": {
+      "title": "脂环胺固化剂",
+      "description": null,
+      "titleKey": "crossLinkingAgents.CycloaliphaticAmineCuringAgent",
+      "descriptionNote": "original page renders no intro paragraph (verified: chunk references zero i18n value >50 chars for this node) — null is the ORIGINAL state, not a gap",
+      "descriptionKey": null
+    },
+    "epoxyDiluents": {
+      "title": "环氧稀释剂",
+      "description": "环氧稀释剂又称反应性溶剂。既能溶解或分散成膜物质，又能在涂料成膜过程中参与成膜反应，形成不挥发组分而留在涂膜中的一类化合物。主要搭配环氧树脂使用，起到降低环氧树脂粘度的作用，分子内含有环氧基团，能参与固化反应，形成均一体系，还能起到增韧作用。核心分为活性稀释剂（含环氧基团、参与固化成膜）与非活性稀释剂（无环氧基团、仅物理降粘）两大类，选择需平衡降粘效率、固化物性能与环保安全。",
+      "titleKey": "productCenter.epoxyDiluents",
+      "descriptionKey": "epoxyDiluents.EP_1"
+    },
+    "epoxyResin": {
+      "title": "环氧树脂",
+      "description": "环氧树脂（Epoxy Resin）是一类分子中含有两个或两个以上环氧基团的高分子聚合物。由于分子中具有活泼的环氧基团，它们可与多种固化剂发生交联反应形成三维网状结构，从而展现出优异的性能。",
+      "titleKey": "functionalResin.epoxyResin",
+      "descriptionKey": "epoxyResin.EP_1"
+    },
+    "highPurity": {
+      "title": "高纯度活性稀释剂",
+      "description": null,
+      "titleKey": "epoxyDiluents.HighPurityReactiveDiluent",
+      "descriptionNote": "original page renders no intro paragraph (verified: chunk references zero i18n value >50 chars for this node) — null is the ORIGINAL state, not a gap",
+      "descriptionKey": null
+    },
+    "hmEpoxyResin": {
+      "title": "多功能环氧树脂",
+      "description": null,
+      "titleKey": "functionalResin.HMEpoxyResin",
+      "descriptionNote": "original page renders no intro paragraph (verified: chunk references zero i18n value >50 chars for this node) — null is the ORIGINAL state, not a gap",
+      "descriptionKey": null
+    },
+    "lowhalogen": {
+      "title": "低卤素活性稀释剂",
+      "description": null,
+      "titleKey": "epoxyDiluents.Lowhalogenreactivediluent",
+      "descriptionNote": "original page renders no intro paragraph (verified: chunk references zero i18n value >50 chars for this node) — null is the ORIGINAL state, not a gap",
+      "descriptionKey": null
+    },
+    "monodiandmulti": {
+      "title": "单双以及多官能团特种稀释剂",
+      "description": null,
+      "titleKey": "epoxyDiluents.Monodiandmultifunctionalspecialreactivediluents",
+      "descriptionNote": "original page renders no intro paragraph (verified: chunk references zero i18n value >50 chars for this node) — null is the ORIGINAL state, not a gap",
+      "descriptionKey": null
+    },
+    "novolacEpoxyResin": {
+      "title": "酚醛环氧树脂",
+      "description": "酚醛环氧树脂 HM51 又称F型环氧树脂,其分子结构中含有2个以上环氧集团，活性大，其固化物的交联密度大，结构紧密，且耐热性、机械强度、耐化学品性均优于双酚A环氧树脂。使用环氧树脂通用的固化剂即可固化，操作极为方便。HM51即可与双酚A环氧树脂共混以改善制品的耐热性，又可单独应用于对耐热要求高的耐温涂料、F级绝缘漆、浇注料、电气绝缘料、层压板、塑封料、印刷电路配线板及胶粘剂等。",
+      "titleKey": "functionalResin.NovolacEpoxyResin",
+      "descriptionKey": "generalPurposeEpoxyResin.NovolacEpoxyResin"
+    },
+    "phenalkamine": {
+      "title": "酚醛胺固化剂",
+      "description": "酚醛胺固化剂是酚类、醛类与多元胺经曼尼希缩合反应制得的改性胺类固化剂，核心用于环氧树脂固化，兼具快速、低温、潮湿固化、低毒低挥发、耐化学与疏水等特性，在防腐涂料、胶粘剂等领域应用广泛。",
+      "titleKey": "crossLinkingAgents.PhenalkamineCuringAgent",
+      "descriptionKey": "crossLinkingAgents.PhenalkamineContent"
+    },
+    "polyetheramine": {
+      "title": "聚醚胺固化剂",
+      "description": "改性聚醚胺环氧固化剂无色无味，符合绿色环保要求，具有优异的耐黄变性和防腐性。产品粘度低、具有良好的流平性，固化以后附着力强，韧性足，耐水和耐化学性能优异。",
+      "titleKey": "crossLinkingAgents.Polyetheraminecuringagent",
+      "descriptionKey": "crossLinkingAgents.PolyetheramineContent"
+    },
+    "solventborne": {
+      "title": "溶剂型丙烯酸树脂",
+      "description": "溶剂型多元醇丙烯酸树脂（Solvent-borne Polyol Acrylic Resin），通常也被称为羟基丙烯酸树脂，是一种在分子链上含有羟基（-OH）的丙烯酸树脂。它主要通过与含氨基（-NH2）的交联剂（如氨基树脂）或异氰酸酯基（-NCO）的交联剂（如聚氨酯固化剂）发生化学反应，形成高度交联的网状结构涂膜。",
+      "titleKey": "functionalResin.Solventborne",
+      "descriptionKey": "generalPurposeEpoxyResin.SolventborneAcrylicResin"
+    },
+    "thermoplastic": {
+      "title": "热塑性丙烯酸树脂",
+      "description": "热塑性丙烯酸树脂 (Thermoplastic Acrylic Resin) 是指在结构中不含有反应性官能团（如羟基、羧基等），因此在成膜过程中不发生化学反应。它主要依靠溶剂挥发，使高分子链相互缠绕而形成固态涂膜。这种树脂最大的特点是 “干得快”（单组分，无需固化剂）和“可重涂”（可以用溶剂再次溶解）。",
+      "titleKey": "functionalResin.Thermoplastic",
+      "descriptionKey": "generalPurposeEpoxyResin.ThermoplasticAcrylicResin"
+    },
+    "thermosetting": {
+      "title": "热固性丙烯酸树脂",
+      "description": "热固性丙烯酸树脂 (Thermosetting Acrylic Resin) 是指在分子链中含有反应性官能团（如羟基、羧基、环氧基、酰胺基等）的丙烯酸树脂。它必须与特定的交联剂（固化剂）混合，并在加热或催化剂作用下发生交联反应，形成不溶、不熔的网状立体结构。",
+      "titleKey": "functionalResin.Thermosetting",
+      "descriptionKey": "generalPurposeEpoxyResin.ThermosettingAcrylicResin"
+    },
+    "waterborneAlkydResin": {
+      "title": "水性醇酸树脂",
+      "description": "HM 水性醇酸树脂是通过化学改性（引入羧基），使其能够分散或溶解在水中的醇酸树脂。它保留了传统溶剂型醇酸树脂 “丰满度高、光泽好、” 的优点，同时大大降低了 VOC（挥发性有机化合物）的排放，是涂料行业向环保转型的重要产品之一。",
+      "titleKey": "functionalResin.WaterborneAlkydResin",
+      "descriptionKey": "generalPurposeEpoxyResin.WaterborneAlkydResin"
+    },
+    "waterborneEpoxyResin": {
+      "title": "水性环氧树脂",
+      "description": "HM水性环氧树脂 (HM Waterborne Epoxy Resin) 将环氧树脂以微粒、液滴或胶体形式分散在水中而形成的稳定分散体系。与传统的溶剂型环氧树脂相比，它保留了环氧树脂“附着力强、耐化学品性优、机械强度高”的核心优点，同时解决了易燃易爆和环境污染的问题。",
+      "titleKey": "functionalResin.WaterborneEpoxyResin",
+      "descriptionKey": "generalPurposeEpoxyResin.WaterborneEpoxyResin"
+    },
+    "waterborneResin": {
+      "title": "水性树脂",
+      "description": null,
+      "titleKey": "functionalResin.WaterborneResin",
+      "descriptionNote": "original page renders no intro paragraph (verified: chunk references zero i18n value >50 chars for this node) — null is the ORIGINAL state, not a gap",
+      "descriptionKey": null
+    }
+  },
+  "stats": {
+    "products": 31,
+    "hmDescriptions": 25,
+    "hmTable": 6,
+    "unknown": 0,
+    "seriesTables": 14,
+    "seriesSubTables": 1,
+    "nodeContent": 18,
+    "collapsePanels": 211,
+    "suspect": [
+      {
+        "slug": "hm207",
+        "field": "descriptions.分子式",
+        "value": "C3N+6H8N+8ON+3"
+      },
+      {
+        "slug": "hm215",
+        "field": "descriptions.分子式",
+        "value": "C4N+4H8N+8O2N+3"
+      },
+      {
+        "slug": "hmAGE",
+        "field": "descriptions.分子式",
+        "value": "C12~ 14OCH2(CHCH2)O"
+      }
+    ],
+    "collapsePanelsProducts": 166,
+    "collapsePanelsSeries": 45,
+    "collapseInProducts": 166,
+    "collapseInSeries": 45,
+    "seriesPagesWithCollapse": 7,
+    "nodeContentTitled": 18,
+    "nodeContentDescribed": 12,
+    "collapseSegments": 345,
+    "collapseSegmentsTitled": 184,
+    "collapsePanelsMultiSegment": 65
+  }
+}

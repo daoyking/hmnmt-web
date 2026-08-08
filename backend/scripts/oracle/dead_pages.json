@@ -1,0 +1,681 @@
+{
+  "_meta": {
+    "verdict": "UNREACHABLE / DEAD CODE in the original site. NOT part of the product catalogue. Deliberately NOT merged into authoritative.json.",
+    "evidence": [
+      "useBaseData-DYUTwRch.js (the only source of HmTree `data`) contains 55 node paths; none of them is \"waterborne\" / \"aliphaticAmine\" / \"sealing\".",
+      "Product pages are not routed (router has 30 paths, none product-specific); the ONLY way to mount a product page is HmTree @clickNode({path}) -> useComponent.getComponent(path). No tree node => never mounted.",
+      "HmGlobalSearch indexes only the 5 category routes; it contains 0 occurrences of the 3 slugs.",
+      "The 3 chunks are byte-identical clones of each other apart from the component __name; they still carry class=\"highPurity-container\" and the epoxyDiluents HM201..HM820 dataset, i.e. copy-paste leftovers whose content contradicts their own names (waterborne/sealing/aliphaticAmine)."
+    ],
+    "ifAdded": "Merging these into seriesTables/nodeContent would inject 3 catalogue entries that the original site never renders, making the directory LESS 1:1, not more.",
+    "extractedAnyway": "Full verbatim extraction kept here so the decision is auditable and reversible."
+  },
+  "pages": {
+    "waterborne": {
+      "chunk": "waterborne-DoI14D4F.js",
+      "dir": "productCenter/crossLinkingAgents",
+      "title": null,
+      "headingKey": null,
+      "collapse": [],
+      "descriptions": [],
+      "zh": {
+        "tables": [
+          {
+            "columns": [
+              "HM型号",
+              "化学名",
+              "色号(APHA)",
+              "粘度(mPa.s/25℃)",
+              "环氧值(eq/100g)",
+              "无机氯(mg/kg)",
+              "易皂化氯(%)",
+              "总氯(ppm)",
+              "备注"
+            ],
+            "rows": [
+              [
+                "HM201",
+                "聚丙二醇二缩水甘油醚",
+                "MAX70",
+                "25-40",
+                "0.28-0.35",
+                "MAX50",
+                "MAX0.3",
+                "MAX4000",
+                "适用于电子电器等绝缘材料，也可用于电子化学品和汽车电泳漆。"
+              ],
+              [
+                "HM202",
+                "对叔丁基苯基缩水甘油醚",
+                "MAX1G",
+                "15~30",
+                "0.44-0.48",
+                "MAX20",
+                "-----",
+                "MAX200",
+                "涂料、层压、电子封装、形成较硬的固化产品，提高胶粘剂等环氧体系。"
+              ],
+              [
+                "HM621",
+                "1,6- 己二醇二缩水甘油醚",
+                "MAX20",
+                "10~15",
+                "Min0.85",
+                "MAX5",
+                "MAX0.1",
+                "MAX2500",
+                "无溶剂涂料、层压、胶粘剂、复合材料等环氧体系"
+              ],
+              [
+                "HM635",
+                "聚丙二醇二缩水甘油醚",
+                "MAX60",
+                "15~25",
+                "0.74-0.85",
+                "MAX20",
+                "MAX0.2",
+                "MAX3000",
+                "增韧性活性稀释剂，可用泛用于无溶剂涂料、胶黏剂"
+              ],
+              [
+                "HM661",
+                "三羟甲基丙烷三缩水甘油醚",
+                "MAX40",
+                "100~150",
+                "0.71-0.78",
+                "MAX20",
+                "MAX0.3",
+                "MAX3000",
+                "航空黏胶剂 水性薄膜环 氧涂料固化剂"
+              ],
+              [
+                "HM810",
+                "叔碳酸缩水甘油酯",
+                "MAX30",
+                "10~40",
+                "0.67-0.83",
+                "MAX20",
+                "-----",
+                "MAX1000",
+                "用于涂料、油漆、染料等面漆和修补漆等产品。"
+              ],
+              [
+                "HM819",
+                "新戊二醇二缩水甘油醚",
+                "MAX20",
+                "MAX5",
+                "Min99.5",
+                "MAX20",
+                "-----",
+                "MAX3000",
+                "用于复合材料、防压、胶粘剂、透明环氧体系LED 及电工浇注成型的环氧体系。"
+              ],
+              [
+                "HM820",
+                "1,4- 环己烷二甲醇二缩水甘油醚",
+                "MAX50",
+                "MAX80",
+                "0.61-0.71",
+                "-----",
+                "-----",
+                "MAX1000",
+                "高固相涂层、高性能环氧胶浆、电气及电子粘合剂、灌封剂、光刻胶以及结构胶粘剂等领域"
+              ]
+            ]
+          }
+        ]
+      },
+      "en": {
+        "tables": [
+          {
+            "columns": [
+              "HM Model",
+              "Chemical Names",
+              "color(APHA)",
+              "Viscosity(mPa.s/25℃)",
+              "epoxide number(eq/100g)",
+              "Inorganic Chlorine(mg/kg)",
+              "Easily saponifiable chlorine(%)",
+              "Total Chlorine(ppm)",
+              "Remarks"
+            ],
+            "rows": [
+              [
+                "HM201",
+                "Polypropylene glycol diglycidyl ether",
+                "MAX70",
+                "25-40",
+                "0.28-0.35",
+                "MAX50",
+                "MAX0.3",
+                "MAX4000",
+                "Suitable for insulating materials such as electronic and electrical appliances, as well as electronic chemicals and automotive electrophoretic coatings."
+              ],
+              [
+                "HM202",
+                "p-tert-Butylphenyl glycidyl ether",
+                "MAX1G",
+                "15~30",
+                "0.44-0.48",
+                "MAX20",
+                "-----",
+                "MAX200",
+                "Used in coatings, lamination, electronic packaging, forming relatively hard cured products, and improving epoxy systems such as adhesives."
+              ],
+              [
+                "HM621",
+                "1,6-Hexanediol diglycidyl ether",
+                "MAX20",
+                "10~15",
+                "Min0.85",
+                "MAX5",
+                "MAX0.1",
+                "MAX2500",
+                "Solvent-free coatings, lamination, adhesives, composite materials and other epoxy systems."
+              ],
+              [
+                "HM635",
+                "Polypropylene glycol diglycidyl ether",
+                "MAX60",
+                "15~25",
+                "0.74-0.85",
+                "MAX20",
+                "MAX0.2",
+                "MAX3000",
+                "Toughening reactive diluent, widely used in solvent-free coatings and adhesives."
+              ],
+              [
+                "HM661",
+                "Trimethylolpropane triglycidyl ether",
+                "MAX40",
+                "100~150",
+                "0.71-0.78",
+                "MAX20",
+                "MAX0.3",
+                "MAX3000",
+                "Aviation adhesives, curing agents for water-based thin-film epoxy coatings."
+              ],
+              [
+                "HM810",
+                "Glycidyl versatate",
+                "MAX30",
+                "10~40",
+                "0.67-0.83",
+                "MAX20",
+                "-----",
+                "MAX1000",
+                "Used in topcoats, repair paints and other products such as coatings and dyes."
+              ],
+              [
+                "HM819",
+                "Neopentyl glycol diglycidyl ether",
+                "MAX20",
+                "MAX5",
+                "Min99.5",
+                "MAX20",
+                "-----",
+                "MAX3000",
+                "Used in composite materials, anti-corrosion, adhesives and transparent epoxy systems and Epoxy systems for LED and electrical casting molding."
+              ],
+              [
+                "HM820",
+                "1,4-Cyclohexanedimethanol diglycidyl ether",
+                "MAX50",
+                "MAX80",
+                "0.61-0.71",
+                "-----",
+                "-----",
+                "MAX1000",
+                "High-solid coatings, high-performance epoxy mortars, electrical and electronic adhesives, potting compounds, photoresists, structural adhesives and other fields."
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "aliphaticAmine": {
+      "chunk": "aliphaticAmine-DDuA9Vrz.js",
+      "dir": "productCenter/crossLinkingAgents",
+      "title": null,
+      "headingKey": null,
+      "collapse": [],
+      "descriptions": [],
+      "zh": {
+        "tables": [
+          {
+            "columns": [
+              "HM型号",
+              "化学名",
+              "色号\n\t\t(APHA)",
+              "粘度\n\t\t(mPa.s/25℃)",
+              "环氧值\n\t\t(eq/100g)",
+              "无机氯\n\t\t(mg/kg)",
+              "易皂化氯\n\t\t(%)",
+              "总氯\n\t\t(ppm)",
+              "备注"
+            ],
+            "rows": [
+              [
+                "HM201",
+                "聚丙二醇二缩水甘油醚",
+                "MAX70",
+                "25-40",
+                "0.28-0.35",
+                "MAX50",
+                "MAX0.3",
+                "MAX4000",
+                "适用于电子电器等绝缘材料，也可用于电子化学品和汽车电泳漆。"
+              ],
+              [
+                "HM202",
+                "对叔丁基苯基缩水甘油醚",
+                "MAX1G",
+                "15~30",
+                "0.44-0.48",
+                "MAX20",
+                "-----",
+                "MAX200",
+                "涂料、层压、电子封装、形成较硬的固化产品，提高胶粘剂等环氧体系。"
+              ],
+              [
+                "HM621",
+                "1,6- 己二醇二缩水甘油醚",
+                "MAX20",
+                "10~15",
+                "Min0.85",
+                "MAX5",
+                "MAX0.1",
+                "MAX2500",
+                "无溶剂涂料、层压、胶粘剂、复合材料等环氧体系"
+              ],
+              [
+                "HM635",
+                "聚丙二醇二缩水甘油醚",
+                "MAX60",
+                "15~25",
+                "0.74-0.85",
+                "MAX20",
+                "MAX0.2",
+                "MAX3000",
+                "增韧性活性稀释剂，可用泛用于无溶剂涂料、胶黏剂"
+              ],
+              [
+                "HM661",
+                "三羟甲基丙烷三缩水甘油醚",
+                "MAX40",
+                "100~150",
+                "0.71-0.78",
+                "MAX20",
+                "MAX0.3",
+                "MAX3000",
+                "航空黏胶剂 水性薄膜环 氧涂料固化剂"
+              ],
+              [
+                "HM810",
+                "叔碳酸缩水甘油酯",
+                "MAX30",
+                "10~40",
+                "0.67-0.83",
+                "MAX20",
+                "-----",
+                "MAX1000",
+                "用于涂料、油漆、染料等面漆和修补漆等产品。"
+              ],
+              [
+                "HM819",
+                "新戊二醇二缩水甘油醚",
+                "MAX20",
+                "MAX5",
+                "Min99.5",
+                "MAX20",
+                "-----",
+                "MAX3000",
+                "用于复合材料、防压、胶粘剂、透明环氧体系LED 及电工浇注成型的环氧体系。"
+              ],
+              [
+                "HM820",
+                "1,4- 环己烷二甲醇二缩水甘油醚",
+                "MAX50",
+                "MAX80",
+                "0.61-0.71",
+                "-----",
+                "-----",
+                "MAX1000",
+                "高固相涂层、高性能环氧胶浆、电气及电子粘合剂、灌封剂、光刻胶以及结构胶粘剂等领域"
+              ]
+            ]
+          }
+        ]
+      },
+      "en": {
+        "tables": [
+          {
+            "columns": [
+              "HM Model",
+              "Chemical Names",
+              "color\n\t\t(APHA)",
+              "Viscosity\n\t\t(mPa.s/25℃)",
+              "epoxide number\n\t\t(eq/100g)",
+              "Inorganic Chlorine\n\t\t(mg/kg)",
+              "Easily saponifiable chlorine\n\t\t(%)",
+              "Total Chlorine\n\t\t(ppm)",
+              "Remarks"
+            ],
+            "rows": [
+              [
+                "HM201",
+                "Polypropylene glycol diglycidyl ether",
+                "MAX70",
+                "25-40",
+                "0.28-0.35",
+                "MAX50",
+                "MAX0.3",
+                "MAX4000",
+                "Suitable for insulating materials such as electronic and electrical appliances, as well as electronic chemicals and automotive electrophoretic coatings."
+              ],
+              [
+                "HM202",
+                "p-tert-Butylphenyl glycidyl ether",
+                "MAX1G",
+                "15~30",
+                "0.44-0.48",
+                "MAX20",
+                "-----",
+                "MAX200",
+                "Used in coatings, lamination, electronic packaging, forming relatively hard cured products, and improving epoxy systems such as adhesives."
+              ],
+              [
+                "HM621",
+                "1,6-Hexanediol diglycidyl ether",
+                "MAX20",
+                "10~15",
+                "Min0.85",
+                "MAX5",
+                "MAX0.1",
+                "MAX2500",
+                "Solvent-free coatings, lamination, adhesives, composite materials and other epoxy systems."
+              ],
+              [
+                "HM635",
+                "Polypropylene glycol diglycidyl ether",
+                "MAX60",
+                "15~25",
+                "0.74-0.85",
+                "MAX20",
+                "MAX0.2",
+                "MAX3000",
+                "Toughening reactive diluent, widely used in solvent-free coatings and adhesives."
+              ],
+              [
+                "HM661",
+                "Trimethylolpropane triglycidyl ether",
+                "MAX40",
+                "100~150",
+                "0.71-0.78",
+                "MAX20",
+                "MAX0.3",
+                "MAX3000",
+                "Aviation adhesives, curing agents for water-based thin-film epoxy coatings."
+              ],
+              [
+                "HM810",
+                "Glycidyl versatate",
+                "MAX30",
+                "10~40",
+                "0.67-0.83",
+                "MAX20",
+                "-----",
+                "MAX1000",
+                "Used in topcoats, repair paints and other products such as coatings and dyes."
+              ],
+              [
+                "HM819",
+                "Neopentyl glycol diglycidyl ether",
+                "MAX20",
+                "MAX5",
+                "Min99.5",
+                "MAX20",
+                "-----",
+                "MAX3000",
+                "Used in composite materials, anti-corrosion, adhesives and transparent epoxy systems and Epoxy systems for LED and electrical casting molding."
+              ],
+              [
+                "HM820",
+                "1,4-Cyclohexanedimethanol diglycidyl ether",
+                "MAX50",
+                "MAX80",
+                "0.61-0.71",
+                "-----",
+                "-----",
+                "MAX1000",
+                "High-solid coatings, high-performance epoxy mortars, electrical and electronic adhesives, potting compounds, photoresists, structural adhesives and other fields."
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "sealing": {
+      "chunk": "sealing-DuS_cSue.js",
+      "dir": "productCenter/crossLinkingAgents",
+      "title": null,
+      "headingKey": null,
+      "collapse": [],
+      "descriptions": [],
+      "zh": {
+        "tables": [
+          {
+            "columns": [
+              "HM型号",
+              "化学名",
+              "色号(APHA)",
+              "粘度(mPa.s/25℃)",
+              "环氧值(eq/100g)",
+              "无机氯(mg/kg)",
+              "易皂化氯(%)",
+              "总氯(ppm)",
+              "备注"
+            ],
+            "rows": [
+              [
+                "HM201",
+                "聚丙二醇二缩水甘油醚",
+                "MAX70",
+                "25-40",
+                "0.28-0.35",
+                "MAX50",
+                "MAX0.3",
+                "MAX4000",
+                "适用于电子电器等绝缘材料，也可用于电子化学品和汽车电泳漆。"
+              ],
+              [
+                "HM202",
+                "对叔丁基苯基缩水甘油醚",
+                "MAX1G",
+                "15~30",
+                "0.44-0.48",
+                "MAX20",
+                "-----",
+                "MAX200",
+                "涂料、层压、电子封装、形成较硬的固化产品，提高胶粘剂等环氧体系。"
+              ],
+              [
+                "HM621",
+                "1,6- 己二醇二缩水甘油醚",
+                "MAX20",
+                "10~15",
+                "Min0.85",
+                "MAX5",
+                "MAX0.1",
+                "MAX2500",
+                "无溶剂涂料、层压、胶粘剂、复合材料等环氧体系"
+              ],
+              [
+                "HM635",
+                "聚丙二醇二缩水甘油醚",
+                "MAX60",
+                "15~25",
+                "0.74-0.85",
+                "MAX20",
+                "MAX0.2",
+                "MAX3000",
+                "增韧性活性稀释剂，可用泛用于无溶剂涂料、胶黏剂"
+              ],
+              [
+                "HM661",
+                "三羟甲基丙烷三缩水甘油醚",
+                "MAX40",
+                "100~150",
+                "0.71-0.78",
+                "MAX20",
+                "MAX0.3",
+                "MAX3000",
+                "航空黏胶剂 水性薄膜环 氧涂料固化剂"
+              ],
+              [
+                "HM810",
+                "叔碳酸缩水甘油酯",
+                "MAX30",
+                "10~40",
+                "0.67-0.83",
+                "MAX20",
+                "-----",
+                "MAX1000",
+                "用于涂料、油漆、染料等面漆和修补漆等产品。"
+              ],
+              [
+                "HM819",
+                "新戊二醇二缩水甘油醚",
+                "MAX20",
+                "MAX5",
+                "Min99.5",
+                "MAX20",
+                "-----",
+                "MAX3000",
+                "用于复合材料、防压、胶粘剂、透明环氧体系LED 及电工浇注成型的环氧体系。"
+              ],
+              [
+                "HM820",
+                "1,4- 环己烷二甲醇二缩水甘油醚",
+                "MAX50",
+                "MAX80",
+                "0.61-0.71",
+                "-----",
+                "-----",
+                "MAX1000",
+                "高固相涂层、高性能环氧胶浆、电气及电子粘合剂、灌封剂、光刻胶以及结构胶粘剂等领域"
+              ]
+            ]
+          }
+        ]
+      },
+      "en": {
+        "tables": [
+          {
+            "columns": [
+              "HM Model",
+              "Chemical Names",
+              "color(APHA)",
+              "Viscosity(mPa.s/25℃)",
+              "epoxide number(eq/100g)",
+              "Inorganic Chlorine(mg/kg)",
+              "Easily saponifiable chlorine(%)",
+              "Total Chlorine(ppm)",
+              "Remarks"
+            ],
+            "rows": [
+              [
+                "HM201",
+                "Polypropylene glycol diglycidyl ether",
+                "MAX70",
+                "25-40",
+                "0.28-0.35",
+                "MAX50",
+                "MAX0.3",
+                "MAX4000",
+                "Suitable for insulating materials such as electronic and electrical appliances, as well as electronic chemicals and automotive electrophoretic coatings."
+              ],
+              [
+                "HM202",
+                "p-tert-Butylphenyl glycidyl ether",
+                "MAX1G",
+                "15~30",
+                "0.44-0.48",
+                "MAX20",
+                "-----",
+                "MAX200",
+                "Used in coatings, lamination, electronic packaging, forming relatively hard cured products, and improving epoxy systems such as adhesives."
+              ],
+              [
+                "HM621",
+                "1,6-Hexanediol diglycidyl ether",
+                "MAX20",
+                "10~15",
+                "Min0.85",
+                "MAX5",
+                "MAX0.1",
+                "MAX2500",
+                "Solvent-free coatings, lamination, adhesives, composite materials and other epoxy systems."
+              ],
+              [
+                "HM635",
+                "Polypropylene glycol diglycidyl ether",
+                "MAX60",
+                "15~25",
+                "0.74-0.85",
+                "MAX20",
+                "MAX0.2",
+                "MAX3000",
+                "Toughening reactive diluent, widely used in solvent-free coatings and adhesives."
+              ],
+              [
+                "HM661",
+                "Trimethylolpropane triglycidyl ether",
+                "MAX40",
+                "100~150",
+                "0.71-0.78",
+                "MAX20",
+                "MAX0.3",
+                "MAX3000",
+                "Aviation adhesives, curing agents for water-based thin-film epoxy coatings."
+              ],
+              [
+                "HM810",
+                "Glycidyl versatate",
+                "MAX30",
+                "10~40",
+                "0.67-0.83",
+                "MAX20",
+                "-----",
+                "MAX1000",
+                "Used in topcoats, repair paints and other products such as coatings and dyes."
+              ],
+              [
+                "HM819",
+                "Neopentyl glycol diglycidyl ether",
+                "MAX20",
+                "MAX5",
+                "Min99.5",
+                "MAX20",
+                "-----",
+                "MAX3000",
+                "Used in composite materials, anti-corrosion, adhesives and transparent epoxy systems and Epoxy systems for LED and electrical casting molding."
+              ],
+              [
+                "HM820",
+                "1,4-Cyclohexanedimethanol diglycidyl ether",
+                "MAX50",
+                "MAX80",
+                "0.61-0.71",
+                "-----",
+                "-----",
+                "MAX1000",
+                "High-solid coatings, high-performance epoxy mortars, electrical and electronic adhesives, potting compounds, photoresists, structural adhesives and other fields."
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
