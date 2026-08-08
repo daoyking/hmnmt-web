@@ -118,6 +118,34 @@ export default [
     }
   },
 
+  // ── Node 端一次性脚本 / 测试：ESM + Node 全局 ────────────────────────
+  // 这批文件既不属 frontend/src 也不属后端服务源码，此前未被任何 languageOptions
+  // 覆盖，导致 `process` / `Buffer` 误报 no-undef。它们跑在 Node 进程里，
+  // Node 全局是正当可用的，属配置覆盖缺口而非代码缺陷。
+  {
+    files: [
+      'scripts/**/*.{js,mjs}',
+      'frontend/scripts/**/*.{js,mjs}',
+      'backend/tests/**/*.{js,mjs}',
+      'backend/scripts/**/*.mjs'
+    ],
+    languageOptions: {
+      ecmaVersion: 2022,
+      sourceType: 'module',
+      globals: { ...globals.node }
+    }
+  },
+
+  // backend/scripts 下「以 .js 命名但实为 ESM」的少数例外。
+  // 该目录 26 个脚本中 24 个是 CommonJS，已由上方 `backend/**/*.js` 块正确按
+  // commonjs 解析；此处只把这 2 个 ESM 例外单独切回 module。
+  // 注意：不可对 `backend/scripts/**` 整目录切 module —— 那会让 24 个 CJS 脚本
+  // 集体报 require / module is not defined，把问题放大而非解决。
+  {
+    files: ['backend/scripts/final_1to1_check.js', 'backend/scripts/verify_frontend_tree.js'],
+    languageOptions: { sourceType: 'module' }
+  },
+
   // ── 必须放在最后 ──────────────────────────────────────────────────
   // 关闭所有与 Prettier 冲突的「排版类」规则（缩进、换行、引号、属性折行…）。
   // 分工：排版一律交给 Prettier，ESLint 只管代码正确性与坏味道。

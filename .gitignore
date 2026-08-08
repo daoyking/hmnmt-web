@@ -13,10 +13,18 @@ backend/site.db*
 backend/*.bak*
 *.log
 
+# 带时间戳的历史备份（任意目录）——一次性脚本产出的快照，不入库
+*.bak-*
+
 # 缓存
+.cache/
 __pycache__/
 *.pyc
 *.timestamp-*.mjs
+
+# 一次性脚本 / QA 审计的中间产物（可由脚本随时重新生成，不入库）
+backend/.tmp_*.json
+backend/.qa_*.json
 
 # 本地助手工作区（非项目源码）
 .workbuddy/
