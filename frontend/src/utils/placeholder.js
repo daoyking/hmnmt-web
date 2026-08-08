@@ -4,14 +4,16 @@
 // 保证「同一目标」每次生成的图一致（同一产品图固定）。data URI 采用 base64，规避 # 引用问题。
 
 const PALETTES = [
-  ['#1e6fff', '#06b6d4'],
-  ['#06b6d4', '#10b981'],
-  ['#6366f1', '#1e6fff'],
-  ['#1e6fff', '#7c3aed'],
-  ['#0ea5e9', '#22d3ee'],
+  ['#409eff', '#79bbff'],
+  ['#409eff', '#1e6fd9'],
+  ['#1e6fd9', '#79bbff'],
+  ['#409eff', '#a0cfff'],
+  ['#337ecc', '#79bbff'],
 ];
 
-const VARIANTS = ['molecule', 'crystal', 'grid', 'wave', 'particles', 'hex'];
+// 注意：原「molecule」变体会绘制球棍状分子图，属于原站产品中心不存在、且团队明令
+// 禁止的「分子图」元素，已整体移除，不再作为任何占位图的候选。
+const VARIANTS = ['crystal', 'grid', 'wave', 'particles', 'hex'];
 
 function hashStr(str) {
   let h = 2166136261;
@@ -71,15 +73,17 @@ function rngFactory(seed) {
   };
 }
 
-function defs(id) {
+// 直接接收前景渐变的两个色标，避免此前「先生成再字符串 replace」的写法：
+// 当调色板首色恰好等于模板中的第二个色值时，replace 会命中错误的 stop。
+function defs(id, c1 = '#409eff', c2 = '#79bbff') {
   return `<defs>
     <linearGradient id="bg${id}" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1f3a"/>
       <stop offset="1" stop-color="#0a2a4a"/>
     </linearGradient>
     <linearGradient id="fg${id}" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1e6fff"/>
-      <stop offset="1" stop-color="#06b6d4"/>
+      <stop offset="0" stop-color="${c1}"/>
+      <stop offset="1" stop-color="${c2}"/>
     </linearGradient>
   </defs>`;
 }
@@ -88,29 +92,6 @@ function drawVariant(variant, id, c1, c2, seed) {
   const fg = `url(#fg${id})`;
   const rnd = rngFactory(seed + 99);
   switch (variant) {
-    case 'molecule': {
-      const nodes = [
-        [120, 150],
-        [200, 90],
-        [280, 160],
-        [230, 235],
-        [150, 240],
-        [305, 95],
-      ];
-      let out = '';
-      for (let i = 0; i < nodes.length; i++) {
-        const j = (i + 1) % nodes.length;
-        out += `<line x1="${nodes[i][0]}" y1="${nodes[i][1]}" x2="${nodes[j][0]}" y2="${nodes[j][1]}" stroke="${c1}" stroke-opacity="0.5" stroke-width="2"/>`;
-      }
-      out += `<line x1="${nodes[0][0]}" y1="${nodes[0][1]}" x2="${nodes[3][0]}" y2="${nodes[3][1]}" stroke="${c2}" stroke-opacity="0.45" stroke-width="2"/>`;
-      out += `<line x1="${nodes[1][0]}" y1="${nodes[1][1]}" x2="${nodes[5][0]}" y2="${nodes[5][1]}" stroke="${c2}" stroke-opacity="0.4" stroke-width="2"/>`;
-      nodes.forEach((n, i) => {
-        const r = 9 + (i % 3) * 4;
-        out += `<circle cx="${n[0]}" cy="${n[1]}" r="${r}" fill="${fg}"/>`;
-        out += `<circle cx="${n[0]}" cy="${n[1]}" r="${r + 6}" fill="none" stroke="${c1}" stroke-opacity="0.3" stroke-width="1"/>`;
-      });
-      return out;
-    }
     case 'crystal': {
       let s = '';
       const pts = [
@@ -192,7 +173,7 @@ function buildSVG(seed, variant, c1, c2, label) {
   const v = variant || pick(VARIANTS, seed);
   const body = drawVariant(v, id, pc1, pc2, seed);
   const g = `url(#fg${id})`;
-  const defsSvg = defs(id).replace('#1e6fff', pc1).replace('#06b6d4', pc2);
+  const defsSvg = defs(id, pc1, pc2);
   const watermark = label
     ? `<text x="200" y="284" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#ffffff" fill-opacity="0.32" font-weight="700" letter-spacing="1">${esc(label)}</text>`
     : '';

@@ -203,7 +203,7 @@ async function submit() {
   content: '✓';
   position: absolute;
   left: 0;
-  color: #1e6fff;
+  color: #409eff;
   font-weight: 700;
 }
 .aside-stats {
@@ -219,7 +219,7 @@ async function submit() {
 .aside-stats b {
   display: block;
   font-size: 22px;
-  color: #1e6fff;
+  color: #409eff;
   font-weight: 800;
 }
 .aside-stats span {

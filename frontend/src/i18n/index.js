@@ -2,7 +2,6 @@
 // 轻量国际化：默认英文，UI 文案中英双语；动态内容按 locale 取 *_en / 原字段
 // 文案词典严格对齐官方词库（electro-engine-ui-vue3/src/i18n/locales/zh-CN.js & en-US.js）
 import { ref, watch } from 'vue';
-import { SUB_SERIES_LABELS } from '../data/productTree';
 
 const STORAGE_KEY = 'hmnmt-locale';
 
@@ -319,6 +318,12 @@ const specFieldMap = {
   熔点: 'Melting Point',
   低挥发性: 'Low Volatility',
   无色至淡黄色液体: 'Colorless to pale yellow liquid',
+  // hm126 详情模板用到的原站字段名（TechnicalSpecifications / MainApplicationFields /
+  // PackagingSpecifications / Advantages）
+  技术规格: 'Technical Specifications',
+  主要应用领域: 'Main Application Fields',
+  包装规格: 'Packaging Specifications',
+  优势: 'Advantages',
 };
 
 const locale = ref(localStorage.getItem(STORAGE_KEY) || 'en'); // 默认英文
@@ -377,23 +382,38 @@ export function tSpec(label) {
   return label;
 }
 
-// 子系列 中->英（跨分类查找；DB 里 sub_series 存的是中文值，英文态需转译）
+// 子系列 中->英（DB 里 sub_series 存的是中文值，英文态需转译）
+// 英文取值全部来自原站 i18n en-US 词典（functionalResin.* / epoxyDiluents.* /
+// aminoAcids.* / crossLinkingAgents.*），未自行翻译。
+const SUB_SERIES_EN = {
+  通用型环氧树脂: 'General-Purpose Epoxy Resin',
+  多功能环氧树脂: 'HM Epoxy Resin',
+  酚醛环氧树脂: 'Novolac Epoxy Resin',
+  氯醚树脂: 'Chloroether Resin',
+  '丙烯酸树脂（溶剂型）': 'Solvent-borne Acrylic Resin',
+  '丙烯酸树脂（热固性）': 'Thermosetting Acrylic Resin',
+  '丙烯酸树脂（热塑性）': 'Thermoplastic Acrylic Resin',
+  水性环氧树脂: 'Waterborne Epoxy Resin',
+  水性醇酸树脂: 'Waterborne Alkyd Resin',
+  聚醚胺: 'Polyetheramine',
+  特种胺: 'Specialty Amines',
+  通用型活性稀释剂: 'General-Purpose Reactive Diluent',
+  高纯度活性稀释剂: 'High-Purity Reactive Diluent',
+  低卤素活性稀释剂: 'Low-halogen reactive diluent',
+  单双以及多官能团特种稀释剂: 'Multi-functional special reactive diluents',
+  聚醚胺固化剂: 'Polyetheramine curing agent',
+  酚醛胺固化剂: 'Phenalkamine Curing Agent',
+  脂环胺固化剂: 'Cycloaliphatic Amine Curing Agent',
+};
+
 function normalizeParen(s) {
   return (s || '').replace(/\(/g, '（').replace(/\)/g, '）');
 }
+
 export function tSubSeries(zh) {
   if (!zh) return '';
-  const key = normalizeParen(zh);
-  if (locale.value === 'en') {
-    for (const cat in SUB_SERIES_LABELS) {
-      const map = SUB_SERIES_LABELS[cat];
-      if (map[key]) return map[key];
-      // 兜底：尝试原始（未归一化）key
-      if (map[zh]) return map[zh];
-    }
-    return zh;
-  }
-  return zh;
+  if (locale.value !== 'en') return zh;
+  return SUB_SERIES_EN[normalizeParen(zh)] || SUB_SERIES_EN[zh] || zh;
 }
 
 // 规格值 中->英（外观/状态/等级等常见中文取值）

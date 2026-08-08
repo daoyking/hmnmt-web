@@ -35,7 +35,7 @@ onMounted(async () => {
   z-index: 100;
 }
 .inner {
-  max-width: 1200px;
+  max-width: var(--container, 100%);
   margin: 0 auto;
   display: flex;
   align-items: center;

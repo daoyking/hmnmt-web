@@ -197,19 +197,19 @@ defineExpose({ open });
   padding: 0 14px;
   border-radius: 20px;
   border: 1px solid var(--hm-border, rgba(120, 160, 220, 0.25));
-  background: var(--glass-bg, rgba(255, 255, 255, 0.06));
-  color: var(--text-2, #c9d6ec);
+  background: var(--bg-soft, #f4f7fc);
+  color: var(--text-2, #5b6b7e);
   font-size: 14px;
   cursor: pointer;
   transition: all 0.18s ease;
   white-space: nowrap;
 }
 .gs-trigger:hover {
-  border-color: var(--hm-brand, #1e6fff);
+  border-color: var(--hm-brand, #409eff);
   color: #fff;
   box-shadow:
-    0 0 0 3px rgba(30, 111, 255, 0.18),
-    0 6px 18px rgba(30, 111, 255, 0.25);
+    0 0 0 3px rgba(64, 158, 255, 0.18),
+    0 6px 18px rgba(64, 158, 255, 0.25);
 }
 .gs-ico {
   font-size: 16px;

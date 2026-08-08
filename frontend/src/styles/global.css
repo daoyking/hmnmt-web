@@ -1,16 +1,21 @@
-/* 全局基础与工业科技风设计令牌 */
+/* 全局基础与设计令牌 —— 对齐原站 hmnmt.com（Element Plus 默认主题） */
 :root {
-  --primary: #1e6fff; /* 科技蓝 */
-  --primary-dark: #155bdc;
-  --primary-light: #4a8bff;
-  --teal: #06b6d4; /* 青色 */
-  --teal-dark: #0891a8;
-  --teal-light: #38d9e6;
-  --gold: #ffd166;
-  --navy: #060b16; /* 工业深黑蓝 */
+  color-scheme: light;
+
+  /* 主色：原站为 Element Plus 默认蓝，见 site/assets/index-CYw0LgkT.css
+     --el-color-primary:#409eff / light-3:#79bbff / dark-2:#337ecc */
+  --primary: #409eff;
+  --primary-dark: #337ecc;
+  --primary-light: #79bbff;
+  /* 原站调色板中没有青色，统一收敛到 Element Plus 蓝阶 */
+  --teal: #79bbff;
+  --teal-dark: #337ecc;
+  --teal-light: #a0cfff;
+  --gold: #e6a23c; /* 对齐 --el-color-warning */
+  --navy: #060b16;
   --navy-2: #0c1526;
 
-  --text: #2c3e50;
+  --text: #2c3e50; /* 原站 #app { color:#2c3e50 } */
   --text-2: #5b6b7e;
   --text-light: #8a98a8;
   --bg: #ffffff;
@@ -20,65 +25,34 @@
   --surface-2: #f1f5fb;
   --heading: #0a1422;
 
-  --nav-bg: rgba(255, 255, 255, 0.86);
-  --nav-text: #1a2b40;
+  /* 原站导航为不透明白底（无毛玻璃），故此处使用实色 */
+  --nav-bg: #ffffff;
+  --nav-text: #333333; /* 原站 --el-menu-text-color:#333 */
   --footer-bg: #060b16;
   --footer-text: #aebccd;
   --border: #e6ebf2;
   --white: #ffffff;
 
-  --shadow-sm: 0 2px 12px rgba(13, 31, 58, 0.06);
-  --shadow-md: 0 12px 32px rgba(13, 31, 58, 0.12);
-  --shadow-lg: 0 20px 56px rgba(13, 31, 58, 0.16);
+  /* 朴素企业风：实色微阴影，不使用彩色光晕 */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
 
-  --radius: 14px;
-  --radius-sm: 9px;
-  --radius-lg: 22px;
-  --container: 1560px;
+  /* 圆角：对齐原站 --el-border-radius-base:4px / small:2px */
+  --radius: 4px;
+  --radius-sm: 2px;
+  --radius-lg: 8px;
+  /* 内容区铺满视口（原站无定宽容器约束），左右仅保留必要内边距 */
+  --container: 100%;
+  --container-pad: clamp(14px, 1.8vw, 32px);
   --header-h: 72px;
 
-  /* 工业科技风专属令牌 */
-  --brand-grad: linear-gradient(135deg, #1e6fff 0%, #06b6d4 100%);
-  --brand-grad-soft: linear-gradient(135deg, rgba(30, 111, 255, 0.14), rgba(6, 182, 212, 0.12));
-  --glow: 0 8px 30px rgba(30, 111, 255, 0.35);
-  --glow-teal: 0 8px 30px rgba(6, 182, 212, 0.32);
-  --glass-bg: rgba(255, 255, 255, 0.55);
-  --glass-border: rgba(255, 255, 255, 0.6);
-
-  /* Logo 渐变（模式自适应） */
-  --logo-start: var(--primary);
-  --logo-end: var(--teal);
+  --brand-grad: linear-gradient(135deg, #409eff 0%, #79bbff 100%);
+  --brand-grad-soft: linear-gradient(135deg, rgba(64, 158, 255, 0.14), rgba(64, 158, 255, 0.12));
 }
 
-/* ---------------- 深色模式（跟随 data-theme / .dark） ---------------- */
-[data-theme='dark'] {
-  --text: #c4d0de;
-  --text-2: #93a3b6;
-  --text-light: #6b7a8d;
-  --bg: #070d1a;
-  --bg-soft: #0d1626;
-  --bg-soft-2: #111d31;
-  --surface: #0f1a2c;
-  --surface-2: #14213a;
-  --heading: #e9f0fa;
-  --nav-bg: rgba(8, 13, 24, 0.82);
-  --nav-text: #d4dceb;
-  --footer-bg: #04080f;
-  --footer-text: #93a3b6;
-  --border: #1d2c44;
-  --white: #0f1a2c;
-
-  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.4);
-  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.5);
-  --shadow-lg: 0 20px 56px rgba(0, 0, 0, 0.6);
-
-  --glass-bg: rgba(18, 30, 50, 0.55);
-  --glass-border: rgba(120, 160, 220, 0.18);
-
-  /* Logo 渐变：深色模式下更亮更通透 */
-  --logo-start: var(--teal-light);
-  --logo-end: var(--primary-light);
-}
+/* 原站为纯浅色站点（index-CYw0LgkT.css 中仅有 color-scheme:light，无任何 .dark 规则），
+   故此处不再提供深色模式覆盖。 */
 
 * {
   box-sizing: border-box;
@@ -96,7 +70,10 @@ body {
   background: var(--bg);
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
-  font-size: 15px;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  /* 原站 #app { font-size:16px } */
+  font-size: 16px;
 }
 a {
   color: inherit;
@@ -127,7 +104,7 @@ button {
   cursor: pointer;
 }
 
-/* 滚动条美化（工业风） */
+/* 滚动条（朴素灰，不使用彩色渐变） */
 ::-webkit-scrollbar {
   width: 10px;
   height: 10px;
@@ -136,90 +113,58 @@ button {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, var(--primary), var(--teal));
+  background: #c0c4cc;
   border-radius: 10px;
   border: 2px solid var(--bg);
 }
 ::-webkit-scrollbar-thumb:hover {
-  filter: brightness(1.15);
+  background: #a8abb2;
 }
 * {
   scrollbar-width: thin;
-  scrollbar-color: var(--primary) transparent;
+  scrollbar-color: #c0c4cc transparent;
 }
 
+/* 内容容器：铺满视口宽度，仅保留必要的左右内边距 */
 .container {
   width: 100%;
   max-width: var(--container);
   margin: 0 auto;
-  padding: 0 24px;
-}
-/* 超宽屏铺满：在更大视口逐步放宽上限，不再两侧大片留白 */
-@media (min-width: 1600px) {
-  .container {
-    max-width: 1680px;
-  }
-}
-@media (min-width: 1920px) {
-  .container {
-    max-width: 1840px;
-  }
-}
-@media (min-width: 2560px) {
-  .container {
-    max-width: 2240px;
-  }
+  padding: 0 var(--container-pad);
 }
 
-/* ---------------- 工业科技风工具类 ---------------- */
-/* 玻璃面板 */
-.glass {
-  background: var(--glass-bg);
-  backdrop-filter: blur(20px) saturate(160%);
-  -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border: 1px solid var(--glass-border);
-}
-/* 科技网格背景（极淡，营造精密感） */
-.tech-grid {
-  background-image:
-    linear-gradient(rgba(30, 111, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(6, 182, 212, 0.05) 1px, transparent 1px);
-  background-size: 46px 46px;
-}
-/* 玻璃发光按钮（主 CTA） */
-.btn-glow {
+/* ---------------- 通用按钮（朴素企业风 CTA） ---------------- */
+.btn-cta {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 13px 34px;
-  border: none;
-  border-radius: 30px;
-  background: var(--brand-grad);
+  padding: 12px 32px;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  background: var(--primary);
   color: #fff;
   font-size: 16px;
   font-weight: 600;
-  box-shadow: var(--glow);
   cursor: pointer;
   transition:
-    transform 0.22s ease,
-    box-shadow 0.22s ease;
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
 }
-.btn-glow:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 14px 40px rgba(30, 111, 255, 0.5);
+.btn-cta:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
 }
-.btn-glow.ghost {
-  background: var(--glass-bg);
-  color: var(--heading);
-  border: 1px solid var(--glass-border);
-  box-shadow: none;
-  backdrop-filter: blur(16px);
-}
-.btn-glow.ghost:hover {
-  border-color: var(--primary);
+.btn-cta.ghost {
+  background: #fff;
   color: var(--primary);
-  box-shadow: var(--glow-teal);
+  border: 1px solid var(--border);
+}
+.btn-cta.ghost:hover {
+  border-color: var(--primary);
+  color: var(--primary-dark);
+  background: #fff;
 }
 
 /* ---------------- 顶部导航 ---------------- */
@@ -229,10 +174,8 @@ button {
   z-index: 1000;
   height: var(--header-h);
   background: var(--nav-bg);
-  backdrop-filter: saturate(180%) blur(12px);
-  -webkit-backdrop-filter: saturate(180%) blur(12px);
   border-bottom: 1px solid var(--border);
-  box-shadow: 0 1px 0 rgba(16, 42, 79, 0.04);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }
 .site-header .header-inner {
   height: 100%;
@@ -254,6 +197,8 @@ button {
 .nav-menu > li {
   position: relative;
 }
+/* 导航项：对齐原站 el-menu--horizontal
+   （--el-menu-text-color:#333，透明底，激活项 2px 主色下划线） */
 .nav-menu > li > a,
 .nav-menu > li > .nav-link {
   display: inline-flex;
@@ -261,11 +206,9 @@ button {
   height: var(--header-h);
   padding: 0 18px;
   font-size: 15px;
-  color: var(--text);
+  color: var(--nav-text);
   position: relative;
-  transition:
-    color 0.2s,
-    text-shadow 0.2s;
+  transition: color 0.2s;
 }
 .nav-menu > li > a::after,
 .nav-menu > li > .nav-link::after {
@@ -273,20 +216,18 @@ button {
   position: absolute;
   left: 18px;
   right: 18px;
-  bottom: 18px;
-  height: 3px;
-  background: var(--brand-grad);
+  bottom: 0;
+  height: 2px;
+  background: var(--primary);
   transform: scaleX(0);
   transform-origin: center;
   transition: transform 0.25s;
-  border-radius: 2px;
 }
 .nav-menu > li:hover > a,
 .nav-menu > li:hover > .nav-link,
 .nav-menu > li.active > a,
 .nav-menu > li.active > .nav-link {
   color: var(--primary);
-  text-shadow: 0 0 18px rgba(30, 111, 255, 0.5);
 }
 .nav-menu > li:hover > a::after,
 .nav-menu > li:hover > .nav-link::after,
@@ -352,8 +293,7 @@ button {
   left: 0;
   right: 0;
   height: 2px;
-  background: var(--brand-grad);
-  box-shadow: 0 0 24px rgba(30, 111, 255, 0.6);
+  background: var(--primary);
 }
 .site-footer .footer-grid {
   display: grid;
@@ -367,7 +307,7 @@ button {
   font-size: 16px;
   margin-bottom: 18px;
   position: relative;
-  padding-left: 12px;
+  padding-left: 10px;
 }
 .site-footer .footer-col h4::before {
   content: '';
@@ -416,10 +356,8 @@ button {
   transition: all 0.2s;
 }
 .site-footer .social a:hover {
-  background: var(--brand-grad);
+  background: var(--primary);
   color: #fff;
-  transform: translateY(-2px);
-  box-shadow: var(--glow);
 }
 .site-footer .footer-bottom {
   margin-top: 44px;
@@ -493,7 +431,7 @@ button {
 .search-input:focus {
   border-color: var(--primary);
   background: #fff;
-  box-shadow: 0 0 0 3px rgba(30, 111, 255, 0.12);
+  box-shadow: 0 0 0 3px rgba(64, 158, 255, 0.12);
   width: 240px;
 }
 .search-clear {
@@ -590,7 +528,6 @@ button {
 .ctrl-btn:hover {
   border-color: var(--primary);
   color: var(--primary);
-  box-shadow: var(--glow-teal);
 }
 .lang-btn .sep {
   color: var(--text-light);
@@ -605,120 +542,11 @@ button {
   color: var(--primary);
 }
 
-/* 主题调色面板 */
-.theme-box {
-  position: relative;
-}
-.theme-panel {
-  position: absolute;
-  top: calc(100% + 10px);
-  right: 0;
-  width: 220px;
-  background: var(--surface);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-lg);
-  padding: 14px;
-  z-index: 1200;
-  border: 1px solid var(--border);
-}
-.tp-title {
-  font-size: 13px;
-  color: var(--text-2);
-  margin-bottom: 10px;
-  font-weight: 600;
-}
-.tp-presets {
-  display: flex;
-  gap: 10px;
-  margin-bottom: 12px;
-}
-.swatch {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  border: 2px solid transparent;
-  cursor: pointer;
-  transition: transform 0.15s;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-}
-.swatch:hover {
-  transform: scale(1.12);
-}
-.swatch.active {
-  border-color: #fff;
-  box-shadow:
-    0 0 0 2px var(--surface),
-    0 0 0 4px var(--primary);
-}
-.tp-custom {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 13px;
-  color: var(--text-2);
-  margin-bottom: 10px;
-}
-.tp-custom input[type='color'] {
-  width: 42px;
-  height: 28px;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  background: none;
-  cursor: pointer;
-  padding: 2px;
-}
-.tp-reset {
-  width: 100%;
-  height: 32px;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  background: var(--bg-soft);
-  color: var(--text-2);
-  font-size: 13px;
-  cursor: pointer;
-  transition: all 0.2s;
-}
-.tp-reset:hover {
-  border-color: var(--primary);
-  color: var(--primary);
-}
-
-/* 明暗模式切换 */
-.tp-modes {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 14px;
-}
-.mode-btn {
-  flex: 1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
-  height: 34px;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  background: var(--bg-soft);
-  color: var(--text-2);
-  font-size: 12px;
-  cursor: pointer;
-  transition: all 0.2s;
-}
-.mode-btn:hover {
-  border-color: var(--primary);
-  color: var(--primary);
-}
-.mode-btn.active {
-  background: var(--brand-grad);
-  border-color: transparent;
-  color: #fff;
-  box-shadow: var(--glow);
-}
+/* 原站无主题切换器（仅默认蓝），相关调色板样式已移除。*/
 
 /* 响应式收敛 */
 @media (max-width: 768px) {
   .site-header .brand-mark {
-    width: 34px;
     height: 34px;
   }
   .header-controls {
@@ -740,7 +568,6 @@ button {
 }
 @media (max-width: 480px) {
   .site-header .brand-mark {
-    width: 30px;
     height: 30px;
   }
   .search-box .search-ico {
@@ -757,21 +584,15 @@ button {
     min-width: 34px;
     padding: 0 6px;
   }
-  .theme-panel {
-    width: 200px;
-  }
 }
 
 /* ============== 全局搜索弹窗（复刻原站 搜索 Ctrl+K） ============== */
 .gs-dialog.el-dialog {
-  --hm-radius: 16px;
+  --hm-radius: 8px;
   border-radius: var(--hm-radius);
   border: 1px solid var(--hm-border, rgba(120, 160, 220, 0.22));
-  background: var(--glass-bg-strong, rgba(10, 16, 28, 0.92));
-  box-shadow:
-    0 24px 70px rgba(0, 0, 0, 0.5),
-    0 0 0 1px rgba(30, 111, 255, 0.12);
-  backdrop-filter: blur(18px);
+  background: rgba(10, 16, 28, 0.97);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
   overflow: hidden;
 }
 .gs-dialog .el-dialog__header {
@@ -793,7 +614,7 @@ button {
 }
 .gs-head-ico {
   font-size: 20px;
-  color: var(--hm-brand, #1e6fff);
+  color: var(--hm-brand, #409eff);
 }
 .gs-head h3 {
   margin: 0;
@@ -825,8 +646,8 @@ button {
 }
 .gs-input :deep(.el-input__wrapper.is-focus) {
   box-shadow:
-    inset 0 0 0 1px var(--hm-brand, #1e6fff),
-    0 0 0 3px rgba(30, 111, 255, 0.18);
+    inset 0 0 0 1px var(--hm-brand, #409eff),
+    0 0 0 3px rgba(64, 158, 255, 0.18);
 }
 .gs-input :deep(.el-input__inner) {
   color: var(--text, #eaf1ff);
@@ -864,9 +685,8 @@ button {
   transition: all 0.16s ease;
 }
 .gs-chip:hover {
-  border-color: var(--hm-brand, #1e6fff);
+  border-color: var(--hm-brand, #409eff);
   color: #fff;
-  box-shadow: var(--glow, 0 0 16px rgba(30, 111, 255, 0.3));
 }
 
 /* 结果列表 */
@@ -894,9 +714,9 @@ button {
 }
 .gs-item:hover,
 .gs-item.active {
-  background: rgba(30, 111, 255, 0.1);
-  border-color: rgba(30, 111, 255, 0.35);
-  box-shadow: inset 3px 0 0 var(--hm-brand, #1e6fff);
+  background: rgba(64, 158, 255, 0.1);
+  border-color: rgba(64, 158, 255, 0.35);
+  box-shadow: inset 3px 0 0 var(--hm-brand, #409eff);
 }
 .gs-thumb {
   width: 56px;
@@ -936,8 +756,8 @@ button {
   font-size: 11px;
   padding: 1px 8px;
   border-radius: 8px;
-  color: var(--hm-teal, #06b6d4);
-  background: rgba(6, 182, 212, 0.12);
+  color: var(--hm-teal, #79bbff);
+  background: rgba(64, 158, 255, 0.12);
 }
 .gs-desc {
   margin-top: 4px;
@@ -955,7 +775,7 @@ button {
 }
 .gs-item:hover .gs-arrow,
 .gs-item.active .gs-arrow {
-  color: var(--hm-brand, #1e6fff);
+  color: var(--hm-brand, #409eff);
 }
 
 .gs-empty {
@@ -980,7 +800,7 @@ button {
   font-size: 14px;
   font-weight: 600;
   color: #fff;
-  background: var(--brand-grad, linear-gradient(135deg, #1e6fff, #06b6d4));
+  background: var(--brand-grad, linear-gradient(135deg, #409eff, #79bbff));
   transition: opacity 0.15s;
 }
 .gs-viewall:hover {

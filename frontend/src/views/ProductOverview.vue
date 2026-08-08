@@ -39,7 +39,7 @@
           </template>
           <div class="po-tab-body">
             <div class="po-tab-head">
-              <p class="po-tab-desc">
+              <p v-if="locale === 'en' ? c.descEn : c.desc" class="po-tab-desc">
                 {{ locale === 'en' ? c.descEn : c.desc }}
               </p>
               <div class="po-tab-actions">
@@ -49,11 +49,9 @@
                 </el-button>
               </div>
             </div>
-            <div v-if="c.products.length" class="po-grid">
-              <ProductCard v-for="p in c.products.slice(0, 8)" :key="p.id" :product="p" />
-            </div>
-            <p v-else class="po-empty">
-              {{ t('noProductsInNode') }}
+            <!-- 进入分类查看左树 + 详情（原站产品中心形态，此处仅作分类入口，不再堆叠卡片网格） -->
+            <p class="po-enter-hint">
+              {{ t('selectNodeHint') }}
             </p>
           </div>
         </el-tab-pane>
@@ -67,28 +65,53 @@ import { ref, computed } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { ArrowRight } from '@element-plus/icons-vue';
 import { t, locale } from '../i18n';
-import { visibleProducts, site } from '../store/site';
-import { CATEGORY_ORDER, CATEGORY_META, CATEGORY_SLUGS } from '../data/productTree';
+import { visibleProducts, site, nodeContentBySlug } from '../store/site';
+import { CATEGORY_ORDER, CATEGORY_SLUGS, CATEGORY_LABELS_EN } from '../data/productTree';
+import { nodeDescription } from '../data/nodeContent';
 import ProductCard from '../components/ProductCard.vue';
 
 const route = useRoute();
 const router = useRouter();
+
+// 分类中文名 → 该分类根节点 path（用于取原站 i18n 分类描述，仅环氧稀释剂原站有正文）
+const CATEGORY_ROOT_PATH = {
+  功能性树脂: 'epoxyResin',
+  催化剂与助剂: 'catalystsAndAdditives',
+  胺类产品: 'aminoAcids',
+  环氧稀释剂: 'epoxyDiluents',
+  固化剂: 'curingAgent',
+};
 
 const q = computed(() => (route.query.q || '').toString().trim());
 const searchResults = computed(() => (q.value ? site.searchProducts(q.value) : []));
 
 const activeSlug = ref(CATEGORY_ORDER.length ? CATEGORY_SLUGS[CATEGORY_ORDER[0]] : '');
 
+/**
+ * 分类根节点描述：权威 node_contents 优先（epoxyResin / epoxyDiluents 原站有正文），
+ * 命中行即为事实来源——该语言为 null 就是原站没有，返回空串不渲染，不回填本地文案；
+ * 完全未命中该 slug 时才回退旧的本地 NODE_CONTENT 兜底。
+ * @param {string} rootPath 分类根节点 path（= 原站 slug）
+ * @param {'zh'|'en'} lang 目标语言
+ * @returns {string} 描述文本（原样，不做任何 trim / replace）
+ */
+function rootDescription(rootPath, lang) {
+  if (!rootPath) return '';
+  const row = nodeContentBySlug(rootPath);
+  if (row) return (lang === 'en' ? row.description_en : row.description) || '';
+  return nodeDescription(rootPath, lang);
+}
+
 const categories = computed(() => {
   const all = visibleProducts();
   return CATEGORY_ORDER.map((cat) => {
-    const meta = CATEGORY_META[cat] || { en: cat, desc: '', descEn: '' };
+    const rootPath = CATEGORY_ROOT_PATH[cat] || '';
     return {
       slug: CATEGORY_SLUGS[cat] || cat,
       label: cat,
-      en: meta.en,
-      desc: meta.desc,
-      descEn: meta.descEn,
+      en: CATEGORY_LABELS_EN[cat] || cat,
+      desc: rootDescription(rootPath, 'zh'),
+      descEn: rootDescription(rootPath, 'en'),
       products: all.filter((p) => (p.category_zh || p.category) === cat),
     };
   });
@@ -120,7 +143,7 @@ function enterCat(slug) {
   margin: 0 0 10px;
   padding-left: 14px;
   border-left: 4px solid var(--primary);
-  text-shadow: 0 0 18px rgba(30, 111, 255, 0.16);
+  text-shadow: 0 0 18px rgba(64, 158, 255, 0.16);
 }
 .po-sub {
   font-size: 15px;
@@ -246,5 +269,11 @@ function enterCat(slug) {
   text-align: center;
   color: var(--text-light);
   padding: 60px 0;
+}
+.po-enter-hint {
+  text-align: center;
+  color: var(--text-light);
+  font-size: 14px;
+  padding: 40px 0 8px;
 }
 </style>

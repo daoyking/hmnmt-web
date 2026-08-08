@@ -272,9 +272,9 @@ onMounted(async () => {
   justify-content: center;
   color: #fff;
   font-size: 18px;
-  background: linear-gradient(135deg, #1e6fff, #06b6d4);
+  background: linear-gradient(135deg, #409eff, #79bbff);
   margin-bottom: 10px;
-  box-shadow: 0 8px 18px rgba(30, 111, 255, 0.25);
+  box-shadow: 0 8px 18px rgba(64, 158, 255, 0.25);
 }
 
 .gallery {

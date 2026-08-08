@@ -29,7 +29,7 @@
         </li>
       </ul>
 
-      <div ref="controlsRef" class="header-controls">
+      <div class="header-controls">
         <!-- 全局搜索（复刻原站 搜索 Ctrl+K 弹窗） -->
         <GlobalSearch />
 
@@ -43,77 +43,16 @@
           <span class="sep">/</span>
           <span :class="{ on: locale === 'zh' }">中</span>
         </button>
-
-        <!-- 主题切换 -->
-        <div class="theme-box">
-          <button
-            class="ctrl-btn theme-btn"
-            :title="t('themeTitle')"
-            @click="themeOpen = !themeOpen"
-          >
-            <el-icon><Brush /></el-icon>
-          </button>
-          <div v-if="themeOpen" class="theme-panel">
-            <div class="tp-title">
-              {{ t('themeMode') }}
-            </div>
-            <div class="tp-modes">
-              <button
-                v-for="m in MODES"
-                :key="m"
-                class="mode-btn"
-                :class="{ active: theme.state.mode === m }"
-                :title="modeLabel(m)"
-                @click="theme.setMode(m)"
-              >
-                <el-icon v-if="m === 'light'">
-                  <Sunny />
-                </el-icon>
-                <el-icon v-if="m === 'dark'">
-                  <Moon />
-                </el-icon>
-                <el-icon v-if="m === 'system'">
-                  <Monitor />
-                </el-icon>
-                <span>{{ modeLabel(m) }}</span>
-              </button>
-            </div>
-            <el-divider style="margin: 10px 0" />
-            <div class="tp-title">
-              {{ t('themeTitle') }}
-            </div>
-            <div class="tp-presets">
-              <button
-                v-for="p in PRESETS"
-                :key="p.id"
-                class="swatch"
-                :class="{ active: !theme.state.custom && theme.state.presetId === p.id }"
-                :style="{ background: p.primary }"
-                :title="p.name"
-                @click="theme.setPreset(p.id)"
-              />
-            </div>
-            <label class="tp-custom">
-              <span>{{ t('themeCustom') }}</span>
-              <input type="color" :value="theme.state.custom || '#2563eb'" @input="onCustom" />
-            </label>
-            <button class="tp-reset" @click="theme.reset()">
-              {{ t('themeReset') }}
-            </button>
-          </div>
-        </div>
       </div>
     </div>
   </header>
 </template>
 
 <script setup>
-import { ref, onMounted, onBeforeUnmount } from 'vue';
+import { ref, onMounted } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
-import { Brush, Sunny, Moon, Monitor } from '@element-plus/icons-vue';
 import { t, tCat, locale, toggleLocale } from '../i18n';
 import { site } from '../store/site';
-import { theme, PRESETS, MODES } from '../store/theme';
 import BrandLogo from './BrandLogo.vue';
 import GlobalSearch from './GlobalSearch.vue';
 
@@ -121,7 +60,6 @@ const settings = ref(null);
 const mobileOpen = ref(false);
 const route = useRoute();
 const router = useRouter();
-const controlsRef = ref(null);
 
 const nav = [
   { labelKey: 'home', to: '/' },
@@ -138,19 +76,9 @@ const nav = [
       { label: '固化剂', to: '/products/crossLinkingAgents' },
     ],
   },
-  { labelKey: 'news', to: '/#news' },
   { labelKey: 'contact', to: '/contact' },
   { labelKey: 'sample', to: '/sample' },
 ];
-
-// ---------- 主题 ----------
-const themeOpen = ref(false);
-function onCustom(e) {
-  theme.setCustom(e.target.value);
-}
-function modeLabel(m) {
-  return m === 'light' ? t('modeLight') : m === 'dark' ? t('modeDark') : t('modeSystem');
-}
 
 function isActive(item) {
   if (item.sub) return false;
@@ -174,15 +102,7 @@ function scrollToHash(hash) {
   if (el) el.scrollIntoView({ behavior: 'smooth' });
 }
 
-function onDocClick(e) {
-  const el = controlsRef.value;
-  if (el && !el.contains(e.target)) {
-    themeOpen.value = false;
-  }
-}
-
 onMounted(async () => {
-  document.addEventListener('click', onDocClick);
   try {
     const r = await fetch('/api/settings');
     if (r.ok) {
@@ -194,7 +114,6 @@ onMounted(async () => {
   }
   site.load();
 });
-onBeforeUnmount(() => document.removeEventListener('click', onDocClick));
 </script>
 
 <style scoped>

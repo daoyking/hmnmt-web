@@ -183,7 +183,7 @@ async function submit() {
   text-transform: uppercase;
   padding: 4px 12px;
   border-radius: 20px;
-  background: rgba(30, 111, 255, 0.1);
+  background: rgba(64, 158, 255, 0.1);
   margin-bottom: 10px;
 }
 .iq-title {
@@ -210,9 +210,8 @@ async function submit() {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: var(--brand-grad);
+  background: var(--primary);
   flex: 0 0 auto;
-  box-shadow: var(--glow);
 }
 .iq-pname {
   font-size: 15px;
@@ -256,21 +255,21 @@ async function submit() {
 .iq-form :deep(.el-textarea__inner:focus) {
   box-shadow:
     inset 0 0 0 1px var(--primary),
-    0 0 0 3px rgba(30, 111, 255, 0.14);
+    0 0 0 3px rgba(64, 158, 255, 0.14);
 }
 .iq-submit {
   width: 100%;
   margin-top: 6px;
-  border-radius: 30px;
+  border-radius: var(--radius);
   height: 48px;
   font-size: 16px;
   font-weight: 600;
-  background: var(--brand-grad);
-  border: none;
-  box-shadow: var(--glow);
+  background: var(--primary);
+  border: 1px solid var(--primary);
 }
 .iq-submit:hover {
-  box-shadow: 0 14px 40px rgba(30, 111, 255, 0.5);
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
 }
 
 @media (max-width: 560px) {

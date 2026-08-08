@@ -1,30 +1,75 @@
 <template>
   <div class="brand-logo" :class="`variant-${variant}`" role="img" :aria-label="ariaLabel">
-    <svg viewBox="0 0 64 64" class="brand-mark" aria-hidden="true">
+    <!--
+      图形完全取自原站 site/hongmeng-logo-3.svg（鸿雁 + 分子翅膀 + H 字母）。
+      原 svg 底部的「鸿萌新材料 / Innovation · Technology · Materials」两行文字未搬运，
+      因为页头/页脚已有站点名，避免重复；此处仅保留图标 mark。
+      viewBox 由原始 0 0 500 500 收紧到 mark 的实际包围盒，去掉文字留下的空白。
+    -->
+    <svg viewBox="72 98 306 222" class="brand-mark" aria-hidden="true">
       <defs>
-        <linearGradient :id="gradId" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" class="stop-start" />
-          <stop offset="100%" class="stop-end" />
+        <linearGradient :id="birdGradId" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#00B4D8" />
+          <stop offset="100%" stop-color="#1E6FD9" />
+        </linearGradient>
+        <linearGradient :id="moleculeGradId" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#1E6FD9" />
+          <stop offset="100%" stop-color="#0D3A73" />
         </linearGradient>
       </defs>
+
+      <!-- 鸿雁主体 -->
       <path
-        class="hex"
-        d="M32 4L55.7 17.7V45.3L32 59L8.3 45.3V17.7L32 4Z"
+        d="M150,300 Q250,150 350,300"
         fill="none"
-        :stroke="`url(#${gradId})`"
-        stroke-width="4"
-        stroke-linejoin="round"
-      />
-      <path
-        class="h-shape"
-        d="M19 22V42M45 22V42M19 32H45"
-        fill="none"
-        :stroke="`url(#${gradId})`"
-        stroke-width="4.5"
+        :stroke="birdStroke"
+        stroke-width="20"
         stroke-linecap="round"
-        stroke-linejoin="round"
       />
+
+      <!-- 分子翅膀 -->
+      <g transform="translate(200, 220)">
+        <!-- 左侧翅膀分子结构 -->
+        <circle cx="-50" cy="0" r="8" :fill="moleculeFill" />
+        <circle cx="-80" cy="-30" r="8" :fill="moleculeFill" />
+        <circle cx="-80" cy="30" r="8" :fill="moleculeFill" />
+        <circle cx="-110" cy="0" r="8" :fill="moleculeFill" />
+
+        <!-- 右侧翅膀分子结构 -->
+        <circle cx="50" cy="0" r="8" :fill="moleculeFill" />
+        <circle cx="80" cy="-30" r="8" :fill="moleculeFill" />
+        <circle cx="80" cy="30" r="8" :fill="moleculeFill" />
+        <circle cx="110" cy="0" r="8" :fill="moleculeFill" />
+
+        <!-- 分子连接线 -->
+        <line x1="-50" y1="0" x2="-80" y2="-30" :stroke="moleculeStroke" stroke-width="3" />
+        <line x1="-50" y1="0" x2="-80" y2="30" :stroke="moleculeStroke" stroke-width="3" />
+        <line x1="-80" y1="-30" x2="-110" y2="0" :stroke="moleculeStroke" stroke-width="3" />
+        <line x1="-80" y1="30" x2="-110" y2="0" :stroke="moleculeStroke" stroke-width="3" />
+
+        <line x1="50" y1="0" x2="80" y2="-30" :stroke="moleculeStroke" stroke-width="3" />
+        <line x1="50" y1="0" x2="80" y2="30" :stroke="moleculeStroke" stroke-width="3" />
+        <line x1="80" y1="-30" x2="110" y2="0" :stroke="moleculeStroke" stroke-width="3" />
+        <line x1="80" y1="30" x2="110" y2="0" :stroke="moleculeStroke" stroke-width="3" />
+      </g>
+
+      <!-- 雁头 -->
+      <circle cx="350" cy="280" r="15" :fill="birdFill" />
+
+      <!-- H 字母标识 -->
+      <text
+        x="250"
+        y="150"
+        text-anchor="middle"
+        :fill="moleculeFill"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="60"
+        font-weight="bold"
+      >
+        H
+      </text>
     </svg>
+
     <div class="brand-text">
       <div class="brand-title">
         {{ title }}
@@ -43,7 +88,15 @@ const props = defineProps({
   variant: { type: String, default: 'header' }, // header | footer | admin
 });
 
-const gradId = `logo-grad-${Math.random().toString(36).slice(2, 9)}`;
+// 每个实例使用独立的渐变 id，避免同页多处引用时 defs 冲突
+const uid = Math.random().toString(36).slice(2, 9);
+const birdGradId = `hm-bird-${uid}`;
+const moleculeGradId = `hm-molecule-${uid}`;
+
+const birdStroke = computed(() => `url(#${birdGradId})`);
+const birdFill = computed(() => `url(#${birdGradId})`);
+const moleculeStroke = computed(() => `url(#${moleculeGradId})`);
+const moleculeFill = computed(() => `url(#${moleculeGradId})`);
 
 const title = computed(() =>
   props.variant === 'admin' ? '鸿萌新材料' : '湖北鸿萌新材料科技有限公司',
@@ -63,28 +116,14 @@ const ariaLabel = computed(() => `${title.value} · ${subtitle.value}`);
   transition: opacity 0.2s ease;
 }
 .brand-logo:hover {
-  opacity: 0.92;
+  opacity: 0.88;
 }
 
+/* 宽高比由 viewBox 决定（306:222），按高度自适应缩放 */
 .brand-mark {
-  width: var(--mark-size, 40px);
+  width: auto;
   height: var(--mark-size, 40px);
   flex-shrink: 0;
-  filter: drop-shadow(0 0 0 transparent);
-  transition:
-    filter 0.3s ease,
-    transform 0.3s ease;
-}
-.brand-logo:hover .brand-mark {
-  filter: drop-shadow(0 0 10px rgba(30, 111, 255, 0.45));
-  transform: scale(1.04);
-}
-
-.stop-start {
-  stop-color: var(--logo-start, var(--primary, #1e6fff));
-}
-.stop-end {
-  stop-color: var(--logo-end, var(--teal, #06b6d4));
 }
 
 .brand-text {

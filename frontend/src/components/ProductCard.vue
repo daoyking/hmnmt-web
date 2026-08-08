@@ -1,8 +1,10 @@
 <template>
   <div class="product-card" role="link" tabindex="0" @click="goDetail" @keydown.enter="goDetail">
+    <!-- 产品配图：有真实图用真实图，否则用工业风装饰占位图（不含任何分子图形） -->
     <div class="product-image">
-      <img :src="cardImage" :alt="pick(product, 'name', 'name_en')" @error="onImgErr" />
+      <img :src="productImage(product)" :alt="pick(product, 'name', 'name_en')" loading="lazy" />
     </div>
+
     <div class="product-info">
       <h3>{{ pick(product, 'name', 'name_en') }}</h3>
       <p v-if="altName" class="card-name-en">
@@ -32,12 +34,13 @@
 import { computed } from 'vue';
 import { useRouter } from 'vue-router';
 import { t, pick, locale } from '../i18n';
-import { productImage } from '../utils/placeholder';
 import { categorySlug } from '../data/productTree';
+import { productImage } from '../utils/placeholder';
 
 const props = defineProps({
   product: { type: Object, required: true },
 });
+
 const router = useRouter();
 
 const noDesc = computed(() => t('noDescription'));
@@ -46,10 +49,18 @@ const sampleLabel = computed(() => t('requestSample'));
 
 const tags = computed(() => {
   try {
-    return JSON.parse(props.product.tags_json || '[]');
+    const specs = JSON.parse(props.product.specs_json || '[]');
+    if (Array.isArray(specs) && specs.length) {
+      return specs
+        .slice(0, 3)
+        .map((s) => (typeof s === 'string' ? s : s.label))
+        .filter(Boolean);
+    }
   } catch {
-    return [];
+    /* noop */
   }
+  // 退化：用英文名作为标签
+  return props.product.name_en ? [props.product.name_en] : [];
 });
 
 // 另一种语言的品名（主名随 locale 切换，副名展示另一语言，实现中英双显）
@@ -66,10 +77,6 @@ function goDetail() {
 }
 function goSample() {
   router.push('/sample');
-}
-const cardImage = computed(() => productImage(props.product));
-function onImgErr(e) {
-  e.target.src = productImage(props.product);
 }
 </script>
 
@@ -89,39 +96,22 @@ function onImgErr(e) {
   flex-direction: column;
 }
 .product-card:hover {
-  transform: translateY(-6px);
-  box-shadow:
-    0 18px 40px rgba(30, 111, 255, 0.22),
-    var(--glow-teal);
-  border-color: rgba(30, 111, 255, 0.4);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(31, 45, 61, 0.12);
+  border-color: var(--primary-light, #79bbff);
 }
 
 .product-image {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 180px;
   background: var(--bg-soft);
-  display: flex;
-  align-items: center;
-  justify-content: center;
   overflow: hidden;
 }
 .product-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.3s;
-}
-.product-card:hover .product-image img {
-  transform: scale(1.04);
-}
-.image-placeholder {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 100%;
-  color: var(--text-light);
-  font-size: 48px;
+  display: block;
 }
 
 .product-info {

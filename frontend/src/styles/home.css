@@ -36,35 +36,12 @@
   font-size: 16px;
 }
 
-/* ---------------- Banner 轮播（工业科技风 Hero） ---------------- */
+/* ---------------- Banner 轮播（朴素企业风 Hero） ---------------- */
 .home-banner {
   position: relative;
   height: 640px;
   overflow: hidden;
   background: var(--navy);
-}
-.home-banner::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(30, 111, 255, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(6, 182, 212, 0.07) 1px, transparent 1px);
-  background-size: 44px 44px;
-  -webkit-mask-image: radial-gradient(ellipse at 50% 38%, #000 28%, transparent 80%);
-  mask-image: radial-gradient(ellipse at 50% 38%, #000 28%, transparent 80%);
-}
-.home-banner::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background:
-    radial-gradient(620px 380px at 16% 28%, rgba(30, 111, 255, 0.32), transparent 70%),
-    radial-gradient(560px 340px at 86% 78%, rgba(6, 182, 212, 0.26), transparent 70%);
 }
 .home-banner .slide {
   position: absolute;
@@ -88,19 +65,12 @@
   position: absolute;
   inset: 0;
   z-index: 1;
-  background:
-    linear-gradient(
-      90deg,
-      rgba(6, 11, 22, 0.88) 0%,
-      rgba(6, 11, 22, 0.52) 48%,
-      rgba(6, 11, 22, 0.26) 100%
-    ),
-    linear-gradient(rgba(30, 111, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(6, 182, 212, 0.05) 1px, transparent 1px);
-  background-size:
-    auto,
-    44px 44px,
-    44px 44px;
+  background: linear-gradient(
+    90deg,
+    rgba(6, 11, 22, 0.82) 0%,
+    rgba(6, 11, 22, 0.5) 48%,
+    rgba(6, 11, 22, 0.26) 100%
+  );
 }
 .home-banner .banner-content {
   position: relative;
@@ -108,7 +78,7 @@
   max-width: var(--container);
   width: 100%;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 var(--container-pad);
   color: #fff;
 }
 .home-banner .hero-badge {
@@ -121,11 +91,9 @@
   font-weight: 600;
   letter-spacing: 0.5px;
   color: #cfe6ff;
-  background: rgba(30, 111, 255, 0.14);
-  border: 1px solid rgba(30, 111, 255, 0.35);
-  border-radius: 999px;
-  backdrop-filter: blur(8px);
-  box-shadow: 0 0 22px rgba(30, 111, 255, 0.25);
+  background: rgba(64, 158, 255, 0.18);
+  border: 1px solid rgba(64, 158, 255, 0.35);
+  border-radius: var(--radius);
 }
 .home-banner .hero-badge::before {
   content: '';
@@ -133,22 +101,19 @@
   height: 7px;
   border-radius: 50%;
   background: var(--teal-light);
-  box-shadow: 0 0 10px var(--teal-light);
 }
 .home-banner .banner-content h2 {
   color: #fff;
-  font-size: 48px;
+  font-size: 44px;
   line-height: 1.25;
   margin-bottom: 18px;
-  text-shadow: 0 2px 24px rgba(30, 111, 255, 0.5);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 0.5px;
 }
 .home-banner .banner-content p {
   font-size: 19px;
   color: rgba(225, 235, 250, 0.92);
   max-width: 620px;
-  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
   line-height: 1.8;
 }
 .home-banner .hero-cta {
@@ -179,14 +144,13 @@
     box-shadow 0.2s;
 }
 .home-banner .arrow:hover {
-  background: rgba(30, 111, 255, 0.5);
-  box-shadow: var(--glow);
+  background: rgba(64, 158, 255, 0.5);
 }
 .home-banner .arrow.prev {
-  left: 24px;
+  left: 16px;
 }
 .home-banner .arrow.next {
-  right: 24px;
+  right: 16px;
 }
 .home-banner .dots {
   position: absolute;
@@ -211,22 +175,22 @@
   background: var(--teal-light);
   width: 30px;
   border-radius: 6px;
-  box-shadow: 0 0 12px var(--teal-light);
 }
 
-/* 数据指标条（悬浮 banner 底部） */
+/* 数据指标条（悬浮 banner 底部，实色面板，无毛玻璃） */
 .home-banner .hero-stats {
   position: absolute;
   left: 50%;
   bottom: 22px;
   transform: translateX(-50%);
   z-index: 4;
-  width: min(1100px, calc(100% - 48px));
+  width: calc(100% - 2 * var(--container-pad));
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 8px;
   padding: 18px 26px;
-  border-radius: 16px;
+  border-radius: var(--radius);
+  background: rgba(6, 11, 22, 0.72);
   border: 1px solid rgba(120, 160, 220, 0.2);
 }
 .home-banner .hero-stats .hs-item {
@@ -314,7 +278,7 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.12), rgba(32, 178, 170, 0.12));
+  background: rgba(64, 158, 255, 0.1);
 }
 .advantage-icon img {
   width: 40px;
@@ -368,11 +332,8 @@
     border-color 0.25s;
 }
 .cat-show-card:hover {
-  transform: translateY(-6px);
-  box-shadow:
-    0 18px 40px rgba(30, 111, 255, 0.22),
-    var(--glow-teal);
-  border-color: rgba(30, 111, 255, 0.4);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-light);
 }
 .csc-media {
   height: 150px;
@@ -404,9 +365,8 @@
   right: 12px;
   font-size: 12px;
   color: #fff;
-  background: rgba(7, 13, 26, 0.55);
-  backdrop-filter: blur(4px);
-  border-radius: 999px;
+  background: rgba(7, 13, 26, 0.72);
+  border-radius: var(--radius);
   padding: 3px 10px;
 }
 .csc-body {
@@ -430,7 +390,7 @@
 .csc-rep {
   font-size: 13px;
   color: var(--primary);
-  background: rgba(30, 111, 255, 0.08);
+  background: rgba(64, 158, 255, 0.08);
   padding: 4px 10px;
   border-radius: 8px;
   margin: 0 0 14px;
@@ -531,63 +491,6 @@
 .timeline-item .t-desc {
   font-size: 13px;
   color: var(--text-2);
-}
-
-/* ---------------- 新闻动态 ---------------- */
-.news-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
-}
-.news-card {
-  background: #fff;
-  border-radius: var(--radius);
-  overflow: hidden;
-  border: 1px solid var(--border);
-  transition:
-    transform 0.25s,
-    box-shadow 0.25s;
-}
-.news-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow-md);
-}
-.news-card .n-img {
-  height: 200px;
-  overflow: hidden;
-}
-.news-card .n-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.4s;
-}
-.news-card:hover .n-img img {
-  transform: scale(1.06);
-}
-.news-card .n-body {
-  padding: 22px;
-}
-.news-card .n-meta {
-  font-size: 13px;
-  color: var(--text-light);
-  margin-bottom: 8px;
-  display: flex;
-  gap: 12px;
-}
-.news-card .n-meta .cat {
-  color: var(--teal-dark);
-}
-.news-card h3 {
-  font-size: 18px;
-  line-height: 1.5;
-  margin-bottom: 10px;
-}
-.news-card p {
-  color: var(--text-2);
-  font-size: 14px;
-  line-height: 1.8;
-  margin: 0;
 }
 
 /* ---------------- 联系我们 ---------------- */
@@ -724,8 +627,7 @@
   .dev-positioning {
     grid-template-columns: repeat(2, 1fr);
   }
-  .product-grid,
-  .news-grid {
+  .product-grid {
     grid-template-columns: repeat(2, 1fr);
   }
   .contact-layout {
@@ -751,8 +653,7 @@
   }
   .advantages,
   .dev-positioning,
-  .product-grid,
-  .news-grid {
+  .product-grid {
     grid-template-columns: 1fr;
   }
   .contact-form .form-row {

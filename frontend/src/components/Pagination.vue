@@ -39,10 +39,9 @@ const emit = defineEmits(['change']);
   color: var(--text-light);
 }
 .pc-pagination :deep(.el-pagination.is-background .el-pager li.is-active) {
-  background: var(--brand-grad);
+  background: var(--primary);
   color: #fff;
   border: none;
-  box-shadow: var(--glow);
 }
 .pc-pagination :deep(.el-pagination.is-background .el-pager li:hover),
 .pc-pagination :deep(.el-pagination.is-background .btn-prev:hover),
