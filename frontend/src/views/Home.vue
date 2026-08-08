@@ -17,20 +17,20 @@
             {{ pick(b, 'subtitle', 'subtitle_en') }}
           </p>
           <div class="hero-cta">
-            <router-link v-if="b.link" :to="b.link" class="btn-glow">
+            <router-link v-if="b.link" :to="b.link" class="btn-cta">
               {{ t('learnMore') }}
             </router-link>
-            <router-link v-else to="/products" class="btn-glow">
+            <router-link v-else to="/products" class="btn-cta">
               {{ t('learnMore') }}
             </router-link>
-            <router-link to="/sample" class="btn-glow ghost">
+            <router-link to="/sample" class="btn-cta ghost">
               {{ t('requestSample') }}
             </router-link>
           </div>
         </div>
       </div>
       <!-- 数据指标条 -->
-      <div class="hero-stats glass">
+      <div class="hero-stats">
         <div class="hs-item">
           <span class="hs-num">{{ stats.products }}+</span
           ><span class="hs-label">{{ t('statProducts') }}</span>
@@ -181,33 +181,8 @@
       </div>
     </section>
 
-    <!-- ===== 新闻动态 ===== -->
-    <section id="news" class="section alt">
-      <div class="container">
-        <div class="section-title">
-          <h2>{{ t('news') }}</h2>
-          <p>{{ t('newsSub') }}</p>
-        </div>
-        <div class="news-grid">
-          <div v-for="n in data.news" :key="n.id" class="news-card">
-            <div class="n-img">
-              <img :src="newsCover(n)" :alt="pick(n, 'title', 'title_en')" @error="onImgErr" />
-            </div>
-            <div class="n-body">
-              <div class="n-meta">
-                <span v-if="n.category" class="cat">{{ n.category }}</span>
-                <span v-if="n.date">{{ n.date }}</span>
-              </div>
-              <h3>{{ pick(n, 'title', 'title_en') }}</h3>
-              <p>{{ pick(n, 'content', 'content_en') }}</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ===== 联系我们 ===== -->
-    <section id="contact" class="section">
+    <section id="contact" class="section alt">
       <div class="container">
         <div class="section-title">
           <h2>{{ t('contact') }}</h2>
@@ -283,13 +258,10 @@ import { ref, reactive, computed, onMounted, onUnmounted, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { t, pick, locale } from '../i18n';
 import { site, visibleProducts } from '../store/site';
-import { buildProductTree, collectProducts, categorySlug } from '../data/productTree';
+import { buildCategoryShowcase, categorySlug } from '../data/productTree';
 import { productImage, decorImage } from '../utils/placeholder';
 
 const aboutImg = '/assets/HMCorporateEnvironment1-CmO4czLo.jpeg';
-function newsCover(n) {
-  return n.cover || decorImage('news-' + (n.id || 'x'));
-}
 
 const route = useRoute();
 const data = site.state;
@@ -303,23 +275,22 @@ const stats = computed(() => {
   };
 });
 
-// 首页产品区：每个大类展示一张代表产品卡片
-const categoryShowcase = computed(() => {
-  const roots = buildProductTree(visibleProducts());
-  return roots.map((root) => {
-    const products = collectProducts(root);
-    const rep = products[0] || null;
-    const isEn = locale.value === 'en';
+// 首页产品区：每个大类展示一张代表产品卡片。
+// 注意按「分类」聚合，不能按左树一级节点聚合 —— 原站左树一级项共 8 个
+// （功能性树脂 1 / 催化剂与助剂 3 / 胺类产品 2 / 环氧稀释剂 1 / 固化剂 1），
+// 而首页要的是 5 个大类。
+const categoryShowcase = computed(() =>
+  buildCategoryShowcase(visibleProducts()).map((c) => {
+    const rep = c.products[0] || null;
     return {
-      id: root.id,
-      name: root.label,
-      nameEn: root.labelEn || root.label,
-      desc: isEn ? root.descriptionEn || '' : root.description || '',
-      count: products.length,
-      product: rep ? productImage(rep) : decorImage('cat-' + root.id),
+      id: c.slug,
+      name: c.category,
+      nameEn: c.categoryEn,
+      count: c.count,
+      product: rep ? productImage(rep) : decorImage('cat-' + c.slug),
     };
-  });
-});
+  }),
+);
 
 const cur = ref(0);
 let timer = null;
