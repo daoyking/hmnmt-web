@@ -36,13 +36,15 @@ const props = defineProps({
   collapseData: { type: Array, default: () => [] },
 });
 
-// 默认展开第一项（与原站首屏表现一致）
+// 默认展开全部折叠项
+// ⚠️ 偏离提示：原站首屏默认只展开第一项。用户显式要求「全部展开」= UX 覆盖，
+//    与原站首屏行为不同。按用户要求实现。
 const active = ref([]);
 
 watch(
   () => props.collapseData,
   (list) => {
-    active.value = list && list.length ? [list[0].name] : [];
+    active.value = list && list.length ? list.map((item) => item.name) : [];
   },
   { immediate: true, deep: false },
 );

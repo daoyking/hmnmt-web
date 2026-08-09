@@ -97,4 +97,9 @@ function cellText(row, prop) {
 .hm-table tbody tr:last-child td {
   border-bottom: none;
 }
+/* 斑马纹：原站无斑马纹（CSS 无 nth-child 规则、el-table 无 stripe prop），
+   按用户要求添加。偶数行用 --surface-2（浅色 #f1f5fb / 深色 #162036），与品牌色协调。 */
+.hm-table tbody tr:nth-child(even) {
+  background: var(--surface-2);
+}
 </style>
