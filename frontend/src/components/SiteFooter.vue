@@ -5,7 +5,7 @@
         <div class="footer-col">
           <BrandLogo variant="footer" class="footer-logo" />
           <p class="company-desc">
-            {{ settings?.site_name || '湖北鸿萌新材料科技有限公司' }}{{ t('footerDesc') }}
+            {{ t('footerDesc') }}
           </p>
           <div class="social">
             <a href="javascript:void(0)" title="微信" aria-label="微信">

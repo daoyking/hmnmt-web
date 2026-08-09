@@ -33,8 +33,8 @@ const messages = {
     // 关于页
     aboutHeading: '关于鸿萌新材料',
     devSub: '企业发展核心',
-    visionMission: '(一)愿景使命',
-    corePositioning: '(二)核心定位',
+    visionMission: '（一）愿景使命',
+    corePositioning: '（二）核心定位',
     visionLabel: '愿景：',
     missionLabel: '使命：',
 
@@ -50,7 +50,7 @@ const messages = {
     formName: '姓名',
     formPhone: '电话',
     formEmail: '邮箱',
-    formContent: '留言内容',
+    formContent: '留言',
     submitBtn: '提交',
     formOk: '提交成功！',
     formErr: '请检查表单填写！',
@@ -79,7 +79,8 @@ const messages = {
     modeSystem: '跟随系统',
 
     // 页脚 / 杂项
-    footerDesc: '致力于研发和生产高品质化工新材料，为客户提供专业的解决方案。',
+    footerDesc:
+      '湖北鸿萌新材料科技有限公司致力于研发和生产高品质化工新材料，为客户提供专业的解决方案。',
     loading: '加载中…',
     productNotFound: '未找到该产品',
     noDescription: '暂无产品描述',
@@ -118,10 +119,10 @@ const messages = {
     tabSpecs: '技术指标',
     tabFeatures: '主要特点',
     tabApplication: '应用领域',
-    tabPackaging: '包装储存',
-    tabInquiry: '产品询盘',
-    openInquiry: '产品询盘',
-    inquiryTitle: '产品询盘',
+    tabPackaging: '包装与储存',
+    tabInquiry: '产品咨询',
+    openInquiry: '产品咨询',
+    inquiryTitle: '产品咨询',
     inquiryHint: '填写下方信息，我们将尽快与您联系并提供技术支持',
     inquiryName: '联系人',
     inquiryCompany: '公司名称',
@@ -147,7 +148,7 @@ const messages = {
 
     // 产品中心 / 详情 chrome
     productsSub:
-      'We provide a wide range of high-performance chemical new materials for diverse industries',
+      'We provide a variety of high-performance new chemical materials to meet the needs of different industries.',
     allProducts: 'All Products',
     pageTitleProducts: 'Product Center',
     productOverviewSub:
@@ -159,21 +160,21 @@ const messages = {
     fullscreen: 'Fullscreen',
 
     // 关于页
-    aboutHeading: 'About Hongmeng',
-    devSub: 'Core of Our Development',
-    visionMission: '(I) Vision & Mission',
+    aboutHeading: 'About Harmony New Materials',
+    devSub: 'Corporate Development Core',
+    visionMission: '(I) Vision and Mission',
     corePositioning: '(II) Core Positioning',
     visionLabel: 'Vision: ',
     missionLabel: 'Mission: ',
 
     // 新闻
-    newsSub: 'Stay updated with the latest news and industry insights from Hongmeng',
+    newsSub: 'Stay updated with the latest news and industry insights from Harmony',
 
     // 联系 / 表单（对齐 reference: common）
-    contactSub: 'Get in touch for product information and technical support',
-    addressLabel: 'Address',
-    phoneLabel: 'Phone',
-    emailLabel: 'Email',
+    contactSub: 'Feel free to contact us for more product information and technical support.',
+    addressLabel: 'Company Address',
+    phoneLabel: 'Contact Number',
+    emailLabel: 'E-mail',
     wechatLabel: 'WeChat',
     formName: 'Name',
     formPhone: 'Phone',
@@ -191,7 +192,7 @@ const messages = {
     searchNoResult: 'No relevant content found.',
     searchResults: 'Search results: ',
     searchHint: 'Type to search all products',
-    searchModalTitle: 'Search Products',
+    searchModalTitle: 'Search for Products',
     searchModalPlaceholder: 'Search product name, keyword or category…',
     hotSearch: 'Hot Searches',
     searchShortcut: 'Ctrl+K',
@@ -208,7 +209,8 @@ const messages = {
 
     // 页脚 / 杂项
     footerDesc:
-      'committed to R&D and production of high-quality chemical new materials, providing professional solutions to customers.',
+      // suspect: 旧站原文 "Co., Ltd.is" 缺少 Ltd. 与 is 之间的空格，照抄原站
+      'Hubei Harmony New Material Technology Co., Ltd.is committed to R&D and production of high-quality chemical new materials, providing professional solutions for customers.',
     loading: 'Loading…',
     productNotFound: 'Product not found',
     noDescription: 'No product description',
@@ -245,11 +247,11 @@ const messages = {
     prevPage: 'Prev',
     nextPage: 'Next',
     tabOverview: 'Overview',
-    tabSpecs: 'Specifications',
+    tabSpecs: 'Technical Specifications',
     tabFeatures: 'Key Features',
     tabApplication: 'Applications',
-    tabPackaging: 'Packaging & Storage',
-    tabInquiry: 'Inquiry',
+    tabPackaging: 'Packaging and Storage',
+    tabInquiry: 'Product Inquiry',
     openInquiry: 'Product Inquiry',
     inquiryTitle: 'Product Inquiry',
     inquiryHint: 'Fill in the form below and we will contact you shortly with technical support',
@@ -299,6 +301,7 @@ const specFieldMap = {
   总氯: 'Total Chlorine',
   无机氯: 'Inorganic Chlorine',
   可水解氯: 'Hydrolyzable Chlorine',
+  水解氯: 'Hydrolyzable Chlorine', // 旧站用 "水解氯"（非 "可水解氯"），保留别名兼容
   水份: 'Moisture',
   英文名: 'English Name',
   化学名: 'Chemical Name',
@@ -311,7 +314,7 @@ const specFieldMap = {
   活泼氢当量: 'Active Hydrogen Equivalent',
   溶解性: 'Solubility',
   主要用途: 'Main Uses',
-  包装与储存: 'Packaging & Storage',
+  包装与储存: 'Packaging and Storage',
   特性: 'Characteristics',
   柔性链段: 'Flexible Chain Segment',
   低毒性: 'Low Toxicity',
@@ -395,7 +398,7 @@ const SUB_SERIES_EN = {
   '丙烯酸树脂（热塑性）': 'Thermoplastic Acrylic Resin',
   水性环氧树脂: 'Waterborne Epoxy Resin',
   水性醇酸树脂: 'Waterborne Alkyd Resin',
-  聚醚胺: 'Polyetheramine',
+  聚醚胺: 'Polyetheramine ', // suspect: 旧站原文末尾有尾随空格，照抄
   特种胺: 'Specialty Amines',
   通用型活性稀释剂: 'General-Purpose Reactive Diluent',
   高纯度活性稀释剂: 'High-Purity Reactive Diluent',
