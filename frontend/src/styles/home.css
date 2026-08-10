@@ -255,11 +255,19 @@
   gap: 24px;
   margin-top: 56px;
 }
+/* 【UX 偏离：图标尺寸按用户截图要求放大】
+   原站归档产物（site/rendered_dom.html + site/assets/index-CYw0LgkT.css）只保留了
+   .advantage-icon 的 DOM 结构，对应的 scoped 样式分块（data-v-3b0bb22e）未被抓取，
+   因此原站精确像素值无从核实。此处按用户截图示意放大，属主动偏离 1:1：
+     .advantage-item padding  32px 24px -> 36px 28px
+     .advantage-icon          64x64     -> 84x84（圆角同步 16 -> 20）
+     .advantage-icon img      40x40     -> 54x54
+   除本组数值外不改动其它视觉元素。 */
 .advantage-item {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 32px 24px;
+  padding: 36px 28px;
   text-align: center;
   transition:
     transform 0.25s,
@@ -270,10 +278,10 @@
   box-shadow: var(--shadow-md);
 }
 .advantage-icon {
-  width: 64px;
-  height: 64px;
-  border-radius: 16px;
-  margin: 0 auto 18px;
+  width: 84px;
+  height: 84px;
+  border-radius: 20px;
+  margin: 0 auto 20px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -281,8 +289,8 @@
   background: rgba(64, 158, 255, 0.1);
 }
 .advantage-icon img {
-  width: 40px;
-  height: 40px;
+  width: 54px;
+  height: 54px;
   object-fit: contain;
 }
 .advantage-item h4 {

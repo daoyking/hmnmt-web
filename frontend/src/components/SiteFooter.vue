@@ -49,14 +49,19 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue';
 import { t, pick, tGroup } from '../i18n';
+import { HIDDEN_CATEGORIES } from '../store/site';
 import BrandLogo from './BrandLogo.vue';
 
 const settings = ref(null);
 const footerLinks = ref([]);
 
+// footer_links 表按原站页脚「产品分类」列忠实存了 7 个分类；其中化工中间体 / 化工试剂
+// 在源数据中无产品，与产品列表一致地在展示层隐藏（数据层不删，见 store/site.js 的
+// HIDDEN_CATEGORIES 与 visibleProducts()）。
 const groupList = computed(() => {
   const map = {};
   for (const l of footerLinks.value) {
+    if (HIDDEN_CATEGORIES.includes(l.title)) continue;
     if (!map[l.group_name]) map[l.group_name] = [];
     map[l.group_name].push(l);
   }

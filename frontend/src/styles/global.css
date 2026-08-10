@@ -51,8 +51,202 @@
   --brand-grad-soft: linear-gradient(135deg, rgba(64, 158, 255, 0.14), rgba(64, 158, 255, 0.12));
 }
 
-/* 原站为纯浅色站点（index-CYw0LgkT.css 中仅有 color-scheme:light，无任何 .dark 规则），
-   故此处不再提供深色模式覆盖。 */
+/* 深色模式：由 store/theme.js + html[data-theme] 驱动 */
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --primary: #5eb2ff;
+  --primary-dark: #3d9bff;
+  --primary-light: #8ac8ff;
+  --teal: #79bbff;
+  --teal-dark: #4aa8ff;
+  --teal-light: #a8d3ff;
+  --gold: #f0b35a;
+
+  --text: #c9d6ec;
+  --text-2: #9db0cc;
+  --text-light: #7b8fab;
+  --bg: #0b1220;
+  --bg-soft: #0f172a;
+  --bg-soft-2: #141d2f;
+  --surface: #0f172a;
+  --surface-2: #162036;
+  --heading: #e8eef8;
+
+  --nav-bg: #0b1220;
+  --nav-text: #c9d6ec;
+  --footer-bg: #070b14;
+  --footer-text: #8aa0c0;
+  --border: #233044;
+  --white: #ffffff;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.4);
+
+  --brand-grad: linear-gradient(135deg, #5eb2ff 0%, #79bbff 100%);
+  --brand-grad-soft: linear-gradient(135deg, rgba(94, 178, 255, 0.16), rgba(121, 187, 255, 0.12));
+}
+
+[data-theme='dark'] body {
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* 【UX 偏离：滚动条加粗按用户要求】深色模式同步加深（原 #3d4f6b / hover #52688a），
+   宽高与圆角复用浅色模式的 ::-webkit-scrollbar 规则（13px），详见文件下方注释。 */
+[data-theme='dark'] ::-webkit-scrollbar-thumb {
+  background: #4d628a;
+  border-color: var(--bg);
+}
+
+[data-theme='dark'] ::-webkit-scrollbar-thumb:hover {
+  background: #6480ab;
+}
+
+[data-theme='dark'] * {
+  scrollbar-color: #4d628a transparent;
+}
+
+/* 深色模式下的顶部导航 */
+[data-theme='dark'] .site-header {
+  background: var(--nav-bg);
+  border-bottom-color: var(--border);
+}
+
+[data-theme='dark'] .nav-menu > li > a,
+[data-theme='dark'] .nav-menu > li > .nav-link {
+  color: var(--nav-text);
+}
+
+[data-theme='dark'] .nav-sub {
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+
+[data-theme='dark'] .nav-sub li a {
+  color: var(--text);
+}
+
+[data-theme='dark'] .nav-sub li a:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--primary);
+}
+
+[data-theme='dark'] .nav-toggle {
+  color: var(--nav-text);
+}
+
+@media (max-width: 768px) {
+  [data-theme='dark'] .nav-menu.open {
+    background: var(--surface);
+  }
+}
+
+/* 深色模式下的搜索框与按钮 */
+[data-theme='dark'] .search-input {
+  background: var(--surface-2);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+[data-theme='dark'] .search-input:focus {
+  background: var(--surface);
+}
+
+[data-theme='dark'] .ctrl-btn {
+  background: var(--surface-2);
+  border-color: var(--border);
+  color: var(--text-2);
+}
+
+[data-theme='dark'] .ctrl-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+[data-theme='dark'] .lang-btn .sep {
+  color: var(--text-light);
+}
+
+[data-theme='dark'] .lang-btn span.on {
+  color: var(--primary);
+}
+
+/* 深色模式下的页脚 */
+[data-theme='dark'] .site-footer {
+  background: var(--footer-bg);
+  color: var(--footer-text);
+}
+
+[data-theme='dark'] .site-footer .company-desc {
+  color: #8aa0c0;
+}
+
+[data-theme='dark'] .site-footer .footer-col a {
+  color: #8aa0c0;
+}
+
+[data-theme='dark'] .site-footer .footer-col a:hover {
+  color: var(--teal-light);
+}
+
+[data-theme='dark'] .site-footer .footer-bottom {
+  color: #5f7394;
+}
+
+/* 深色模式下的通用按钮 */
+[data-theme='dark'] .btn-cta.ghost {
+  background: transparent;
+  color: var(--primary);
+  border-color: var(--border);
+}
+
+[data-theme='dark'] .btn-cta.ghost:hover {
+  background: rgba(94, 178, 255, 0.1);
+  border-color: var(--primary);
+}
+
+/* 主题下拉菜单 */
+.theme-dropdown-pop .el-dropdown-menu {
+  padding: 6px;
+  min-width: 132px;
+}
+
+.theme-dropdown-pop .el-dropdown-menu__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.theme-dropdown-pop .el-dropdown-menu__item .el-icon {
+  font-size: 15px;
+  color: var(--text-2);
+}
+
+.theme-dropdown-pop .el-dropdown-menu__item.is-active {
+  color: var(--primary);
+  background: var(--bg-soft);
+}
+
+.theme-dropdown-pop .el-dropdown-menu__item.is-active .el-icon {
+  color: var(--primary);
+}
+
+[data-theme='dark'] .theme-dropdown-pop .el-dropdown-menu {
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+
+[data-theme='dark'] .theme-dropdown-pop .el-dropdown-menu__item {
+  color: var(--text);
+}
+
+[data-theme='dark'] .theme-dropdown-pop .el-dropdown-menu__item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
 
 * {
   box-sizing: border-box;
@@ -104,25 +298,30 @@ button {
   cursor: pointer;
 }
 
-/* 滚动条（朴素灰，不使用彩色渐变） */
+/* 滚动条（朴素灰，不使用彩色渐变）
+   【UX 偏离：滚动条加粗按用户要求】原站使用浏览器默认滚动条样式，本站原实现为
+   width/height 10px + thumb #c0c4cc。按用户要求整体加粗并加深，属主动偏离 1:1：
+     宽高      10px    -> 13px
+     thumb     #c0c4cc -> #a0a8b4（hover #8b94a3）
+   深色模式的对应规则同步加深，见文件上方 [data-theme='dark'] 区块。 */
 ::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
+  width: 13px;
+  height: 13px;
 }
 ::-webkit-scrollbar-track {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: #c0c4cc;
+  background: #a0a8b4;
   border-radius: 10px;
-  border: 2px solid var(--bg);
+  border: 3px solid var(--bg);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #a8abb2;
+  background: #8b94a3;
 }
 * {
-  scrollbar-width: thin;
-  scrollbar-color: #c0c4cc transparent;
+  scrollbar-width: auto;
+  scrollbar-color: #a0a8b4 transparent;
 }
 
 /* 内容容器：铺满视口宽度，仅保留必要的左右内边距 */

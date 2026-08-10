@@ -270,14 +270,36 @@ function seed() {
     `INSERT INTO contact (id, address, phone, email, wechat, map_embed, updated_at) VALUES (1,?,?,?,?,?,?)`,
   ).run('湖北省武汉市武汉经济技术开发区武汉经开未来城1栋702', '', '', '', '', now);
 
+  // 「产品中心」分组的 7 个条目与顺序 = 原站页脚「产品分类」列逐条一致
+  // （site/rendered_dom.html 的 .footer-column > .footer-title「产品分类」，
+  //  对应 i18n productCenter.* 的 7 个键：functionalResin / catalystsAndAdditives /
+  //  aminoAcids / epoxyDiluents / crossLinkingAgents / chemicalIntermediates /
+  //  chemicalReagents）。链接指向新站 /products/:slug 路由，slug 取自
+  //  frontend/src/data/productTreeData.js 的 categoryKey，与原站 /product/:slug 同名。
+  //  化工中间体 / 化工试剂 在源数据中无产品，数据层照原站忠实保留，
+  //  由前端 HIDDEN_CATEGORIES 在展示层统一隐藏（见 frontend/src/store/site.js）。
   const footer = [
     { group_name: '关于我们', title: '公司简介', link: '/about', sort: 1 },
     { group_name: '关于我们', title: '企业发展', link: '/development', sort: 2 },
-    { group_name: '产品中心', title: '功能性树脂', link: '/products?cat=功能性树脂', sort: 3 },
-    { group_name: '产品中心', title: '催化剂与助剂', link: '/products?cat=催化剂与助剂', sort: 4 },
-    { group_name: '产品中心', title: '胺类产品', link: '/products?cat=胺类产品', sort: 5 },
-    { group_name: '联系我们', title: '联系方式', link: '/contact', sort: 6 },
-    { group_name: '联系我们', title: '申请样品', link: '/sample', sort: 7 },
+    { group_name: '产品中心', title: '功能性树脂', link: '/products/functionalResin', sort: 3 },
+    {
+      group_name: '产品中心',
+      title: '催化剂与助剂',
+      link: '/products/catalystsAndAdditives',
+      sort: 4,
+    },
+    { group_name: '产品中心', title: '胺类产品', link: '/products/aminoAcids', sort: 5 },
+    { group_name: '产品中心', title: '环氧稀释剂', link: '/products/epoxyDiluents', sort: 6 },
+    { group_name: '产品中心', title: '固化剂', link: '/products/crossLinkingAgents', sort: 7 },
+    {
+      group_name: '产品中心',
+      title: '化工中间体',
+      link: '/products/chemicalIntermediates',
+      sort: 8,
+    },
+    { group_name: '产品中心', title: '化工试剂', link: '/products/chemicalReagents', sort: 9 },
+    { group_name: '联系我们', title: '联系方式', link: '/contact', sort: 10 },
+    { group_name: '联系我们', title: '申请样品', link: '/sample', sort: 11 },
   ];
   const fi = db.prepare('INSERT INTO footer_links (group_name,title,link,sort) VALUES (?,?,?,?)');
   footer.forEach((f) => fi.run(f.group_name, f.title, f.link, f.sort));
@@ -531,12 +553,17 @@ function migrateEn() {
   );
   enNews.forEach((n) => upN.run(n.title_en, n.content_en, n.title));
 
+  // 产品分类的英文名逐字取自原站 en-US 词典 productCenter.*（见 site/assets/index-BoXrfYAS.js）
   const enFooter = [
     { title: '公司简介', title_en: 'Company Profile' },
     { title: '企业发展', title_en: 'Company Development' },
-    { title: '功能性树脂', title_en: 'Functional Resins' },
-    { title: '催化剂与助剂', title_en: 'Catalysts & Additives' },
+    { title: '功能性树脂', title_en: 'Functional Resin' },
+    { title: '催化剂与助剂', title_en: 'Catalysts and Additives' },
     { title: '胺类产品', title_en: 'Amine Products' },
+    { title: '环氧稀释剂', title_en: 'Epoxy Diluents' },
+    { title: '固化剂', title_en: 'Curing Agent' },
+    { title: '化工中间体', title_en: 'Chemical Intermediates' },
+    { title: '化工试剂', title_en: 'Chemical Reagents' },
     { title: '联系方式', title_en: 'Contact Info' },
     { title: '申请样品', title_en: 'Request Sample' },
   ];

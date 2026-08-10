@@ -82,12 +82,7 @@
         <div v-if="advantages.length" class="advantages">
           <div v-for="(a, i) in advantages" :key="i" class="advantage-item">
             <div class="advantage-icon">
-              <img
-                :src="
-                  i % 2 === 0 ? '/assets/Trophy-Dm37YZlG.png' : '/assets/TrophyBase-j5ygAfqf.png'
-                "
-                alt=""
-              />
+              <img :src="advantageIcon(i)" alt="" />
             </div>
             <h4>{{ a.title }}</h4>
             <p>{{ a.desc }}</p>
@@ -322,6 +317,18 @@ const advantages = computed(() => {
     return [];
   }
 });
+
+// 四个优势图标：与原站 site/rendered_dom.html 中 .advantage-icon 的图片逐位一致
+// （技术领先 Trophy / 质量认证 TrophyBase / 专业团队 User / 稳定供应 DataLine）。
+const ADVANTAGE_ICONS = [
+  '/assets/Trophy-Dm37YZlG.png',
+  '/assets/TrophyBase-j5ygAfqf.png',
+  '/assets/User-CcG0QGPD.png',
+  '/assets/DataLine-B5C99JN_.png',
+];
+function advantageIcon(i) {
+  return ADVANTAGE_ICONS[i % ADVANTAGE_ICONS.length];
+}
 const positioning = computed(() => {
   const src =
     locale.value === 'en'
