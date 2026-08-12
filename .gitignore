@@ -36,3 +36,7 @@ Thumbs.db
 # 编辑器
 .idea/
 .vscode/
+
+# 验证截图（一次性视觉验收产物，可由脚本随时重新生成，不入库）
+screenshots/
+frontend/screenshots/
