@@ -1,106 +1,40 @@
 <template>
-  <div class="brand-logo" :class="`variant-${variant}`" role="img" :aria-label="ariaLabel">
-    <svg viewBox="0 0 64 64" class="brand-mark" aria-hidden="true">
-      <defs>
-        <linearGradient :id="gradId" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" class="stop-start" />
-          <stop offset="100%" class="stop-end" />
-        </linearGradient>
-      </defs>
-      <path
-        class="hex"
-        d="M32 4L55.7 17.7V45.3L32 59L8.3 45.3V17.7L32 4Z"
-        fill="none"
-        :stroke="`url(#${gradId})`"
-        stroke-width="4"
-        stroke-linejoin="round"
-      />
-      <path
-        class="h-shape"
-        d="M19 22V42M45 22V42M19 32H45"
-        fill="none"
-        :stroke="`url(#${gradId})`"
-        stroke-width="4.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      />
-    </svg>
-    <div class="brand-text">
-      <div class="brand-title">
-        {{ title }}
-      </div>
-      <div class="brand-sub">
-        {{ subtitle }}
-      </div>
-    </div>
+  <div class="brand-logo" role="img" :aria-label="ariaLabel">
+    <!-- 图标与文字已合成在 PNG 中：浅色模式用 logo-icon-light，深色模式用 logo-icon-dark -->
+    <img class="brand-mark" :src="logoSrc" alt="" width="100" height="100" />
   </div>
 </template>
 
 <script setup>
 import { computed } from 'vue';
+import { theme } from '../store/theme';
 
-defineProps({
-  variant: { type: String, default: 'admin' }, // admin
+// theme.isDark 为 ref，需经 computed 后在模板中自动解包
+const isDark = computed(() => theme.isDark.value);
+
+// admin 部署在后端 /admin 子路径下，Vite base 为 /admin/
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// 矢量 SVG：任意像素密度下都清晰
+const logoSrc = computed(() => {
+  return `${base}/logo/${isDark.value ? 'logo-icon-dark.svg' : 'logo-icon-light.svg'}`;
 });
 
-const gradId = `logo-grad-${Math.random().toString(36).slice(2, 9)}`;
-
-const title = computed(() => '鸿萌新材料');
-const subtitle = computed(() => 'HONGMENG MATERIALS');
-const ariaLabel = computed(() => `${title.value} · ${subtitle.value}`);
+const ariaLabel = '湖北鸿萌新材料科技有限公司 · Hubei Harmony New Material Technology Co., Ltd.';
 </script>
 
 <style scoped>
 .brand-logo {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   text-decoration: none;
   transition: opacity 0.2s ease;
 }
 .brand-logo:hover {
   opacity: 0.92;
 }
-
 .brand-mark {
   width: var(--mark-size, 34px);
-  height: var(--mark-size, 34px);
+  height: auto;
   flex-shrink: 0;
-  filter: drop-shadow(0 0 0 transparent);
-  transition:
-    filter 0.3s ease,
-    transform 0.3s ease;
-}
-.brand-logo:hover .brand-mark {
-  filter: drop-shadow(0 0 10px rgba(30, 111, 255, 0.5));
-  transform: scale(1.04);
-}
-
-.stop-start {
-  stop-color: var(--logo-start, var(--hm-brand, #1e6fff));
-}
-.stop-end {
-  stop-color: var(--logo-end, var(--hm-cyan, #06b6d4));
-}
-
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.18;
-}
-.brand-title {
-  font-size: 14px;
-  font-weight: 700;
-  color: #fff;
-  letter-spacing: 0.2px;
-  white-space: nowrap;
-}
-.brand-sub {
-  font-size: 9px;
-  font-weight: 600;
-  color: var(--hm-sidebar-sub, #5d6f8c);
-  letter-spacing: 0.6px;
-  text-transform: uppercase;
-  white-space: nowrap;
 }
 </style>

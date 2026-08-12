@@ -1,0 +1,31 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="鸿萌 品牌标志图形">
+  <title>鸿萌 Logo 标志图形</title>
+  <defs>
+    <linearGradient id="gIL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2D5B"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#35E0F2"/>
+    </linearGradient>
+  </defs>
+  <!-- 平顶六角徽章（新材料/化工意象） -->
+  <path d="M115 60 L87.5 12.37 L32.5 12.37 L5 60 L32.5 107.63 L87.5 107.63 Z" fill="url(#gIL)"/>
+  <!-- 顶部柔光，增加立体感 -->
+  <path d="M115 60 L87.5 12.37 L32.5 12.37 L5 60 L32.5 107.63 L87.5 107.63 Z" fill="#FFFFFF" opacity="0.06"/>
+  <!-- H 字母骨架（白色键） -->
+  <g fill="#FFFFFF">
+    <rect x="40" y="35" width="11" height="50" rx="5.5"/>
+    <rect x="69" y="35" width="11" height="50" rx="5.5"/>
+    <rect x="40" y="54.5" width="40" height="11" rx="5.5"/>
+  </g>
+  <!-- 分子端节点（球棍模型，品牌青） -->
+  <g fill="#35E0F2">
+    <circle cx="45.5" cy="35" r="9" opacity="0.18"/>
+    <circle cx="45.5" cy="85" r="9" opacity="0.18"/>
+    <circle cx="74.5" cy="35" r="9" opacity="0.18"/>
+    <circle cx="74.5" cy="85" r="9" opacity="0.18"/>
+    <circle cx="45.5" cy="35" r="5.5"/>
+    <circle cx="45.5" cy="85" r="5.5"/>
+    <circle cx="74.5" cy="35" r="5.5"/>
+    <circle cx="74.5" cy="85" r="5.5"/>
+  </g>
+</svg>

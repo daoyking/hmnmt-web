@@ -29,10 +29,10 @@
   --hm-shadow: 0 8px 24px rgba(20, 45, 90, 0.06);
   --hm-shadow-lg: 0 16px 40px rgba(20, 45, 90, 0.12);
 
-  /* 侧边栏（始终深色） */
-  --hm-sidebar-bg: linear-gradient(180deg, #0c1424 0%, #122036 100%);
-  --hm-sidebar-text: #9fb0c9;
-  --hm-sidebar-sub: #5d6f8c;
+  /* 侧边栏（浅色模式：浅底深字；深色模式覆盖见下方 [data-theme='dark']） */
+  --hm-sidebar-bg: linear-gradient(180deg, #ffffff 0%, #f4f8fd 100%);
+  --hm-sidebar-text: #475569;
+  --hm-sidebar-sub: #93a1b5;
 
   /* Logo 渐变（模式自适应） */
   --logo-start: var(--hm-brand);
@@ -58,6 +58,8 @@
   --hm-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
   --hm-shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
   --hm-sidebar-bg: linear-gradient(180deg, #070c16 0%, #0d1626 100%);
+  --hm-sidebar-text: #9fb0c9;
+  --hm-sidebar-sub: #5d6f8c;
 
   /* Logo 渐变：深色模式下更亮更通透 */
   --logo-start: var(--hm-cyan);

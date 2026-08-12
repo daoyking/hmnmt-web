@@ -43,6 +43,34 @@
           <span class="sep">/</span>
           <span :class="{ on: locale === 'zh' }">中</span>
         </button>
+
+        <!-- 主题切换（恢复入口） -->
+        <el-dropdown
+          class="theme-dropdown"
+          trigger="click"
+          popper-class="theme-dropdown-pop"
+          @command="setTheme"
+        >
+          <button class="ctrl-btn theme-btn" :title="t('themeTitle')">
+            <el-icon v-if="!isDark"><Sunny /></el-icon>
+            <el-icon v-else><Moon /></el-icon>
+          </button>
+          <template #dropdown>
+            <el-dropdown-menu>
+              <el-dropdown-item
+                v-for="m in MODES"
+                :key="m"
+                :command="m"
+                :class="{ 'is-active': theme === m }"
+              >
+                <el-icon v-if="m === 'light'"><Sunny /></el-icon>
+                <el-icon v-else-if="m === 'dark'"><Moon /></el-icon>
+                <el-icon v-else><Monitor /></el-icon>
+                <span>{{ t(`mode${m.charAt(0).toUpperCase() + m.slice(1)}`) }}</span>
+              </el-dropdown-item>
+            </el-dropdown-menu>
+          </template>
+        </el-dropdown>
       </div>
     </div>
   </header>
@@ -51,10 +79,14 @@
 <script setup>
 import { ref, onMounted } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
+import { Sunny, Moon, Monitor } from '@element-plus/icons-vue';
 import { t, tCat, locale, toggleLocale } from '../i18n';
 import { site } from '../store/site';
+import { theme, isDark, setTheme } from '../store/theme';
 import BrandLogo from './BrandLogo.vue';
 import GlobalSearch from './GlobalSearch.vue';
+
+const MODES = ['light', 'dark', 'system'];
 
 const settings = ref(null);
 const mobileOpen = ref(false);

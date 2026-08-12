@@ -183,76 +183,18 @@
           <h2>{{ t('contact') }}</h2>
           <p>{{ t('contactSub') }}</p>
         </div>
-        <div class="contact-layout">
-          <div class="contact-left">
-            <div v-if="data.contact?.address" class="info-item">
-              <div class="info-icon">📍</div>
-              <div class="info-content">
-                <h4>{{ t('addressLabel') }}</h4>
-                <p>{{ data.contact.address }}</p>
-              </div>
-            </div>
-            <div v-if="data.contact?.phone" class="info-item">
-              <div class="info-icon">📞</div>
-              <div class="info-content">
-                <h4>{{ t('phoneLabel') }}</h4>
-                <p>{{ data.contact.phone }}</p>
-              </div>
-            </div>
-            <div v-if="data.contact?.email" class="info-item">
-              <div class="info-icon">✉️</div>
-              <div class="info-content">
-                <h4>{{ t('emailLabel') }}</h4>
-                <p>{{ data.contact.email }}</p>
-              </div>
-            </div>
-            <div v-if="data.contact?.wechat" class="info-item">
-              <div class="info-icon">💬</div>
-              <div class="info-content">
-                <h4>{{ t('wechatLabel') }}</h4>
-                <p>{{ data.contact.wechat }}</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="contact-form">
-            <h3>{{ t('contact') }}</h3>
-            <div class="form-row">
-              <div class="field">
-                <label>{{ t('formName') }}</label>
-                <input v-model="form.name" :placeholder="t('formName')" />
-              </div>
-              <div class="field">
-                <label>{{ t('formPhone') }}</label>
-                <input v-model="form.phone" :placeholder="t('formPhone')" />
-              </div>
-            </div>
-            <div class="field">
-              <label>{{ t('formEmail') }}</label>
-              <input v-model="form.email" :placeholder="t('formEmail')" />
-            </div>
-            <div class="field">
-              <label>{{ t('formContent') }}</label>
-              <textarea v-model="form.content" :placeholder="t('formContent')" />
-            </div>
-            <button class="submit-btn" @click="submit">
-              {{ t('submitBtn') }}
-            </button>
-            <div v-if="tip" class="form-tip" :class="tip.ok ? 'ok' : 'err'">
-              {{ tip.message }}
-            </div>
-          </div>
-        </div>
+        <ContactSection source="home" />
       </div>
     </section>
   </div>
 </template>
 
 <script setup>
-import { ref, reactive, computed, onMounted, onUnmounted, watch } from 'vue';
+import { ref, computed, onMounted, onUnmounted, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { t, pick, locale } from '../i18n';
 import { site, visibleProducts } from '../store/site';
+import ContactSection from '../components/ContactSection.vue';
 import { buildCategoryShowcase, categorySlug } from '../data/productTree';
 import { productImage, decorImage } from '../utils/placeholder';
 
@@ -345,31 +287,8 @@ function onImgErr(e) {
   e.target.src = decorImage('__fb__');
 }
 
-const form = reactive({ name: '', phone: '', email: '', content: '' });
-const tip = ref(null);
-async function submit() {
-  tip.value = null;
-  if (!form.name || !form.content) {
-    tip.value = { ok: false, message: t('formErr') };
-    return;
-  }
-  try {
-    const r = await fetch('/api/contact/message', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ ...form }),
-    });
-    const d = await r.json();
-    if (r.ok) {
-      tip.value = { ok: true, message: d.message || t('formOk') };
-      form.name = form.phone = form.email = form.content = '';
-    } else {
-      tip.value = { ok: false, message: d.error || t('formErr') };
-    }
-  } catch (e) {
-    tip.value = { ok: false, message: t('formNetErr') };
-  }
-}
+// 联系区块（信息卡 + 留言表单）已整体抽到 components/ContactSection.vue，
+// 与 /contact 独立页共用，故此处不再保留表单 state 与提交逻辑。
 
 function scrollToHash(hash) {
   const el = document.querySelector(hash);

@@ -1,10 +1,11 @@
 // admin/src/store/theme.js
 // 明暗模式：light / dark / system（跟随系统），写入 html.dark 类，驱动 Element Plus 暗色主题
-import { reactive, watch } from 'vue';
+import { reactive, ref, watch } from 'vue';
 
 const MODE_KEY = 'hmnmt-admin-mode';
 
 const state = reactive({ mode: 'dark' });
+const isDark = ref(true);
 
 function load() {
   try {
@@ -25,6 +26,7 @@ function apply() {
   const root = document.documentElement;
   root.classList.toggle('dark', dark);
   root.dataset.theme = dark ? 'dark' : 'light';
+  isDark.value = dark;
 }
 
 function setMode(m) {
@@ -49,6 +51,6 @@ if (mql) {
 
 watch(state, apply);
 
-export const theme = { state, load, apply, setMode };
+export const theme = { state, isDark, load, apply, setMode };
 export const MODES = ['light', 'dark', 'system'];
 export default theme;

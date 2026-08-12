@@ -6,11 +6,9 @@
 
     <div class="login-card">
       <div class="brand">
-        <!-- eslint-disable vue/no-v-html -- markSvg 是本组件内定义的静态 SVG 常量，不含外部输入 -->
-        <span class="brand-mark" v-html="markSvg" />
-        <!-- eslint-enable vue/no-v-html -->
+        <img class="brand-mark" :src="markSrc" alt="湖北鸿萌新材料科技有限公司" />
         <div>
-          <h1>鸿萌新材料</h1>
+          <h1>湖北鸿萌新材料科技有限公司</h1>
           <p>管理后台 · Admin Console</p>
         </div>
       </div>
@@ -59,17 +57,7 @@ import { useRouter } from 'vue-router';
 import { ElMessage } from 'element-plus';
 import { post } from '../api/request';
 
-const markSvg = `<svg viewBox="0 0 32 32" width="40" height="40" aria-hidden="true">
-  <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#1e6fff"/>
-  </linearGradient></defs>
-  <path d="M16 2 L28 9 V23 L16 30 L4 23 V9 Z" fill="none" stroke="url(#lg)" stroke-width="2"/>
-  <circle cx="16" cy="16" r="3.4" fill="url(#lg)"/>
-  <circle cx="16" cy="7" r="2.2" fill="#22d3ee"/>
-  <circle cx="24" cy="20" r="2.2" fill="#1e6fff"/>
-  <circle cx="8" cy="20" r="2.2" fill="#1e6fff"/>
-  <path d="M16 16 L16 7 M16 16 L24 20 M16 16 L8 20" stroke="url(#lg)" stroke-width="1.4"/>
-</svg>`;
+const markSrc = import.meta.env.BASE_URL + 'logo/logo-icon-dark.svg';
 
 const username = ref('');
 const password = ref('');
@@ -149,6 +137,13 @@ async function login() {
   align-items: center;
   gap: 14px;
   margin-bottom: 26px;
+}
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 10px;
+  flex-shrink: 0;
 }
 .brand h1 {
   margin: 0;

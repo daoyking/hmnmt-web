@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#E7ECF3;font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC','Inter',sans-serif;-webkit-font-smoothing:antialiased;padding:28px;display:flex;flex-direction:column;gap:22px;align-items:center}
+  h1{font-size:20px;font-weight:800;color:#0B2D5B;align-self:flex-start}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:980px}
+  .panel{border-radius:18px;padding:26px 28px;display:flex;flex-direction:column;gap:18px}
+  .panel.light{background:#F4F7FB}
+  .panel.dark{background:linear-gradient(135deg,#0B2D5B,#0A1A2F)}
+  .panel .lab{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+  .panel.light .lab{color:#8294B0}
+  .panel.dark .lab{color:#7E93BA}
+  .grp{display:flex;flex-direction:column;gap:12px}
+  .size{display:flex;align-items:center;gap:14px}
+  .size .tag{font-size:11px;font-weight:600;min-width:64px}
+  .panel.light .size .tag{color:#6B7C99}
+  .panel.dark .size .tag{color:#8FA3C4}
+  img{display:block}
+  /* header simulation */
+  .sim{display:flex;align-items:center;height:64px;padding:0 22px;border-radius:12px;gap:14px}
+  .sim.light{background:#fff;box-shadow:0 2px 10px rgba(11,45,91,.08)}
+  .sim.dark{background:#0A1A2F;box-shadow:0 2px 10px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.06)}
+  .sim .nav{font-size:14px;font-weight:600;margin-left:auto}
+  .sim.light .nav{color:#5B6B82}
+  .sim.dark .nav{color:#9DB0CC}
+  .footnote{font-size:11px;color:#8294B0;align-self:flex-start}
+</style>
+</head>
+<body>
+  <h1>鸿萌品牌标志 · 矢量重绘可读性验证</h1>
+
+  <div class="row">
+    <div class="panel light">
+      <div class="lab">浅色背景</div>
+      <div class="grp">
+        <div class="size"><span class="tag">图标 120</span><img src="鸿萌-logo-icon.svg" height="120" alt=""></div>
+        <div class="size"><span class="tag">图标 48</span><img src="鸿萌-logo-icon.svg" height="48" alt=""></div>
+        <div class="size"><span class="tag">图标 32</span><img src="鸿萌-logo-icon.svg" height="32" alt=""></div>
+        <div class="size"><span class="tag">图标 24</span><img src="鸿萌-logo-icon.svg" height="24" alt=""></div>
+      </div>
+      <div class="grp">
+        <div class="size"><span class="tag">横版 48</span><img src="鸿萌-logo-horizontal.svg" height="48" alt=""></div>
+        <div class="size"><span class="tag">横版 40</span><img src="鸿萌-logo-horizontal.svg" height="40" alt=""></div>
+        <div class="size"><span class="tag">横版 32</span><img src="鸿萌-logo-horizontal.svg" height="32" alt=""></div>
+      </div>
+    </div>
+
+    <div class="panel dark">
+      <div class="lab">深色背景</div>
+      <div class="grp">
+        <div class="size"><span class="tag">图标 120</span><img src="鸿萌-logo-icon-dark.svg" height="120" alt=""></div>
+        <div class="size"><span class="tag">图标 48</span><img src="鸿萌-logo-icon-dark.svg" height="48" alt=""></div>
+        <div class="size"><span class="tag">图标 32</span><img src="鸿萌-logo-icon-dark.svg" height="32" alt=""></div>
+        <div class="size"><span class="tag">图标 24</span><img src="鸿萌-logo-icon-dark.svg" height="24" alt=""></div>
+      </div>
+      <div class="grp">
+        <div class="size"><span class="tag">横版 48</span><img src="鸿萌-logo-horizontal-dark.svg" height="48" alt=""></div>
+        <div class="size"><span class="tag">横版 40</span><img src="鸿萌-logo-horizontal-dark.svg" height="40" alt=""></div>
+        <div class="size"><span class="tag">横版 32</span><img src="鸿萌-logo-horizontal-dark.svg" height="32" alt=""></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="sim light">
+      <img src="鸿萌-logo-horizontal.svg" height="40" alt="">
+      <span class="nav">首页 · 产品 · 关于 · 联系</span>
+    </div>
+    <div class="sim dark">
+      <img src="鸿萌-logo-horizontal-dark.svg" height="40" alt="">
+      <span class="nav">首页 · 产品 · 关于 · 联系</span>
+    </div>
+  </div>
+
+  <div class="footnote">湖北鸿萌新材料科技有限公司 · Hubei Harmony New Material Technology Co., Ltd. — 纯矢量 SVG，任意尺寸清晰</div>
+</body>
+</html>

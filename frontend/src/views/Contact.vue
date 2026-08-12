@@ -5,19 +5,17 @@
   <section class="contact-section" id="contactUs">（见 site/rendered_dom.html）。其结构为：
     .section-title  h2「联系我们」+ p「欢迎与我们联系，获取更多产品信息和技术支持」
     .contact-layout
-    .contact-left   4 条 .info-item（.info-icon + .info-content > h4 + p）：
-                    公司地址 / 联系电话 / 电子邮箱 / 微信号
-                    （原站第 4 项为「上班时间」；本站 contact 表含 wechat 字段、无 working_hours）
-      .contact-right  留言表单：姓名* / 电话* / 邮箱* / 公司 / 留言* + [提交][重置]
+      .contact-left   4 条 .info-item（.info-icon + .info-content > h4 + p）：
+                      公司地址 / 联系电话 / 电子邮箱 / 上班时间
+      .contact-right  留言表单
   原站该区块【没有】公司环境图，故本页移除 infoImg。
 
-  本页因此复用与首页同一套 .contact-layout / .contact-left / .contact-form / .field
-  样式（frontend/src/styles/home.css，全局引入），与首页联系区块保持像素级一致，
-  不再使用 el-card / el-form 包装。hero 区为新站独有的页面头（原站无对应物），
-  高度对齐同级内容页 About.vue 的 280px。
+  本页与首页 #contact 共用 components/ContactSection.vue，两处结构 / 图标 / 文案完全一致，
+  差异只有一处：本页额外渲染地图（showMap），首页不渲染，避免同站两处重复出现地图。
+  hero 区为新站独有的页面头（原站无对应物），高度对齐同级内容页 About.vue 的 280px。
 -->
 <template>
-  <div v-if="d && d.contact" class="contact-root">
+  <div class="contact-root">
     <section class="contact-hero">
       <img class="ch-img" :src="heroImg" alt="" @error="onErr" />
       <div class="ch-veil" />
@@ -28,125 +26,31 @@
     </section>
 
     <div class="page">
-      <div class="contact-layout">
-        <div class="contact-left">
-          <div v-if="d.contact.address" class="info-item">
-            <div class="info-icon">
-              <el-icon><Location /></el-icon>
-            </div>
-            <div class="info-content">
-              <h4>{{ t('addressLabel') }}</h4>
-              <p>{{ d.contact.address }}</p>
-            </div>
-          </div>
-          <div v-if="d.contact.phone" class="info-item">
-            <div class="info-icon">
-              <el-icon><Phone /></el-icon>
-            </div>
-            <div class="info-content">
-              <h4>{{ t('phoneLabel') }}</h4>
-              <p>{{ d.contact.phone }}</p>
-            </div>
-          </div>
-          <div v-if="d.contact.email" class="info-item">
-            <div class="info-icon">
-              <el-icon><Message /></el-icon>
-            </div>
-            <div class="info-content">
-              <h4>{{ t('emailLabel') }}</h4>
-              <p>{{ d.contact.email }}</p>
-            </div>
-          </div>
-          <div v-if="d.contact.wechat" class="info-item">
-            <div class="info-icon">
-              <el-icon><ChatDotRound /></el-icon>
-            </div>
-            <div class="info-content">
-              <h4>{{ t('wechatLabel') }}</h4>
-              <p>{{ d.contact.wechat }}</p>
-            </div>
-          </div>
-          <!-- eslint-disable vue/no-v-html -- 内容已经 sanitizeEmbedHtml() 标签/属性双白名单净化，见 utils/sanitize.js -->
-          <div v-if="safeMapEmbed" class="map" v-html="safeMapEmbed" />
-          <!-- eslint-enable vue/no-v-html -->
-        </div>
-
-        <div class="contact-form">
-          <h3>{{ t('contact') }}</h3>
-          <div class="form-row">
-            <div class="field">
-              <label for="cf-name">{{ t('formName') }}</label>
-              <input id="cf-name" v-model="f.name" :placeholder="t('formName')" />
-            </div>
-            <div class="field">
-              <label for="cf-phone">{{ t('formPhone') }}</label>
-              <input id="cf-phone" v-model="f.phone" :placeholder="t('formPhone')" />
-            </div>
-          </div>
-          <div class="field">
-            <label for="cf-email">{{ t('formEmail') }}</label>
-            <input id="cf-email" v-model="f.email" :placeholder="t('formEmail')" />
-          </div>
-          <div class="field">
-            <label for="cf-content">{{ t('formContent') }}</label>
-            <textarea id="cf-content" v-model="f.content" :placeholder="t('formContent')" />
-          </div>
-          <button class="submit-btn" :disabled="loading" @click="submit">
-            {{ t('submitBtn') }}
-          </button>
-        </div>
-      </div>
+      <ContactSection source="contact" :show-map="true" :map-embed="mapEmbed" />
     </div>
   </div>
 </template>
 
 <script setup>
-import { ref, reactive, computed, onMounted } from 'vue';
-import { getSiteFull, postMessage } from '../api';
-import { ElMessage } from 'element-plus';
+import { computed, onMounted } from 'vue';
 import { t } from '../i18n';
+import { site } from '../store/site';
+import ContactSection from '../components/ContactSection.vue';
 import { decorImage } from '../utils/placeholder';
-import { sanitizeEmbedHtml } from '../utils/sanitize';
 
-const d = ref(null);
-const f = reactive({ name: '', phone: '', email: '', content: '' });
-const loading = ref(false);
 const heroImg = '/assets/banner5-DDRc-Ztg.png';
+
+// 与首页共用 store/site 的单次加载缓存：直接进 /contact（未经首页）时也能拿到 contact 段。
+const data = site.state;
+const mapEmbed = computed(() => data.contact?.map_embed || '');
 
 function onErr(e) {
   e.target.src = decorImage('__fb__');
 }
 
-// 地图嵌入代码由后台管理员填写，按不可信输入处理后再渲染
-const safeMapEmbed = computed(() =>
-  sanitizeEmbedHtml(d.value && d.value.contact && d.value.contact.map_embed),
-);
-
-onMounted(async () => {
-  d.value = await getSiteFull();
+onMounted(() => {
+  site.load().catch((e) => console.error('加载站点数据失败', e));
 });
-
-async function submit() {
-  if (!f.name || !f.content) return ElMessage.warning(t('formErr'));
-  loading.value = true;
-  try {
-    await postMessage({
-      source: 'contact',
-      name: f.name,
-      phone: f.phone,
-      email: f.email,
-      content: f.content,
-    });
-    ElMessage.success(t('formOk'));
-    f.name = f.phone = f.email = f.content = '';
-  } catch (e) {
-    ElMessage.error(
-      (e && e.response && e.response.data && e.response.data.error) || t('formNetErr'),
-    );
-  } finally {
-    loading.value = false;
-  }
-}
 </script>
 
 <style scoped>
@@ -208,16 +112,6 @@ async function submit() {
   max-width: 1000px;
   margin: 0 auto;
   padding: 40px 20px;
-}
-
-/* .contact-layout / .contact-left / .contact-form / .field / .submit-btn
-   全部来自 styles/home.css（main.js 全局引入），与首页联系区块共用同一套样式。 */
-.map {
-  margin-top: 20px;
-}
-.submit-btn:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
 }
 
 @media (max-width: 980px) {

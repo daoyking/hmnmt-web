@@ -46,12 +46,19 @@ const messages = {
     addressLabel: '公司地址',
     phoneLabel: '联系电话',
     emailLabel: '电子邮箱',
+    // 上班时间：原站联系区块第 4 项，标题与值都是写死在页面上的展示文案，
+    // 不来自任何接口，故与原站一样硬编码在词典里（值逐字照抄，含半角冒号与连字符）。
+    workingHoursLabel: '上班时间',
+    workingHours: '周一至周五 8:30-17:30',
+    // wechatLabel 保留：后台 contact 表仍有 wechat 字段可填，
+    // 但原站联系区块第 4 项是「上班时间」不是微信号，前端已不再渲染该项。
     wechatLabel: '微信',
     formName: '姓名',
     formPhone: '电话',
     formEmail: '邮箱',
     formContent: '留言',
     submitBtn: '提交',
+    resetBtn: '重置',
     formOk: '提交成功！',
     formErr: '请检查表单填写！',
     formNetErr: '网络错误，请稍后重试',
@@ -175,12 +182,18 @@ const messages = {
     addressLabel: 'Company Address',
     phoneLabel: 'Contact Number',
     emailLabel: 'E-mail',
+    // 原站 en-US 词典本就有这两条（site/assets/index-BoXrfYAS.js:
+    // ContactUs.WorkingHours / WorkingHoursContent），此处逐字照抄，
+    // 注意是 "Monday to Friday, 8:30-17:30"（有 to、有逗号），不是 "Monday-Friday"。
+    workingHoursLabel: 'Working Hours',
+    workingHours: 'Monday to Friday, 8:30-17:30',
     wechatLabel: 'WeChat',
     formName: 'Name',
     formPhone: 'Phone',
     formEmail: 'Email',
     formContent: 'Message',
     submitBtn: 'Submit',
+    resetBtn: 'Reset',
     formOk: 'Submission successful!',
     formErr: 'Please check your form entries!',
     formNetErr: 'Network error, please try again later',

@@ -108,6 +108,21 @@ function seedUsers() {
   console.log(`[seed] 已创建默认管理员账号: ${username} / ${password}（请尽快在后台修改密码）`);
 }
 
+// ---------- 原站权威联系方式 ----------
+// 逐字取自 site/rendered_dom.html 的 <section class="contact-section" id="contactUs">
+//   公司地址：湖北省武汉市武汉经济技术开发区武汉经开未来城1栋702
+//   联系电话：027-81885188 / +8619064044464
+//   电子邮箱：info@hmnmt.com / alan.chen@hmnmt.com
+//   上班时间：周一至周五 8:30-17:30  ← 纯展示文案，前端 i18n 硬编码，不入库
+// 分隔符 " / " 的空格、+86 手机号写法均照抄原站，不得规整。
+// site_settings 与 contact 两张表都要落这两个值：前者供页脚/SEO，
+// 后者是 /api/site/full 里 contact 段的来源（前端联系区块实际读的就是它）。
+const ORIGINAL_CONTACT = {
+  address: '湖北省武汉市武汉经济技术开发区武汉经开未来城1栋702',
+  phone: '027-81885188 / +8619064044464',
+  email: 'info@hmnmt.com / alan.chen@hmnmt.com',
+};
+
 // ---------- 种子数据（来自已复刻首页的真实文案）----------
 function seed() {
   const { c: sc } = db.prepare('SELECT COUNT(*) c FROM site_settings').get();
@@ -128,9 +143,9 @@ function seed() {
     '湖北鸿萌新材料科技有限公司',
     '化工新材料,功能性树脂,环氧树脂,催化剂,聚醚胺',
     '湖北鸿萌新材料科技有限公司专业从事化工新材料研发、生产和销售',
-    '',
-    '',
-    '湖北省武汉市武汉经济技术开发区武汉经开未来城1栋702',
+    ORIGINAL_CONTACT.phone,
+    ORIGINAL_CONTACT.email,
+    ORIGINAL_CONTACT.address,
     '[]',
     now,
   );
@@ -266,9 +281,11 @@ function seed() {
   );
   news.forEach((n) => ni.run(n.title, n.date, n.category, n.cover, n.content, n.sort));
 
+  // wechat 留空：原站联系区块第 4 项是「上班时间」而非微信号，
+  // 该列仅为后台可选字段保留，前端不再渲染。
   db.prepare(
     `INSERT INTO contact (id, address, phone, email, wechat, map_embed, updated_at) VALUES (1,?,?,?,?,?,?)`,
-  ).run('湖北省武汉市武汉经济技术开发区武汉经开未来城1栋702', '', '', '', '', now);
+  ).run(ORIGINAL_CONTACT.address, ORIGINAL_CONTACT.phone, ORIGINAL_CONTACT.email, '', '', now);
 
   // 「产品中心」分组的 7 个条目与顺序 = 原站页脚「产品分类」列逐条一致
   // （site/rendered_dom.html 的 .footer-column > .footer-title「产品分类」，
