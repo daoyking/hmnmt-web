@@ -25,7 +25,7 @@
 
 ## 知识库
 
-- **Obsidian Vault**：`/Users/jindy/about-project/obsidian/my-obsidian`
+- **Obsidian Vault**：`/Users/jindy/Library/Mobile Documents/com~apple~CloudDocs/Obsidian/my-obsidian`（2026-08-12 迁入 iCloud Drive，Mac/iPhone 同步）
 - **方法**：卡帕西 LLM Wiki 方法（三层 raw / wiki / schema + Ingest / Query / File Back / Lint）
 - **已装插件**：Dataview / Excalidraw / QuickAdd / Smart Connections / Templater / Linter
 
